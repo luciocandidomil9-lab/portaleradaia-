@@ -1,0 +1,31 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, CONTACT_EMAIL } from '../consts';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+	<head>
+		<BaseHead title={`Sobre Nós - ${SITE_TITLE}`} description="Conheça a missão editorial do Portal Era da IA." />
+	</head>
+	<body>
+		<Header />
+		<main style="max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.7;">
+			<h1>Sobre o {SITE_TITLE}</h1>
+			<p>
+				O <strong>{SITE_TITLE}</strong> é um portal independente dedicado a traduzir o universo da Inteligência Artificial, automação digital e comércio eletrônico em guias práticos e acessíveis para empreendedores, criadores de conteúdo e pequenos negócios.
+			</p>
+			<h2>Nossa Missão</h2>
+			<p>
+				Acreditamos que ferramentas modernas de IA e estratégias digitais não devem ser exclusividade de grandes empresas. Publicamos tutoriais diretos ao ponto sobre vendas online, produção de vídeos curtos, marketplaces e atendimento automatizado para ajudar negócios reais a ganharem produtividade.
+			</p>
+			<h2>Transparência Editorial</h2>
+			<p>
+				Todo o nosso conteúdo passa por revisão prática antes de ser publicado. Para sugestões de pauta, correções ou parcerias comerciais, entre em contato pelo e-mail <strong>{CONTACT_EMAIL}</strong>.
+			</p>
+		</main>
+		<Footer />
+	</body>
+</html>

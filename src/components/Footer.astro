@@ -1,0 +1,16 @@
+---
+import { SITE_TITLE } from '../consts';
+const today = new Date();
+---
+
+<footer style="padding: 2.5rem 1rem; background: #f8fafc; border-top: 1px solid #e2e8f0; text-align: center; color: #64748b; font-size: 0.9rem; margin-top: 4rem;">
+	<div style="margin-bottom: 1rem; display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap;">
+		<a href="/" style="color: #334155; text-decoration: none;">Início</a>
+		<a href="/blog" style="color: #334155; text-decoration: none;">Artigos</a>
+		<a href="/about" style="color: #334155; text-decoration: none;">Sobre</a>
+		<a href="/privacidade" style="color: #334155; text-decoration: none;">Política de Privacidade</a>
+		<a href="/termos" style="color: #334155; text-decoration: none;">Termos de Uso</a>
+		<a href="/contato" style="color: #334155; text-decoration: none;">Contato</a>
+	</div>
+	<p style="margin: 0;">&copy; {today.getFullYear()} {SITE_TITLE}. Todos os direitos reservados.</p>
+</footer>

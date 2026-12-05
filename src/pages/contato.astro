@@ -1,0 +1,21 @@
+﻿---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, CONTACT_EMAIL } from '../consts';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head><BaseHead title={`Contato - ${SITE_TITLE}`} description="Fale com a equipe editorial." /></head>
+  <body>
+    <Header />
+    <main style="max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.7;">
+      <h1>Contato</h1>
+      <p>Tem dúvidas sobre nossos artigos, sugestões de pauta ou interesse em parcerias comerciais?</p>
+      <p>Envie um e-mail diretamente para nossa equipe editorial:</p>
+      <p style="font-size: 1.15rem; font-weight: bold;">📧 {CONTACT_EMAIL}</p>
+      <p>Respondemos em até 24 horas úteis.</p>
+    </main>
+    <Footer />
+  </body>
+</html>

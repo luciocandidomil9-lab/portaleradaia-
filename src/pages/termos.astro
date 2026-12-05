@@ -1,0 +1,22 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE } from '../consts';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head><BaseHead title={`Termos de Uso - ${SITE_TITLE}`} description="Termos e condições de uso do portal." /></head>
+  <body>
+    <Header />
+    <main style="max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.7;">
+      <h1>Termos de Uso</h1>
+      <p>Ao acessar o portal <strong>{SITE_TITLE}</strong>, você concorda em cumprir estes termos de serviço e todas as leis aplicáveis.</p>
+      <h2>Conteúdo Informativo</h2>
+      <p>Os artigos, guias e análises publicados têm caráter exclusivamente informativo e educacional sobre vendas online, marketing digital e Inteligência Artificial. Os resultados financeiros variam conforme a execução de cada negócio.</p>
+      <h2>Modificações</h2>
+      <p>O {SITE_TITLE} pode revisar estes termos de serviço a qualquer momento, sem aviso prévio.</p>
+    </main>
+    <Footer />
+  </body>
+</html>

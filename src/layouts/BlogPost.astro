@@ -1,0 +1,110 @@
+---
+import { Image } from 'astro:assets';
+import type { CollectionEntry } from 'astro:content';
+import BaseHead from '../components/BaseHead.astro';
+import Footer from '../components/Footer.astro';
+import FormattedDate from '../components/FormattedDate.astro';
+import Header from '../components/Header.astro';
+
+type Props = CollectionEntry<'blog'>['data'];
+
+const { title, description, pubDate, updatedDate, heroImage } = Astro.props;
+---
+
+<html lang="en">
+	<head>
+		<BaseHead title={title} description={description} />
+		<style>
+			main {
+				width: calc(100% - 2em);
+				max-width: 100%;
+				margin: 0;
+			}
+			.hero-image {
+				width: 100%;
+			}
+			.hero-image img {
+				display: block;
+				margin: 0 auto;
+				border-radius: 12px;
+				box-shadow: var(--box-shadow);
+			}
+			.prose {
+				width: 720px;
+				max-width: calc(100% - 2em);
+				margin: auto;
+				padding: 1em;
+				color: rgb(var(--gray-dark));
+			}
+			.title {
+				margin-bottom: 1em;
+				padding: 1em 0;
+				text-align: center;
+				line-height: 1;
+			}
+			.title h1 {
+				margin: 0 0 0.5em 0;
+			}
+			.date {
+				margin-bottom: 0.5em;
+				color: rgb(var(--gray));
+			}
+			.last-updated-on {
+				font-style: italic;
+			}
+		</style>
+	</head>
+
+	<body>
+		<Header />
+		<main>
+			<article>
+				<div class="hero-image">
+					{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
+				</div>
+				<div class="prose">
+					<div class="title">
+						<div class="date">
+							<FormattedDate date={pubDate} />
+							{updatedDate && (
+								<div class="last-updated-on">
+									Last updated on <FormattedDate date={updatedDate} />
+								</div>
+							)}
+						</div>
+						<h1>{title}</h1>
+						<hr />
+					</div>
+					<slot />
+					<div style="margin: 3rem 0 1.5rem 0; display: grid; gap: 1.25rem;">
+	<!-- Banner 1: IscaVideo -->
+	<aside style="padding: 1.5rem; border-radius: 12px; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #f8fafc; border: 1px solid #334155;">
+		<span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: #38bdf8; font-weight: 700;">Ferramenta Recomendada</span>
+		<h3 style="margin: 0.4rem 0; color: #ffffff; font-size: 1.25rem;">Crie vídeos de vendas com IA em segundos</h3>
+		<p style="margin: 0 0 1rem 0; color: #cbd5e1; font-size: 0.95rem;">
+			Transforme links de produtos da Shopee, Mercado Livre e TikTok Shop em vídeos curtos prontos para viralizar e vender todos os dias.
+		</p>
+		<a href="https://iscavideo.com.br" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #0284c7; color: #ffffff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: 600;">
+			Conhecer o IscaVideo →
+		</a>
+	</aside>
+
+	<!-- Banner 2: Seamavi -->
+	<aside style="padding: 1.5rem; border-radius: 12px; background: linear-gradient(135deg, #064e3b 0%, #0f172a 100%); color: #f8fafc; border: 1px solid #065f46;">
+		<span style="font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.08em; color: #34d399; font-weight: 700;">Automação & Atendimento</span>
+		<h3 style="margin: 0.4rem 0; color: #ffffff; font-size: 1.25rem;">Atenda e venda no piloto automático com o Seamavi</h3>
+		<p style="margin: 0 0 1rem 0; color: #cbd5e1; font-size: 0.95rem;">
+			Otimize suas conversas no WhatsApp e escale sua operação digital sem perder nenhum cliente por demora na resposta.
+		</p>
+		<a href="https://seamavi.com.br" target="_blank" rel="noopener noreferrer" style="display: inline-block; background: #059669; color: #ffffff; padding: 0.65rem 1.25rem; border-radius: 8px; text-decoration: none; font-weight: 600;">
+			Acessar o Seamavi →
+		</a>
+	</aside>
+</div>
+
+				</div>
+			</article>
+		</main>
+		<Footer />
+	</body>
+</html>

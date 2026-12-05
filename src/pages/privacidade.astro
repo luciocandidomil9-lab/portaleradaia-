@@ -1,0 +1,25 @@
+---
+import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE_TITLE, CONTACT_EMAIL } from '../consts';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head><BaseHead title={`Política de Privacidade - ${SITE_TITLE}`} description="Política de privacidade e uso de cookies." /></head>
+  <body>
+    <Header />
+    <main style="max-width: 760px; margin: 2.5rem auto; padding: 0 1.25rem; line-height: 1.7;">
+      <h1>Política de Privacidade</h1>
+      <p>A sua privacidade é importante para nós. É política do <strong>{SITE_TITLE}</strong> respeitar a sua privacidade em relação a qualquer informação sua que possamos coletar no site.</p>
+      <h2>Cookies e Google AdSense</h2>
+      <p>Utilizamos cookies para melhorar a experiência de navegação e exibir anúncios relevantes por meio do Google AdSense. O Google utiliza cookies para veicular anúncios com base nas visitas anteriores dos usuários ao nosso portal e a outros sites na internet.</p>
+      <p>Você pode desativar a publicidade personalizada a qualquer momento nas Configurações de Anúncios do Google.</p>
+      <h2>Links de Afiliados e Parceiros</h2>
+      <p>Alguns artigos podem conter links de indicação para ferramentas e plataformas de comércio eletrônico. Podemos receber uma comissão caso você realize uma compra ou assinatura, sem custo adicional para você.</p>
+      <h2>Contato</h2>
+      <p>Em caso de dúvidas sobre esta política, escreva para: <strong>{CONTACT_EMAIL}</strong>.</p>
+    </main>
+    <Footer />
+  </body>
+</html>
