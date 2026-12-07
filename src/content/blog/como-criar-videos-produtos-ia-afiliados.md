@@ -1,8 +1,9 @@
----
+
 title: "Como Criar Vídeos de Produtos com IA que Realmente Vendem como Afiliado (Sem Tomar Bloqueio)"
 description: "Descubra como estruturar vídeos verticais de alta conversão para TikTok Shop, Shopee e Reels combinando IA e mídias reais sem deformar os produtos."
 pubDate: "2026-12-06"
 category: "TikTok Shop & Shopee"
+heroImage: '../../assets/capa-videos-curtos.jpg'
 ---
 
 O tráfego orgânico e as comissões de afiliados na Shopee, TikTok Shop, Mercado Livre e Amazon dependem hoje de vídeos curtos verticais (9:16). Embora ferramentas de IA por prompt gerem cenas visuais chamativas, afiliados frequentemente enfrentam três gargalos ao tentar transformá-las em vendas: **duração insuficiente para conversão, risco de deformar rótulos ou produtos (causando bloqueios) e a perda de tempo em edições manuais**.
