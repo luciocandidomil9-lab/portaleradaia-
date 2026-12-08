@@ -60,6 +60,21 @@ body { background: #f1f5f9; color: #0f172a; }
 .feed-body p { font-size: 0.88rem; color: #475569; margin: 0; line-height: 1.45; }
 .sidebar-box { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.25rem; margin-bottom: 1.25rem; }
 .adsense-slot { background: #e2e8f0; border: 1px dashed #94a3b8; border-radius: 8px; height: 250px; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.8rem; text-align: center; padding: 1rem; }
+html, body { max-width: 100%; overflow-x: hidden; }
+* { box-sizing: border-box; }
+.main-feature, .side-card, .ofertas-box, .feed-card, .sidebar-box { max-width: 100%; overflow: hidden; }
+.main-feature h1, .side-card h3, .feed-body h3, .feed-body p, .main-feature p { word-wrap: break-word; overflow-wrap: break-word; }
+@media (max-width: 600px) {
+.main-feature img { height: 200px; }
+.main-feature h1 { font-size: 1.3rem; }
+.side-card { padding: 0.75rem; }
+.side-card a { gap: 0.75rem; }
+.side-card img { width: 85px; height: 68px; }
+.side-card h3 { font-size: 0.9rem; }
+.ofertas-box { padding: 1rem; }
+.ofertas-grid { grid-template-columns: 1fr; }
+.cat-bar { max-width: 100vw; }
+}
 </style>
 </head>
 <body>
@@ -205,3 +220,4 @@ O <strong>{SITE_TITLE}</strong> publica analises, tutoriais e novidades sobre In
 <Footer />
 </body>
 </html>
+
