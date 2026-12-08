@@ -2,7 +2,8 @@
 title: 'Como Criar um Site Profissional ou Blog com Inteligência Artificial em Poucos Minutos'
 description: 'Veja o passo a passo completo para registrar seu domínio, escolher uma hospedagem rápida e colocar um site ou portal profissional no ar usando IA.'
 pubDate: '2026-12-08'
-heroImage: '../../assets/capa-ferramentas-ia.jpg'
+heroImage: '../../assets/capa-criar-site-ia.jpg'
+
 ---
 
 Ter um **site ou portal próprio** deixou de ser um projeto caro e demorado. Hoje, empreendedores, afiliados e pequenos negócios conseguem colocar páginas rápidas, seguras e prontas para monetizar no ar em poucos minutos com o apoio da Inteligência Artificial.
