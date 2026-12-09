@@ -1,112 +1,184 @@
----
-import { Image } from 'astro:assets';
-import { getCollection } from 'astro:content';
+﻿---
 import BaseHead from '../../components/BaseHead.astro';
-import Footer from '../../components/Footer.astro';
-import FormattedDate from '../../components/FormattedDate.astro';
 import Header from '../../components/Header.astro';
-import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
+import Footer from '../../components/Footer.astro';
+import { SITE_TITLE, SITE_DESCRIPTION, ISCAVIDEO_URL, SEAMAVI_URL } from '../../consts';
+import { getCollection } from 'astro:content';
+import FormattedDate from '../../components/FormattedDate.astro';
 
 const posts = (await getCollection('blog')).sort(
-	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
+(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf()
 );
+
+const destaque = posts[0];
+const feedPrincipal = posts.slice(1, 7);
+const maisArtigos = posts.slice(7);
 ---
 
 <!doctype html>
-<html lang="en">
-	<head>
-		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
-		<style>
-			main {
-				width: 960px;
-			}
-			ul {
-				display: flex;
-				flex-wrap: wrap;
-				gap: 2rem;
-				list-style-type: none;
-				margin: 0;
-				padding: 0;
-			}
-			ul li {
-				width: calc(50% - 1rem);
-			}
-			ul li * {
-				text-decoration: none;
-				transition: 0.2s ease;
-			}
-			ul li:first-child {
-				width: 100%;
-				margin-bottom: 1rem;
-				text-align: center;
-			}
-			ul li:first-child img {
-				width: 100%;
-			}
-			ul li:first-child .title {
-				font-size: 2.369rem;
-			}
-			ul li img {
-				margin-bottom: 0.5rem;
-				border-radius: 12px;
-			}
-			ul li a {
-				display: block;
-			}
-			.title {
-				margin: 0;
-				color: rgb(var(--black));
-				line-height: 1;
-			}
-			.date {
-				margin: 0;
-				color: rgb(var(--gray));
-			}
-			ul li a:hover h4,
-			ul li a:hover .date {
-				color: rgb(var(--accent));
-			}
-			ul a:hover img {
-				box-shadow: var(--box-shadow);
-			}
-			@media (max-width: 720px) {
-				ul {
-					gap: 0.5em;
-				}
-				ul li {
-					width: 100%;
-					text-align: center;
-				}
-				ul li:first-child {
-					margin-bottom: 0;
-				}
-				ul li:first-child .title {
-					font-size: 1.563em;
-				}
-			}
-		</style>
-	</head>
-	<body>
-		<Header />
-		<main>
-			<section>
-				<ul>
-					{posts.map((post) => (
-						<li>
-							<a href={`/blog/${post.id}/`}>
-								{post.data.heroImage && (
-									<Image width={720} height={360} src={post.data.heroImage} alt="" />
-								)}
-								<h4 class="title">{post.data.title}</h4>
-								<p class="date">
-									<FormattedDate date={post.data.pubDate} />
-								</p>
-							</a>
-						</li>
-					))}
-				</ul>
-			</section>
-		</main>
-		<Footer />
-	</body>
+<html lang="pt-BR">
+<head>
+<BaseHead title={`Artigos e Guias | ${SITE_TITLE}`} description={SITE_DESCRIPTION} />
+<style>
+body { background: #f8fafc; color: #0f172a; }
+.hero-editorial { background: #e0f2fe; border-bottom: 3px solid #bae6fd; padding: 2rem 1rem; margin-bottom: 2.5rem; }
+.hero-inner { max-width: 1140px; margin: 0 auto; display: grid; grid-template-columns: 1.8fr 1fr; gap: 1.5rem; align-items: stretch; }
+@media (max-width: 850px) { .hero-inner { grid-template-columns: 1fr; } }
+.hero-main { background: #ffffff; border-radius: 12px; padding: 1.5rem; display: grid; grid-template-columns: 240px 1fr; gap: 1.5rem; align-items: center; border: 1px solid #bae6fd; }
+@media (max-width: 650px) { .hero-main { grid-template-columns: 1fr; } }
+.hero-main img { width: 100%; height: 190px; object-fit: cover; border-radius: 8px; }
+.badge-top { display: inline-block; background: #0f172a; color: #fff; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.05em; text-transform: uppercase; padding: 0.25rem 0.65rem; border-radius: 4px; margin-bottom: 0.6rem; }
+.hero-main h1 { font-size: 1.45rem; margin: 0 0 0.6rem 0; line-height: 1.25; color: #0f172a; }
+.hero-main p { font-size: 0.92rem; color: #475569; margin: 0 0 1.1rem 0; line-height: 1.5; }
+.btn-dark { display: inline-block; background: #0f172a; color: #ffffff !important; padding: 0.6rem 1.2rem; border-radius: 6px; text-decoration: none; font-size: 0.82rem; font-weight: 700; text-transform: uppercase; }
+.hero-side { background: #0f172a; color: #f8fafc; border-radius: 12px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; }
+.hero-side h3 { color: #38bdf8; font-size: 1.15rem; margin: 0 0 0.6rem 0; }
+.hero-side p { font-size: 0.88rem; color: #cbd5e1; line-height: 1.5; margin: 0 0 1.2rem 0; }
+.blog-container { max-width: 1140px; margin: 0 auto; padding: 0 1rem; }
+.section-label { font-size: 0.78rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em; color: #64748b; border-bottom: 1px solid #cbd5e1; padding-bottom: 0.5rem; margin-bottom: 1.75rem; }
+.editorial-grid { display: grid; grid-template-columns: 2.1fr 1fr; gap: 2.5rem; align-items: start; }
+@media (max-width: 850px) { .editorial-grid { grid-template-columns: 1fr; } }
+.stream-post { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.75rem; margin-bottom: 2.25rem; }
+@media (max-width: 600px) { .stream-post { padding: 1.15rem; } }
+.stream-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; margin-bottom: 1.1rem; }
+@media (max-width: 600px) { .stream-header { flex-direction: column; gap: 0.5rem; } }
+.stream-header h2 { font-size: 1.55rem; margin: 0; line-height: 1.25; color: #0f172a; }
+.stream-header h2 a { text-decoration: none; color: inherit; }
+.stream-header h2 a:hover { color: #0284c7; }
+.date-pill { border: 1px solid #cbd5e1; background: #f8fafc; padding: 0.35rem 0.7rem; border-radius: 6px; font-size: 0.75rem; font-weight: 700; color: #475569; white-space: nowrap; flex-shrink: 0; }
+.stream-img { width: 100%; height: 340px; object-fit: cover; border-radius: 8px; margin-bottom: 1.2rem; display: block; }
+@media (max-width: 600px) { .stream-img { height: 200px; } }
+.stream-excerpt { font-size: 0.98rem; color: #334155; line-height: 1.65; margin: 0 0 1.25rem 0; }
+.btn-read { display: inline-block; background: #0284c7; color: #ffffff !important; padding: 0.55rem 1.15rem; border-radius: 6px; text-decoration: none; font-size: 0.8rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; }
+.btn-read:hover { background: #0369a1; }
+.side-widget { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 12px; padding: 1.4rem; margin-bottom: 1.5rem; }
+.side-widget h4 { margin: 0 0 0.75rem 0; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; color: #0f172a; border-bottom: 2px solid #0284c7; padding-bottom: 0.4rem; }
+.side-tool { display: block; padding: 0.75rem; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; text-decoration: none; color: inherit; margin-bottom: 0.75rem; }
+.side-tool strong { display: block; color: #0284c7; font-size: 0.95rem; }
+.side-tool span { font-size: 0.82rem; color: #475569; }
+.more-section { background: #e2e8f0; padding: 3rem 1rem; margin-top: 2rem; }
+.more-inner { max-width: 1140px; margin: 0 auto; }
+.more-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; }
+.more-card { background: #ffffff; border-radius: 10px; overflow: hidden; border: 1px solid #cbd5e1; display: flex; flex-direction: column; justify-content: space-between; }
+.more-card img { width: 100%; height: 170px; object-fit: cover; }
+.more-card-body { padding: 1.1rem; }
+.more-card-body h3 { font-size: 1.05rem; margin: 0 0 0.6rem 0; line-height: 1.3; }
+.more-card-body a { text-decoration: none; color: #0f172a; }
+.more-card-footer { padding: 0.75rem 1.1rem; border-top: 1px solid #f1f5f9; font-size: 0.78rem; color: #64748b; display: flex; justify-content: space-between; }
+</style>
+</head>
+<body>
+<Header />
+
+{destaque && (
+<section class="hero-editorial">
+<div class="hero-inner">
+<div class="hero-main">
+{destaque.data.heroImage && (
+<img src={typeof destaque.data.heroImage === 'string' ? destaque.data.heroImage : destaque.data.heroImage.src} alt={destaque.data.title} />
+)}
+<div>
+<span class="badge-top">Destaque Editorial</span>
+<h1>{destaque.data.title}</h1>
+<p>{destaque.data.description}</p>
+<a href={`/blog/${destaque.id}/`} class="btn-dark">Ler Guia Completo</a>
+</div>
+</div>
+
+<aside class="hero-side">
+<div>
+<span class="badge-top" style="background: #0284c7;">Ferramenta Oficial</span>
+<h3>Escale seus Vídeos com IA</h3>
+<p>Transforme links de produtos da Shopee, Mercado Livre e TikTok Shop em vídeos prontos em segundos.</p>
+</div>
+<a href={ISCAVIDEO_URL} target="_blank" rel="noopener noreferrer" class="btn-read" style="text-align: center;">Conhecer IscaVideo </a>
+</aside>
+</div>
+</section>
+)}
+
+<main class="blog-container">
+<div class="editorial-grid">
+<div>
+<div class="section-label">Publicações Recentes</div>
+{feedPrincipal.map((post) => (
+<article class="stream-post">
+<div class="stream-header">
+<h2><a href={`/blog/${post.id}/`}>{post.data.title}</a></h2>
+<div class="date-pill">
+<FormattedDate date={post.data.pubDate} />
+</div>
+</div>
+{post.data.heroImage && (
+<a href={`/blog/${post.id}/`}>
+<img class="stream-img" src={typeof post.data.heroImage === 'string' ? post.data.heroImage : post.data.heroImage.src} alt={post.data.title} />
+</a>
+)}
+<p class="stream-excerpt">{post.data.description}</p>
+<a href={`/blog/${post.id}/`} class="btn-read">Leia Mais &gt;</a>
+</article>
+))}
+</div>
+
+<aside>
+<div class="side-widget">
+<h4>Sobre o {SITE_TITLE}</h4>
+<p style="font-size: 0.88rem; color: #475569; line-height: 1.55; margin: 0 0 1rem 0;">
+Guias práticos, análises e estratégias de Inteligência Artificial para ajudar empreendedores e afiliados a vender mais todos os dias.
+</p>
+<a href="/about" style="font-size: 0.82rem; font-weight: 700; color: #0284c7; text-decoration: none;">Conheça nossa linha editorial </a>
+</div>
+
+<div class="side-widget">
+<h4>Soluções Recomendadas</h4>
+<a href={ISCAVIDEO_URL} target="_blank" rel="noopener noreferrer" class="side-tool">
+<strong>IscaVideo  Vídeos com IA</strong>
+<span>Crie vídeos virais de produtos sem aparecer.</span>
+</a>
+<a href={SEAMAVI_URL} target="_blank" rel="noopener noreferrer" class="side-tool">
+<strong>Seamavi  Automação WhatsApp</strong>
+<span>Atenda clientes 24h e escale suas vendas.</span>
+</a>
+</div>
+
+<div class="side-widget">
+<h4>Publicidade</h4>
+<div style="background: #f1f5f9; border: 1px dashed #94a3b8; border-radius: 8px; height: 250px; display: flex; align-items: center; justify-content: center; color: #64748b; font-size: 0.8rem; text-align: center; padding: 1rem;">
+Espaço reservado para<br />Google AdSense (300x250)
+</div>
+</div>
+</aside>
+</div>
+</main>
+
+{maisArtigos.length > 0 && (
+<section class="more-section">
+<div class="more-inner">
+<div class="section-label" style="text-align: center; border-bottom-color: #cbd5e1;">Mais Artigos no Portal</div>
+<div class="more-grid">
+{maisArtigos.map((post) => (
+<article class="more-card">
+<div>
+{post.data.heroImage && (
+<a href={`/blog/${post.id}/`}>
+<img src={typeof post.data.heroImage === 'string' ? post.data.heroImage : post.data.heroImage.src} alt={post.data.title} />
+</a>
+)}
+<div class="more-card-body">
+<h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
+</div>
+</div>
+<div class="more-card-footer">
+<span>Publicado em <FormattedDate date={post.data.pubDate} /></span>
+<a href={`/blog/${post.id}/`} style="color: #0284c7; font-weight: 700; text-decoration: none;">Ler </a>
+</div>
+</article>
+))}
+</div>
+</div>
+</section>
+)}
+
+<Footer />
+</body>
 </html>
