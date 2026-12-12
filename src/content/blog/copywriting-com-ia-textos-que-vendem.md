@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'Copywriting com Inteligência Artificial: Como Escrever Ofertas que Despertam Desejo de Compra'
 description: 'Aprenda as estruturas clássicas de persuasão aplicadas junto com IA para criar títulos, descrições e chamadas que aumentam os cliques nos seus produtos.'
 pubDate: '2026-12-06'

@@ -1,4 +1,4 @@
-﻿---
+---
 title: 'TikTok Shop vs Shopee: Onde Vale Mais a Pena Começar Como Afiliado Hoje'
 description: 'Compare comissões, formato de divulgação, facilidade de aprovação e potencial de alcance orgânico entre o TikTok Shop e o Programa de Afiliados da Shopee.'
 pubDate: '2026-12-12'
