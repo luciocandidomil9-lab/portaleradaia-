@@ -2,7 +2,7 @@
 title: 'Como Estruturar um Atendimento RÃ¡pido no WhatsApp Para NÃ£o Perder Vendas'
 description: 'Veja como organizar mensagens iniciais, qualificar clientes automaticamente e transformar conversas no WhatsApp em agendamentos e vendas todos os dias.'
 pubDate: '2026-12-04'
-heroImage: '../../assets/capa-whatsapp.jpg'
+heroImage: '../../assets/capa-automacao-geral.jpg'
 
 ---
 

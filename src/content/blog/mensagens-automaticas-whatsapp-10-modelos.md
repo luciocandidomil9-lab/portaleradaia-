@@ -2,7 +2,7 @@
 title: 'Mensagens AutomÃ¡ticas no WhatsApp: 10 Modelos Prontos Para Atender Clientes Mais RÃ¡pido'
 description: 'Copie e adapte estes modelos de saudaÃ§Ã£o, envio de catÃ¡logo, orÃ§amento e pÃ³s-venda para agilizar seu atendimento comercial no WhatsApp.'
 pubDate: '2026-12-10'
-heroImage: '../../assets/capa-whatsapp.jpg'
+heroImage: '../../assets/capa-automacao-geral.jpg'
 ---
 
 No atendimento comercial pelo **WhatsApp**, os primeiros minutos definem se o cliente vai fechar pedido com vocÃª ou procurar o prÃ³ximo contato da lista. Ter mensagens bem estruturadas evita erros de digitaÃ§Ã£o, padroniza o atendimento e passa profissionalismo imediato.

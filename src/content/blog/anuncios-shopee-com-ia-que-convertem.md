@@ -2,7 +2,7 @@
 title: 'Como Usar InteligÃªncia Artificial Para Criar AnÃºncios de Produtos na Shopee que Convertem'
 description: 'Aprenda a estruturar tÃ­tulos buscÃ¡veis, descriÃ§Ãµes persuasivas e vÃ­deos curtos usando IA para destacar seus produtos e vender mais na Shopee.'
 pubDate: '2026-12-08'
-heroImage: '../../assets/capa-vendas.jpg'
+heroImage: '../../assets/capa-ia-negocios.jpg'
 ---
 
 Vender na **Shopee** exige muito mais do que apenas cadastrar um produto com preÃ§o competitivo. Com milhares de anÃºncios disputando a atenÃ§Ã£o do comprador na mesma pÃ¡gina, vence quem consegue aparecer nas buscas internas e convencer o cliente em poucos segundos.

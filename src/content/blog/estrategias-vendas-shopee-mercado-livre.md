@@ -2,7 +2,7 @@
 title: '5 EstratÃ©gias PrÃ¡ticas Para Aumentar Suas Vendas na Shopee e no Mercado Livre'
 description: 'Aprenda como otimizar tÃ­tulos, melhorar a taxa de conversÃ£o dos anÃºncios e usar canais externos para atrair compradores qualificados nos marketplaces.'
 pubDate: '2026-12-04'
-heroImage: '../../assets/capa-vendas.jpg'
+heroImage: '../../assets/capa-ia-negocios.jpg'
 
 ---
 
