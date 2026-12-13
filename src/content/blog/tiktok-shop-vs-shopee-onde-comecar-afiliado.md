@@ -2,7 +2,7 @@
 title: 'TikTok Shop vs Shopee: Onde Vale Mais a Pena Começar Como Afiliado Hoje'
 description: 'Compare comissões, formato de divulgação, facilidade de aprovação e potencial de alcance orgânico entre o TikTok Shop e o Programa de Afiliados da Shopee.'
 pubDate: '2026-12-12'
-heroImage: '../../assets/capa-ia-negocios.jpg'
+heroImage: '../../assets/capa-tiktok-shopee.jpg'
 ---
 
 Para quem deseja ganhar comissões divulgando produtos físicos na internet sem precisar ter estoque próprio, duas plataformas dominam as atenções no Brasil: o **TikTok Shop** e o **Programa de Afiliados da Shopee**.
