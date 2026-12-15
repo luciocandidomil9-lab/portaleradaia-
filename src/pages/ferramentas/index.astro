@@ -1,0 +1,233 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+---
+
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <BaseHead
+      title="Ferramentas Gratuitas de IA e Vendas Online | Portal Era da IA"
+      description="Gerador gratuito de ganchos virais para TikTok Shop e Calculadora de Lucro para Shopee e Afiliados."
+    />
+    <style>
+      .tools-wrapper {
+        max-width: 1200px;
+        margin: 2.5rem auto;
+        padding: 0 1.25rem;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      .tools-hero {
+        text-align: center;
+        margin-bottom: 2.5rem;
+      }
+      .tools-hero h1 {
+        font-size: clamp(1.8rem, 3vw, 2.5rem);
+        margin-bottom: 0.5rem;
+        color: #0f172a;
+      }
+      .tools-hero p {
+        color: #475569;
+        font-size: 1.05rem;
+      }
+      .tools-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+        gap: 2rem;
+      }
+      .tool-card {
+        background: #ffffff;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 1.75rem;
+        box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+      }
+      .tool-badge {
+        display: inline-block;
+        background: #eff6ff;
+        color: #1d4ed8;
+        font-size: 0.78rem;
+        font-weight: 700;
+        padding: 0.25rem 0.65rem;
+        border-radius: 999px;
+        margin-bottom: 0.75rem;
+      }
+      .tool-card h2 {
+        font-size: 1.35rem;
+        margin: 0 0 0.5rem;
+        color: #0f172a;
+      }
+      .form-group {
+        margin-top: 1rem;
+      }
+      .form-group label {
+        display: block;
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #334155;
+        margin-bottom: 0.35rem;
+      }
+      .form-group input, .form-group select {
+        width: 100%;
+        padding: 0.65rem 0.85rem;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        font-size: 0.95rem;
+        box-sizing: border-box;
+      }
+      .btn-action {
+        margin-top: 1.25rem;
+        width: 100%;
+        background: #2563eb;
+        color: #fff;
+        border: none;
+        padding: 0.8rem 1rem;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 0.95rem;
+        cursor: pointer;
+      }
+      .btn-action:hover {
+        background: #1d4ed8;
+      }
+      .result-box {
+        margin-top: 1.25rem;
+        background: #f8fafc;
+        border: 1px dashed #94a3b8;
+        border-radius: 10px;
+        padding: 1rem;
+        font-size: 0.92rem;
+        color: #1e293b;
+        display: none;
+      }
+      .result-box ul {
+        margin: 0.5rem 0 0;
+        padding-left: 1.2rem;
+      }
+      .result-box li {
+        margin-bottom: 0.5rem;
+      }
+      .cta-saas {
+        display: block;
+        margin-top: 1rem;
+        text-align: center;
+        background: #0f172a;
+        color: #fff !important;
+        text-decoration: none;
+        padding: 0.65rem;
+        border-radius: 8px;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <Header />
+    <main class="tools-wrapper">
+      <div class="tools-hero">
+        <h1>Ferramentas Gratuitas Para Vender Mais com IA</h1>
+        <p>Recursos práticos para afiliados, lojistas e criadores de conteúdo acelerarem suas vendas.</p>
+      </div>
+
+      <div class="tools-grid">
+        <section class="tool-card">
+          <span class="tool-badge">Vídeos Curtos & Afiliados</span>
+          <h2>Gerador de Ganchos Virais (3 Segundos)</h2>
+          <p style="color:#64748b;font-size:0.92rem;">Crie aberturas magnéticas para TikTok Shop, Reels e Shopee Vídeos.</p>
+
+          <div class="form-group">
+            <label for="produtoNome">Nome do Produto</label>
+            <input type="text" id="produtoNome" placeholder="Ex: Mini Processador Portátil" />
+          </div>
+          <div class="form-group">
+            <label for="produtoDor">Principal Problema que Resolve</label>
+            <input type="text" id="produtoDor" placeholder="Ex: demorar cortando temperos na cozinha" />
+          </div>
+          <button class="btn-action" id="btnGerarGanchos">Gerar 4 Ganchos Prontos</button>
+
+          <div class="result-box" id="resultadoGanchos">
+            <strong>Copie e teste nos primeiros 3 segundos:</strong>
+            <ul id="listaGanchos"></ul>
+            <a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">
+              Transformar esse produto em vídeo pronto no IscaVideo 
+            </a>
+          </div>
+        </section>
+
+        <section class="tool-card">
+          <span class="tool-badge">E-commerce & Margem</span>
+          <h2>Calculadora de Lucro Real (Shopee / ML)</h2>
+          <p style="color:#64748b;font-size:0.92rem;">Descubra quanto sobra líquido após taxas do marketplace e custo do produto.</p>
+
+          <div class="form-group">
+            <label for="precoVenda">Preço de Venda (R$)</label>
+            <input type="number" id="precoVenda" placeholder="Ex: 79.90" step="0.01" />
+          </div>
+          <div class="form-group">
+            <label for="custoProduto">Custo do Produto + Embalagem (R$)</label>
+            <input type="number" id="custoProduto" placeholder="Ex: 28.00" step="0.01" />
+          </div>
+          <div class="form-group">
+            <label for="taxaMarketplace">Taxa do Marketplace (%)</label>
+            <select id="taxaMarketplace">
+              <option value="20">Shopee Padrão + Frete Grátis (20% + R$ 4)</option>
+              <option value="14">Shopee Sem Programa Frete Grátis (14% + R$ 4)</option>
+              <option value="16.5">Mercado Livre Clássico (~16.5%)</option>
+              <option value="19">Mercado Livre Premium (~19%)</option>
+            </select>
+          </div>
+          <button class="btn-action" id="btnCalcularLucro">Calcular Margem Líquida</button>
+
+          <div class="result-box" id="resultadoLucro"></div>
+        </section>
+      </div>
+    </main>
+    <Footer />
+
+    <script>
+      document.getElementById('btnGerarGanchos')?.addEventListener('click', () => {
+        const prod = (document.getElementById('produtoNome') as HTMLInputElement).value.trim() || 'esse achado';
+        const dor = (document.getElementById('produtoDor') as HTMLInputElement).value.trim() || 'perder tempo todos os dias';
+
+        const ganchos = [
+          `Pare de ${dor} agora! Olha o que ${prod} faz em segundos.`,
+          `Eu achava que ${prod} era exagero até testar na prática...`,
+          `Achado da Shopee que está esgotando rápido: ${prod} vale cada centavo.`,
+          `3 motivos pelos quais todo mundo está comprando ${prod} essa semana.`
+        ];
+
+        const lista = document.getElementById('listaGanchos');
+        const box = document.getElementById('resultadoGanchos');
+        if (lista && box) {
+          lista.innerHTML = ganchos.map(g => `<li>"${g}"</li>`).join('');
+          box.style.display = 'block';
+        }
+      });
+
+      document.getElementById('btnCalcularLucro')?.addEventListener('click', () => {
+        const venda = parseFloat((document.getElementById('precoVenda') as HTMLInputElement).value) || 0;
+        const custo = parseFloat((document.getElementById('custoProduto') as HTMLInputElement).value) || 0;
+        const taxaPct = parseFloat((document.getElementById('taxaMarketplace') as HTMLSelectElement).value) || 20;
+        const taxaFixa = taxaPct === 20 || taxaPct === 14 ? 4 : 0;
+
+        const descontoTaxa = (venda * (taxaPct / 100)) + taxaFixa;
+        const lucro = venda - custo - descontoTaxa;
+        const margem = venda > 0 ? ((lucro / venda) * 100).toFixed(1) : '0';
+
+        const box = document.getElementById('resultadoLucro');
+        if (box) {
+          box.innerHTML = `
+            <p style="margin:0 0 0.4rem;"><strong>Taxas estimadas:</strong> R$ ${descontoTaxa.toFixed(2)}</p>
+            <p style="margin:0 0 0.4rem;"><strong>Lucro Líquido por Venda:</strong> <span style="color:${lucro >= 0 ? '#16a34a' : '#dc2626'};font-weight:700;">R$ ${lucro.toFixed(2)}</span></p>
+            <p style="margin:0;"><strong>Margem Líquida:</strong> ${margem}%</p>
+            <a href="https://seamavi.com.br" target="_blank" rel="noopener" class="cta-saas">
+              Automatizar atendimento pós-venda no WhatsApp com o Seamavi 
+            </a>
+          `;
+          box.style.display = 'block';
+        }
+      });
+    </script>
+  </body>
+</html>
