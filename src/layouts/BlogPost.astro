@@ -1,4 +1,4 @@
-﻿---
+---
 import type { CollectionEntry } from 'astro:content';
 import BaseHead from '../components/BaseHead.astro';
 import Header from '../components/Header.astro';
@@ -230,6 +230,24 @@ alt={title}
 
 <div class="prose-content">
 <slot />
+
+<aside style="margin: 2.5rem 0; padding: 1.5rem; border-radius: 14px; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); color: #fff; border: 1px solid #334155;">
+  {(Astro.props?.category || '').toLowerCase().includes('whatsapp') || (Astro.props?.title || '').toLowerCase().includes('whatsapp') ? (
+    <div>
+      <span style="background:#22c55e;color:#052e16;font-size:0.75rem;font-weight:800;padding:3px 10px;border-radius:99px;">AUTOMAÇÃO WHATSAPP</span>
+      <h3 style="margin:0.6rem 0 0.4rem;font-size:1.25rem;color:#fff;">Atenda seus clientes na hora com o Seamavi</h3>
+      <p style="margin:0 0 1rem;color:#cbd5e1;font-size:0.95rem;">Não perca vendas por demora na resposta. Qualifique leads e feche pedidos automaticamente no WhatsApp.</p>
+      <a href="https://seamavi.com.br" target="_blank" rel="noopener" style="display:inline-block;background:#22c55e;color:#052e16;font-weight:700;padding:0.65rem 1.2rem;border-radius:8px;text-decoration:none;">Conhecer o Seamavi </a>
+    </div>
+  ) : (
+    <div>
+      <span style="background:#38bdf8;color:#082f49;font-size:0.75rem;font-weight:800;padding:3px 10px;border-radius:99px;">VÍDEOS COM IA</span>
+      <h3 style="margin:0.6rem 0 0.4rem;font-size:1.25rem;color:#fff;">Transforme links de produtos em vídeos prontos com o IscaVideo</h3>
+      <p style="margin:0 0 1rem;color:#cbd5e1;font-size:0.95rem;">Cole o link da Shopee, Mercado Livre ou TikTok Shop e gere vídeos verticais narrados e legendados em segundos.</p>
+      <a href="https://iscavideo.com.br" target="_blank" rel="noopener" style="display:inline-block;background:#38bdf8;color:#082f49;font-weight:700;padding:0.65rem 1.2rem;border-radius:8px;text-decoration:none;">Testar o IscaVideo Agora </a>
+    </div>
+  )}
+</aside>
 </div>
 
 <div class="article-cta-box">
