@@ -3,6 +3,7 @@ title: 'Atendimento 24 Horas no WhatsApp: Como Não Perder Vendas Fora do Horár
 description: 'Aprenda como estruturar respostas automáticas inteligentes para atender clientes à noite e nos fins de semana, garantindo vendas mesmo quando sua equipe está offline.'
 pubDate: '2026-12-16'
 heroImage: '../../assets/capa-whatsapp.jpg'
+category: 'Automação WhatsApp' 
 ---
 
 Grande parte das pesquisas e compras pela internet acontece **à noite, no horário de almoço ou nos fins de semana** — exatamente nos momentos em que a maioria dos pequenos negócios está fechada ou longe do celular.
