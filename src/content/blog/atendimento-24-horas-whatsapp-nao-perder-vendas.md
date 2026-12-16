@@ -1,8 +1,7 @@
 ---
 title: 'Atendimento 24 Horas no WhatsApp: Como Não Perder Vendas Fora do Horário Comercial'
 description: 'Aprenda como estruturar respostas automáticas inteligentes para atender clientes à noite e nos fins de semana, garantindo vendas mesmo quando sua equipe está offline.'
-pubDate: '2026-12-17'
-category: 'Automação WhatsApp'
+pubDate: '2026-12-16'
 heroImage: '../../assets/capa-whatsapp.jpg'
 category: 'Automação WhatsApp' 
 ---
