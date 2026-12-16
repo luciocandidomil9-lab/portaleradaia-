@@ -2,7 +2,7 @@
 title: "Como Criar vídeos de Review de Produtos Sem Aparecer Usando inteligência Artificial"
 description: "Descubra como montar vídeos de demonstração convincentes para TikTok Shop é Shopee Afiliados usando narração por IA é imagens reais."
 pubDate: "2026-12-26"
-heroImage: "../../assets/capa-vídeos-curtos.jpg"
+heroImage: "../../assets/capa-videos-curtos.jpg"
 category: "Criar vídeos IA"
 ---
 
