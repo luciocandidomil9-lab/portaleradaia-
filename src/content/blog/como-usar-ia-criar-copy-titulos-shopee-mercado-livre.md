@@ -1,12 +1,12 @@
 ---
-title: "Como Usar IA Para Criar Títulos é Descrições que Vendem Mais na Shopee é Mercado Livre"
-description: "Aprenda prompts práticos para gerar Títulos com palavras-chave buscáveis é Descrições persuasivas que aumentam os cliques nos seus anúncios."
+title: "Como Usar IA Para Criar Títulos e Descrições que Vendem Mais na Shopee e Mercado Livre"
+description: "Aprenda prompts práticos para gerar Títulos com palavras-chave buscáveis e Descrições persuasivas que aumentam os cliques nos seus anúncios."
 pubDate: "2026-12-21"
 heroImage: "../../assets/capa-copywriting-ia.jpg"
 category: "TikTok Shop & Shopee"
 ---
 
-Um bom produto com um título genérico fica invisível nas buscas dos marketplaces. O algoritmo da Shopee é do Mercado Livre prioriza anúncios que respondem exatamente ao que o comprador digita na barra de pesquisa.
+Um bom produto com um título genérico fica invisível nas buscas dos marketplaces. O algoritmo da Shopee e do Mercado Livre prioriza anúncios que respondem exatamente ao que o comprador digita na barra de pesquisa.
 
 ## A fórmula do título que ranqueia
 Antes de pedir sugestões para a inteligência artificial, organize as informações principais nesta ordem:
@@ -15,9 +15,9 @@ Antes de pedir sugestões para a inteligência artificial, organize as informaç
 3. **Principal beneficio ou uso** (ex: *Portátil para Viagem*, *Alta Durabilidade*).
 
 ## Prompt pronto para gerar Descrições persuasivas
-Copie é adapte o comando abaixo no ChatGPT ou Gemini:
+Copie e adapte o comando abaixo no ChatGPT ou Gemini:
 
-> *"Atue como especialista em e-commerce no Brasil. Crie 3 opções de Títulos otimizados para busca na Shopee (até 100 caracteres) é uma descrição escaneável com tópicos de beneficios, especificações técnicas é quebra de objeções para o produto: [NOME DO PRODUTO + CARACTERISTICAS]."*
+> *"Atue como especialista em e-commerce no Brasil. Crie 3 opções de Títulos otimizados para busca na Shopee (até 100 caracteres) e uma descrição escaneável com tópicos de beneficios, especificações técnicas e quebra de objeções para o produto: [NOME DO PRODUTO + CARACTERISTICAS]."*
 
 ## Transforme o anúncio em tráfego externo
-Depois de otimizar a pagina do produto, você pode multiplicar suas vendas atraindo visitantes de fora do marketplace. Com o **Iscavídeo**, basta colar o link do seu anúncio para gerar vídeos curtos prontos para postar no TikTok, Reels é Shorts.
+Depois de otimizar a pagina do produto, você pode multiplicar suas vendas atraindo visitantes de fora do marketplace. Com o **Iscavídeo**, basta colar o link do seu anúncio para gerar vídeos curtos prontos para postar no TikTok, Reels e Shorts.
