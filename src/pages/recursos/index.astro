@@ -1,0 +1,102 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import { ISCAVIDEO_URL, SEAMAVI_URL } from '../../consts';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <BaseHead title="Recursos e Ferramentas Recomendadas | Portal Era da IA" description="Curadoria das melhores ferramentas de Intelig&ecirc;ncia Artificial, cria&ccedil;&atilde;o de v&iacute;deos, automa&ccedil;&atilde;o de WhatsApp e hospedagem." />
+    <style>
+      .rec-wrap { max-width: 1320px; margin: 2.5rem auto; padding: 0 1.25rem; font-family: system-ui, -apple-system, sans-serif; }
+      .rec-hero { text-align: center; max-width: 760px; margin: 0 auto 2rem; }
+      .rec-hero h1 { font-size: clamp(1.8rem, 3vw, 2.5rem); color: #0f172a; margin-bottom: 0.5rem; }
+      .rec-hero p { color: #475569; font-size: 1.05rem; }
+      .rec-bar { display: flex; gap: 0.75rem; flex-wrap: wrap; justify-content: center; margin-bottom: 2rem; }
+      .rec-btn { padding: 0.55rem 1.1rem; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-weight: 700; font-size: 0.88rem; cursor: pointer; }
+      .rec-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+      .rec-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+      .rec-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.5rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 16px rgba(15,23,42,0.03); }
+      .rec-card.destaque { border: 2px solid #0284c7; background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 45%); }
+      .rec-tag { display: inline-block; align-self: flex-start; font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.65rem; border-radius: 999px; background: #e0f2fe; color: #0369a1; margin-bottom: 0.75rem; }
+      .rec-card h2 { font-size: 1.25rem; margin: 0 0 0.5rem; color: #0f172a; }
+      .rec-card p { font-size: 0.94rem; color: #475569; line-height: 1.55; margin: 0 0 1.25rem; }
+      .rec-link { display: block; text-align: center; padding: 0.75rem; border-radius: 10px; background: #0f172a; color: #fff !important; font-weight: 700; text-decoration: none; font-size: 0.92rem; }
+      .rec-card.destaque .rec-link { background: #0284c7; }
+    </style>
+  </head>
+  <body>
+    <Header />
+    <main class="rec-wrap">
+      <div class="rec-hero">
+        <h1>Recursos, Plataformas e Links &Uacute;teis</h1>
+        <p>Sele&ccedil;&atilde;o oficial das ferramentas que recomendamos para criar v&iacute;deos virais, automatizar vendas no WhatsApp e escalar projetos digitais.</p>
+      </div>
+      <div class="rec-bar">
+        <button type="button" class="rec-btn active" data-cat="todos">Todos os Recursos</button>
+        <button type="button" class="rec-btn" data-cat="videos">V&iacute;deos &amp; Afiliados</button>
+        <button type="button" class="rec-btn" data-cat="whatsapp">WhatsApp &amp; Vendas</button>
+        <button type="button" class="rec-btn" data-cat="infra">Sites &amp; Produtividade</button>
+      </div>
+      <div class="rec-grid">
+        <article class="rec-card destaque" data-cat="videos">
+          <div>
+            <span class="rec-tag">FERRAMENTA OFICIAL &bull; V&Iacute;DEOS IA</span>
+            <h2>IscaVideo</h2>
+            <p>Transforme links da Shopee, Mercado Livre e TikTok Shop em v&iacute;deos verticais prontos com roteiro persuasivo, narra&ccedil;&atilde;o natural e legendas din&acirc;micas em segundos.</p>
+          </div>
+          <a href={ISCAVIDEO_URL} target="_blank" rel="noopener" class="rec-link">Acessar o IscaVideo &rarr;</a>
+        </article>
+        <article class="rec-card destaque" data-cat="whatsapp">
+          <div>
+            <span class="rec-tag">FERRAMENTA OFICIAL &bull; WHATSAPP</span>
+            <h2>Seamavi</h2>
+            <p>Automatize o atendimento comercial no WhatsApp 24 horas por dia, qualifique leads automaticamente e feche mais vendas sem depender de respostas manuais.</p>
+          </div>
+          <a href={SEAMAVI_URL} target="_blank" rel="noopener" class="rec-link">Conhecer o Seamavi &rarr;</a>
+        </article>
+        <article class="rec-card" data-cat="infra">
+          <div>
+            <span class="rec-tag">HOSPEDAGEM &amp; 20% OFF</span>
+            <h2>Hostinger</h2>
+            <p>Hospedagem r&aacute;pida com SSL gr&aacute;tis, dom&iacute;nio e criador de sites com IA. Garanta 20% de desconto exclusivo no primeiro per&iacute;odo pelo nosso link de parceiro.</p>
+          </div>
+          <a href="https://www.hostinger.com/br?REFERRALCODE=NEGOCIOSDIGITAL" target="_blank" rel="noopener" class="rec-link">Resgatar 20% OFF na Hostinger &rarr;</a>
+        </article>
+        <article class="rec-card" data-cat="videos">
+          <div>
+            <span class="rec-tag">UTILIT&Aacute;RIOS GRATUITOS</span>
+            <h2>Gerador de Ganchos &amp; Calculadoras</h2>
+            <p>Use nossas ferramentas gratuitas internas para criar aberturas de 3 segundos, prompts de atendimento e calcular sua margem l&iacute;quida na Shopee e ML.</p>
+          </div>
+          <a href="/ferramentas/" class="rec-link">Abrir Ferramentas Gratuitas &rarr;</a>
+        </article>
+        <article class="rec-card" data-cat="infra">
+          <div>
+            <span class="rec-tag">INTELIG&Ecirc;NCIA ARTIFICIAL</span>
+            <h2>ChatGPT &amp; Google Gemini</h2>
+            <p>Assistentes de IA generativa para pesquisar palavras-chave, estruturar ofertas, revisar textos comerciais e acelerar tarefas do dia a dia.</p>
+          </div>
+          <a href="/blog/" class="rec-link">Ver Guias Pr&aacute;ticos no Blog &rarr;</a>
+        </article>
+      </div>
+    </main>
+    <Footer />
+    <script>
+      const btns = document.querySelectorAll('.rec-btn');
+      const cards = document.querySelectorAll('.rec-card');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const cat = btn.getAttribute('data-cat');
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          cards.forEach(c => {
+            const el = c as HTMLElement;
+            el.style.display = (cat === 'todos' || el.getAttribute('data-cat') === cat) ? 'flex' : 'none';
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
