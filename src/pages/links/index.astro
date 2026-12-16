@@ -11,182 +11,219 @@ const ultimoPost = posts[0];
 <!doctype html>
 <html lang="pt-BR">
   <head>
-    <BaseHead title="Portal Era da IA  Links Oficiais" description="Acesse nossos guias pr&aacute;ticos, ferramentas gratuitas de IA, IscaVideo, Seamavi e redes sociais." />
+    <BaseHead title="Portal Era da IA  Links Oficiais" description="Guias pr&aacute;ticos de IA, ferramentas gratuitas, IscaVideo e Seamavi." />
     <style>
-      body {
-        margin: 0;
+      html, body {
+        margin: 0 !important;
+        padding: 0 !important;
+        width: 100% !important;
+        min-height: 100vh !important;
+        background: radial-gradient(circle at top, #1e293b 0%, #0b1120 65%, #020617 100%) !important;
+        color: #f8fafc !important;
+        font-family: system-ui, -apple-system, sans-serif !important;
+      }
+      .bio-shell {
+        width: 100%;
         min-height: 100vh;
-        background: radial-gradient(circle at top, #1e293b 0%, #0f172a 65%, #020617 100%);
-        color: #f8fafc;
-        font-family: system-ui, -apple-system, sans-serif;
         display: flex;
         justify-content: center;
-        padding: 2.25rem 1rem 3rem;
+        padding: 2.5rem 1rem 3rem;
         box-sizing: border-box;
       }
-      .bio-box {
-        width: 100%;
-        max-width: 480px;
+      .bio-card-wrap {
+        width: 100% !important;
+        max-width: 440px !important;
         text-align: center;
       }
       .bio-logo {
-        width: 72px;
-        height: 72px;
+        width: 74px;
+        height: 74px;
         margin: 0 auto 1rem;
-        border-radius: 20px;
+        border-radius: 50%;
         background: #0f172a;
-        border: 2px solid #0284c7;
+        border: 2px solid #38bdf8;
         display: flex;
         align-items: center;
         justify-content: center;
-        box-shadow: 0 10px 25px rgba(2, 132, 199, 0.25);
+        box-shadow: 0 8px 24px rgba(56, 189, 248, 0.25);
       }
-      .bio-box h1 {
-        font-size: 1.55rem;
-        font-weight: 900;
-        margin: 0 0 0.35rem;
-        letter-spacing: 0.02em;
+      .bio-title {
+        font-size: 1.6rem !important;
+        font-weight: 900 !important;
+        color: #ffffff !important;
+        margin: 0 0 0.4rem !important;
       }
       .bio-sub {
-        color: #94a3b8;
-        font-size: 0.92rem;
-        margin: 0.25rem 0;
+        color: #cbd5e1 !important;
+        font-size: 0.9rem !important;
+        margin: 0.2rem 0 !important;
       }
       .bio-list {
         display: flex;
         flex-direction: column;
-        gap: 0.85rem;
+        gap: 0.75rem;
         margin-top: 1.75rem;
       }
-      .bio-btn {
+      .bio-item {
         display: flex;
-        flex-direction: column;
         align-items: center;
-        justify-content: center;
-        padding: 0.95rem 1.2rem;
+        gap: 0.85rem;
+        text-align: left;
+        padding: 0.85rem 1rem;
         border-radius: 14px;
-        background: rgba(30, 41, 59, 0.85);
-        border: 1px solid rgba(148, 163, 184, 0.2);
-        color: #f8fafc !important;
-        text-decoration: none;
+        background: rgba(30, 41, 59, 0.75);
+        border: 1px solid rgba(148, 163, 184, 0.18);
+        color: #ffffff !important;
+        text-decoration: none !important;
         transition: transform 0.15s ease, border-color 0.15s ease;
       }
-      .bio-btn:hover {
+      .bio-item:hover {
         transform: translateY(-2px);
         border-color: #38bdf8;
       }
-      .bio-btn strong {
-        font-size: 1rem;
-      }
-      .bio-btn span {
-        font-size: 0.82rem;
-        color: #94a3b8;
-        margin-top: 0.2rem;
-      }
-      .bio-btn.destaque {
-        background: linear-gradient(135deg, #0284c7 0%, #2563eb 100%);
+      .bio-item.destaque {
+        background: linear-gradient(135deg, #2563eb 0%, #06b6d4 100%);
         border: none;
       }
-      .bio-btn.destaque span {
-        color: #e0f2fe;
-      }
-      .bio-btn.wpp {
-        background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+      .bio-item.wpp {
+        background: linear-gradient(135deg, #16a34a 0%, #059669 100%);
         border: none;
       }
-      .bio-btn.wpp span {
-        color: #dcfce7;
-      }
-      .bio-socials {
+      .bio-ico {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        background: rgba(15, 23, 42, 0.45);
         display: flex;
+        align-items: center;
         justify-content: center;
-        gap: 0.65rem;
-        flex-wrap: wrap;
-        margin-top: 1.5rem;
+        font-size: 1.15rem;
+        flex-shrink: 0;
       }
-      .soc-pill {
-        padding: 0.5rem 0.9rem;
-        border-radius: 999px;
-        background: rgba(30, 41, 59, 0.9);
-        border: 1px solid rgba(148, 163, 184, 0.25);
-        color: #e2e8f0 !important;
-        text-decoration: none;
-        font-size: 0.82rem;
-        font-weight: 600;
+      .bio-txt strong {
+        display: block;
+        font-size: 0.95rem;
+        font-weight: 700;
+        color: #ffffff;
+        line-height: 1.25;
+      }
+      .bio-txt span {
+        display: block;
+        font-size: 0.78rem;
+        color: rgba(241, 245, 249, 0.82);
+        margin-top: 0.2rem;
+        line-height: 1.3;
       }
       .bio-footer {
         margin-top: 2rem;
-        font-size: 0.8rem;
+        font-size: 0.78rem;
         color: #64748b;
       }
       .bio-footer a {
         color: #94a3b8;
         text-decoration: none;
-        margin: 0 0.4rem;
+        margin: 0 0.35rem;
       }
     </style>
   </head>
   <body>
-    <main class="bio-box">
-      <div class="bio-logo">
-        <svg width="46" height="46" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
-          <circle cx="32" cy="32" r="22" stroke="#0284c7" stroke-width="5" stroke-dasharray="96 18"/>
-          <circle cx="51" cy="21" r="4.5" fill="#38bdf8"/>
-          <text x="31" y="40" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="22">IA</text>
-        </svg>
-      </div>
-      <h1>Portal Era da IA</h1>
-      <p class="bio-sub">&#129302; IA na Pr&aacute;tica para Neg&oacute;cios &amp; Vendas</p>
-      <p class="bio-sub">&#128240; Guias &amp; Ferramentas &bull; Seg &bull; Qua &bull; Sex</p>
-      <div class="bio-list">
-        {ultimoPost && (
-          <a href={`/blog/${ultimoPost.id}/`} class="bio-btn destaque">
-            <strong>&#9733; Mat&eacute;ria da vez</strong>
-            <span>{ultimoPost.data.title}</span>
-          </a>
-        )}
-
-        <a href="/" class="bio-btn">
-          <strong>&#127760; Acessar o Portal Era da IA</strong>
-          <span>portaleradaia.com.br &mdash; Guias de IA, Shopee e WhatsApp</span>
-        </a>
-
-        <a href="/ferramentas/" class="bio-btn">
-          <strong>&#9881;&#65039; Ferramentas Gratuitas de IA</strong>
-          <span>Gerador de Ganchos, Prompts WhatsApp e Calculadora</span>
-        </a>
-
-        <a href={ISCAVIDEO_URL} target="_blank" rel="noopener" class="bio-btn">
-          <strong>&#127916; IscaVideo &mdash; V&iacute;deos Virais com IA</strong>
-          <span>Transforme links de produtos em v&iacute;deos prontos</span>
-        </a>
-
-        <a href={SEAMAVI_URL} target="_blank" rel="noopener" class="bio-btn wpp">
-          <strong>&#128172; Seamavi &mdash; Automa&ccedil;&atilde;o WhatsApp</strong>
-          <span>Atenda leads e feche vendas 24h no piloto autom&aacute;tico</span>
-        </a>
-
-        <a href="https://portaleradaia.com" target="_blank" rel="noopener" class="bio-btn">
-          <strong>&#127758; Portal Era da IA Internacional</strong>
-          <span>Not&iacute;cias globais de IA em PT, EN e ES</span>
-        </a>
-      </div>
-
-      <div class="bio-socials">
-        <a href="https://instagram.com" target="_blank" rel="noopener" class="soc-pill">Instagram</a>
-        <a href="https://tiktok.com" target="_blank" rel="noopener" class="soc-pill">TikTok</a>
-        <a href="https://youtube.com" target="_blank" rel="noopener" class="soc-pill">YouTube</a>
-        <a href="https://x.com" target="_blank" rel="noopener" class="soc-pill">X</a>
-      </div>
-
-      <footer class="bio-footer">
-        <div>
-          <a href="/about">Sobre</a> &bull;
-          <a href="/recursos">Recursos</a> &bull;
-          <a href="/contato">Contato</a>
+    <div class="bio-shell">
+      <div class="bio-card-wrap">
+        <div class="bio-logo">
+          <svg width="44" height="44" viewBox="0 0 64 64" fill="none" xmlns="http://w3.org">
+            <circle cx="32" cy="32" r="22" stroke="#38bdf8" stroke-width="5" stroke-dasharray="96 18"/>
+            <circle cx="51" cy="21" r="4.5" fill="#38bdf8"/>
+            <text x="31" y="40" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-weight="900" font-size="22">IA</text>
+          </svg>
         </div>
-        <p style="margin-top:0.5rem;">&copy; 2026 Portal Era da IA</p>
-      </footer>
-    </main>
+        <h1 class="bio-title">Portal Era da IA</h1>
+        <p class="bio-sub">&#129302; IA na Pr&aacute;tica para Neg&oacute;cios &amp; Vendas</p>
+        <p class="bio-sub">&#128240; Guias &amp; Ferramentas &bull; Seg &bull; Qua &bull; Sex</p>
+        <div class="bio-list">
+          <a href="/" class="bio-item destaque">
+            <div class="bio-ico">&#127760;</div>
+            <div class="bio-txt">
+              <strong>Ler o Portal Era da IA Brasil</strong>
+              <span>portaleradaia.com.br &mdash; Guias de IA, Shopee e WhatsApp</span>
+            </div>
+          </a>
+
+          {ultimoPost && (
+            <a href={`/blog/${ultimoPost.id}/`} class="bio-item">
+              <div class="bio-ico">&#9733;</div>
+              <div class="bio-txt">
+                <strong>Mat&eacute;ria da vez</strong>
+                <span>{ultimoPost.data.title}</span>
+              </div>
+            </a>
+          )}
+
+          <a href="/ferramentas/" class="bio-item">
+            <div class="bio-ico">&#9881;&#65039;</div>
+            <div class="bio-txt">
+              <strong>Ferramentas Gratuitas de IA</strong>
+              <span>Gerador de Ganchos, Prompts WhatsApp e Calculadora</span>
+            </div>
+          </a>
+
+          <a href={ISCAVIDEO_URL} target="_blank" rel="noopener" class="bio-item">
+            <div class="bio-ico">&#127916;</div>
+            <div class="bio-txt">
+              <strong>IscaVideo &mdash; V&iacute;deos Virais com IA</strong>
+              <span>Transforme links de produtos em v&iacute;deos prontos</span>
+            </div>
+          </a>
+
+          <a href={SEAMAVI_URL} target="_blank" rel="noopener" class="bio-item wpp">
+            <div class="bio-ico">&#128172;</div>
+            <div class="bio-txt">
+              <strong>Seamavi &mdash; Automa&ccedil;&atilde;o WhatsApp</strong>
+              <span>Atenda leads e feche vendas 24h no piloto autom&aacute;tico</span>
+            </div>
+          </a>
+
+          <a href="https://instagram.com" target="_blank" rel="noopener" class="bio-item">
+            <div class="bio-ico" style="background:#e11d48;font-weight:800;font-size:0.8rem;">IG</div>
+            <div class="bio-txt">
+              <strong>Instagram</strong>
+              <span>@portaleradaia</span>
+            </div>
+          </a>
+
+          <a href="https://tiktok.com" target="_blank" rel="noopener" class="bio-item">
+            <div class="bio-ico" style="background:#0f172a;font-weight:800;font-size:0.9rem;">&#9834;</div>
+            <div class="bio-txt">
+              <strong>TikTok</strong>
+              <span>@portaleradaia</span>
+            </div>
+          </a>
+
+          <a href="https://youtube.com" target="_blank" rel="noopener" class="bio-item">
+            <div class="bio-ico" style="background:#dc2626;font-weight:800;font-size:0.8rem;">&#9654;</div>
+            <div class="bio-txt">
+              <strong>YouTube</strong>
+              <span>@portaleradaia</span>
+            </div>
+          </a>
+
+          <a href="https://portaleradaia.com" target="_blank" rel="noopener" class="bio-item">
+            <div class="bio-ico">&#127758;</div>
+            <div class="bio-txt">
+              <strong>Portal Era da IA Internacional</strong>
+              <span>Not&iacute;cias globais de IA em PT, EN e ES (portaleradaia.com)</span>
+            </div>
+          </a>
+        </div>
+
+        <footer class="bio-footer">
+          <div>
+            <a href="/about">Sobre</a> &bull;
+            <a href="/recursos">Recursos</a> &bull;
+            <a href="/contato">Contato</a>
+          </div>
+          <p style="margin-top:0.5rem;">&copy; 2026 Portal Era da IA</p>
+        </footer>
+      </div>
+    </div>
   </body>
 </html>
