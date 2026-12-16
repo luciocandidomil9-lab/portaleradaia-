@@ -8,17 +8,17 @@ import Footer from '../../components/Footer.astro';
   <head>
     <BaseHead title="Ferramentas Gratuitas de IA | Portal Era da IA" description="Gerador de ganchos para TikTok Shop, Prompt para WhatsApp e Calculadora Shopee/ML." />
     <style>
-      .tools-wrapper { max-width: 1280px; margin: 2.5rem auto; padding: 0 1.25rem; font-family: system-ui, -apple-system, sans-serif; }
+      .tools-wrapper { max-width: 1320px; margin: 2.5rem auto; padding: 0 1.25rem; font-family: system-ui, -apple-system, sans-serif; }
       .tools-hero { text-align: center; margin-bottom: 2.5rem; }
       .tools-hero h1 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 0.5rem; color: #0f172a; }
       .tools-hero p { color: #475569; font-size: 1.05rem; }
-      .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 1.75rem; }
-      .tool-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.75rem; box-shadow: 0 4px 20px rgba(15,23,42,0.04); display: flex; flex-direction: column; }
+      .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; }
+      .tool-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.5rem; box-shadow: 0 4px 20px rgba(15,23,42,0.04); display: flex; flex-direction: column; }
       .tool-badge { display: inline-block; align-self: flex-start; background: #eff6ff; color: #1d4ed8; font-size: 0.78rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; margin-bottom: 0.75rem; }
       .tool-badge.wpp { background: #dcfce7; color: #15803d; }
-      .tool-card h2 { font-size: 1.3rem; margin: 0 0 0.5rem; color: #0f172a; }
-      .form-group { margin-top: 1rem; }
-      .form-group label { display: block; font-size: 0.9rem; font-weight: 600; color: #334155; margin-bottom: 0.35rem; }
+      .tool-card h2 { font-size: 1.25rem; margin: 0 0 0.5rem; color: #0f172a; }
+      .form-group { margin-top: 0.9rem; }
+      .form-group label { display: block; font-size: 0.88rem; font-weight: 600; color: #334155; margin-bottom: 0.3rem; }
       .form-group input, .form-group select { width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; box-sizing: border-box; }
       .btn-action { margin-top: 1.25rem; width: 100%; background: #2563eb; color: #fff; border: none; padding: 0.8rem 1rem; border-radius: 10px; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
       .btn-action.wpp { background: #16a34a; }
@@ -33,32 +33,32 @@ import Footer from '../../components/Footer.astro';
     <main class="tools-wrapper">
       <div class="tools-hero">
         <h1>Ferramentas Gratuitas Para Vender Mais com IA</h1>
-        <p>Recursos pr�ticos para afiliados, lojistas e criadores acelerarem suas vendas.</p>
+        <p>Recursos pr&aacute;ticos para afiliados, lojistas e criadores acelerarem suas vendas.</p>
       </div>
       <div class="tools-grid">
         <section class="tool-card">
-          <span class="tool-badge">V�deos Curtos</span>
+          <span class="tool-badge">V&iacute;deos Curtos</span>
           <h2>Gerador de Ganchos Virais</h2>
           <div class="form-group"><label>Nome do Produto</label><input type="text" id="produtoNome" placeholder="Ex: Mini Processador" /></div>
           <div class="form-group"><label>Problema que Resolve</label><input type="text" id="produtoDor" placeholder="Ex: demorar na cozinha" /></div>
           <button class="btn-action" id="btnGerarGanchos">Gerar 4 Ganchos</button>
-          <div class="result-box" id="resultadoGanchos"><ul id="listaGanchos"></ul><a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">Criar v�deo pronto no IscaVideo &rarr;</a></div>
+          <div class="result-box" id="resultadoGanchos"><ul id="listaGanchos"></ul><a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">Criar v&iacute;deo pronto no IscaVideo &rarr;</a></div>
         </section>
         <section class="tool-card">
           <span class="tool-badge wpp">Atendimento IA</span>
           <h2>Gerador de Prompt Para WhatsApp</h2>
-          <div class="form-group"><label>Nome do Neg�cio</label><input type="text" id="negocioNome" placeholder="Ex: Studio Beleza" /></div>
-          <div class="form-group"><label>O que voc� vende</label><input type="text" id="negocioOferta" placeholder="Ex: corte, escova e hidrata��o" /></div>
-          <div class="form-group"><label>Estilo</label><select id="negocioTom"><option value="acolhedor e direto">Acolhedor e Direto</option><option value="consultivo e profissional">Consultivo</option><option value="�gil e focado em fechar">Focado em Fechamento</option></select></div>
+          <div class="form-group"><label>Nome do Neg&oacute;cio</label><input type="text" id="negocioNome" placeholder="Ex: Studio Beleza" /></div>
+          <div class="form-group"><label>O que voc&ecirc; vende</label><input type="text" id="negocioOferta" placeholder="Ex: corte, escova e hidrata&ccedil;&atilde;o" /></div>
+          <div class="form-group"><label>Estilo</label><select id="negocioTom"><option value="acolhedor e direto">Acolhedor e Direto</option><option value="consultivo e profissional">Consultivo</option><option value="agil e focado em fechar">Focado em Fechamento</option></select></div>
           <button class="btn-action wpp" id="btnGerarPromptWpp">Gerar Prompt WhatsApp</button>
           <div class="result-box" id="resultadoPromptWpp"><div class="prompt-pre" id="textoPromptWpp"></div><button type="button" class="btn-copy" id="btnCopiarPrompt">Copiar Prompt</button><a href="https://seamavi.com.br" target="_blank" rel="noopener" class="cta-saas">Automatizar no Seamavi &rarr;</a></div>
         </section>
         <section class="tool-card">
           <span class="tool-badge">E-commerce</span>
           <h2>Calculadora de Lucro Shopee / ML</h2>
-          <div class="form-group"><label>Pre�o de Venda (R$)</label><input type="number" id="precoVenda" placeholder="79.90" step="0.01" /></div>
+          <div class="form-group"><label>Pre&ccedil;o de Venda (R$)</label><input type="number" id="precoVenda" placeholder="79.90" step="0.01" /></div>
           <div class="form-group"><label>Custo do Produto (R$)</label><input type="number" id="custoProduto" placeholder="28.00" step="0.01" /></div>
-          <div class="form-group"><label>Taxa Marketplace (%)</label><select id="taxaMarketplace"><option value="20">Shopee Frete Gr�tis (20% + R$ 4)</option><option value="14">Shopee Padr�o (14% + R$ 4)</option><option value="16.5">Mercado Livre Cl�ssico (16.5%)</option><option value="19">Mercado Livre Premium (19%)</option></select></div>
+          <div class="form-group"><label>Taxa Marketplace (%)</label><select id="taxaMarketplace"><option value="20">Shopee Frete Gr&aacute;tis (20% + R$ 4)</option><option value="14">Shopee Padr&atilde;o (14% + R$ 4)</option><option value="16.5">Mercado Livre Cl&aacute;ssico (16.5%)</option><option value="19">Mercado Livre Premium (19%)</option></select></div>
           <button class="btn-action" id="btnCalcularLucro">Calcular Lucro</button>
           <div class="result-box" id="resultadoLucro"></div>
         </section>
@@ -69,15 +69,15 @@ import Footer from '../../components/Footer.astro';
       document.getElementById('btnGerarGanchos')?.addEventListener('click', () => {
         const p = (document.getElementById('produtoNome') as HTMLInputElement).value.trim() || 'esse produto';
         const d = (document.getElementById('produtoDor') as HTMLInputElement).value.trim() || 'perder tempo';
-        const g = ['Pare de ' + d + '! Olha o que ' + p + ' faz.', 'Eu achava que ' + p + ' era exagero at� testar...', 'Achado da Shopee esgotando r�pido: ' + p + '.', '3 motivos para ter ' + p + ' hoje.'];
+        const g = ['Pare de ' + d + '! Olha o que ' + p + ' faz.', 'Eu achava que ' + p + ' era exagero ate testar...', 'Achado da Shopee esgotando rapido: ' + p + '.', '3 motivos para ter ' + p + ' hoje.'];
         const l = document.getElementById('listaGanchos'); const b = document.getElementById('resultadoGanchos');
         if (l && b) { l.innerHTML = g.map(x => '<li>"' + x + '"</li>').join(''); b.style.display = 'block'; }
       });
       document.getElementById('btnGerarPromptWpp')?.addEventListener('click', () => {
         const loja = (document.getElementById('negocioNome') as HTMLInputElement).value.trim() || 'Nossa Loja';
-        const of = (document.getElementById('negocioOferta') as HTMLInputElement).value.trim() || 'nossos servi�os';
+        const of = (document.getElementById('negocioOferta') as HTMLInputElement).value.trim() || 'nossos servicos';
         const tom = (document.getElementById('negocioTom') as HTMLSelectElement).value;
-        const txt = 'Voc� � o assistente virtual de ' + loja + ' no WhatsApp. Tom de voz: ' + tom + '.\n1. Responda em mensagens curtas.\n2. Apresente ' + of + ' destacando benef�cios.\n3. Termine com uma pergunta para fechar o pedido.';
+        const txt = 'Voce e o assistente virtual de ' + loja + ' no WhatsApp. Tom de voz: ' + tom + '.\n1. Responda em mensagens curtas.\n2. Apresente ' + of + ' destacando beneficios.\n3. Termine com uma pergunta para fechar o pedido.';
         const pre = document.getElementById('textoPromptWpp'); const b = document.getElementById('resultadoPromptWpp');
         if (pre && b) { pre.textContent = txt; b.style.display = 'block'; }
       });
@@ -92,7 +92,7 @@ import Footer from '../../components/Footer.astro';
         const fix = (t === 20 || t === 14) ? 4 : 0;
         const desc = (v * (t / 100)) + fix; const luc = v - c - desc;
         const b = document.getElementById('resultadoLucro');
-        if (b) { b.innerHTML = '<p><strong>Taxas:</strong> R$ ' + desc.toFixed(2) + '</p><p><strong>Lucro L�quido:</strong> R$ ' + luc.toFixed(2) + '</p><a href="https://seamavi.com.br" target="_blank" rel="noopener" class="cta-saas">Automatizar vendas no Seamavi &rarr;</a>'; b.style.display = 'block'; }
+        if (b) { b.innerHTML = '<p><strong>Taxas:</strong> R$ ' + desc.toFixed(2) + '</p><p><strong>Lucro L&iacute;quido:</strong> R$ ' + luc.toFixed(2) + '</p><a href="https://seamavi.com.br" target="_blank" rel="noopener" class="cta-saas">Automatizar vendas no Seamavi &rarr;</a>'; b.style.display = 'block'; }
       });
     </script>
   </body>
