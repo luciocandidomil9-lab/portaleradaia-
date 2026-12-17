@@ -78,18 +78,20 @@ import Footer from '../../components/Footer.astro';
     </main>
     <Footer />
     <script>
-      document.getElementById('btnMinerar')?.addEventListener('click', () => {
+            document.getElementById('btnMinerar')?.addEventListener('click', () => {
         const termo = (document.getElementById('nichoBusca') as HTMLInputElement).value.trim() || 'utilidades cozinha';
         const q = encodeURIComponent(termo);
+        const qTraco = encodeURIComponent(termo.replace(/\s+/g, '-'));
         const box = document.getElementById('resultadoMinerar');
+        const estiloBtn = 'display:block;padding:0.6rem 0.85rem;margin-bottom:0.5rem;background:#ffffff;border:1px solid #cbd5e1;border-radius:8px;color:#0f172a;font-weight:700;text-decoration:none;font-size:0.88rem;';
         if (box) {
           box.innerHTML =
-            '<p style="margin:0 0 0.6rem;"><strong>Abrir vitrines filtradas para "' + termo + '":</strong></p>' +
-            '<a class="mk-link" href="https://shopee.com.br' + q + '&sortBy=sales" target="_blank" rel="noopener">&#128722; Shopee &mdash; Mais Vendidos &rarr;</a>' +
-            '<a class="mk-link" href="https://mercadolivre.com.br' + q + '_OrderId_SOLD*QUANTITY_NoIndex_True" target="_blank" rel="noopener">&#128230; Mercado Livre &mdash; Mais Vendidos &rarr;</a>' +
-            '<a class="mk-link" href="https://magazineluiza.com.br' + q + '/?sort=soldQuantity" target="_blank" rel="noopener">&#128153; Magalu &mdash; Mais Vendidos &rarr;</a>' +
-            '<a class="mk-link" href="https://aliexpress.com' + q + '&SortType=total_tranpro_desc" target="_blank" rel="noopener">&#127758; AliExpress &mdash; Mais Pedidos &rarr;</a>' +
-            '<a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">Encontrou um produto? Criar v&iacute;deo no IscaVideo &rarr;</a>';
+            '<p style="margin:0 0 0.65rem;"><strong>Abrir vitrines filtradas para "' + termo + '":</strong></p>' +
+            '<a style="' + estiloBtn + '" href="https://shopee.com.br' + q + '&sortBy=sales" target="_blank" rel="noopener">&#128722; Shopee &mdash; Mais Vendidos &rarr;</a>' +
+            '<a style="' + estiloBtn + '" href="https://mercadolivre.com.br' + qTraco + '_OrderId_SOLD*QUANTITY_NoIndex_True" target="_blank" rel="noopener">&#128230; Mercado Livre &mdash; Mais Vendidos &rarr;</a>' +
+            '<a style="' + estiloBtn + '" href="https://magazineluiza.com.br' + q + '/?sort=soldQuantity" target="_blank" rel="noopener">&#128153; Magalu &mdash; Mais Vendidos &rarr;</a>' +
+            '<a style="' + estiloBtn + '" href="https://aliexpress.com' + qTraco + '.html?SortType=total_tranpro_desc" target="_blank" rel="noopener">&#127758; AliExpress &mdash; Mais Pedidos &rarr;</a>' +
+            '<a href="https://iscavideo.com.br" target="_blank" rel="noopener" style="display:block;margin-top:0.85rem;text-align:center;background:#0f172a;color:#fff;text-decoration:none;padding:0.65rem;border-radius:8px;font-size:0.88rem;font-weight:600;">Encontrou um produto? Criar v&iacute;deo no IscaVideo &rarr;</a>';
           box.style.display = 'block';
         }
       });
