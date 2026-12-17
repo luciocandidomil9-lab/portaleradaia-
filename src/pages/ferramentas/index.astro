@@ -41,12 +41,13 @@ import Footer from '../../components/Footer.astro';
       </div>
       <div class="tools-grid">
         <section class="tool-card destaque">
-          <span class="tool-badge hot">Minera&ccedil;&atilde;o &bull; Mais Vendidos</span>
-          <h2>Minerador de Produtos em Alta</h2>
-          <div class="form-group"><label>Nicho ou Palavra-Chave</label><input type="text" id="nichoBusca" placeholder="Ex: cozinha, limpeza, carro, beleza" /></div>
-          <div class="form-group"><label>Filtro de Ordena&ccedil;&atilde;o</label><select id="filtroOrdem"><option value="sales">Mais Vendidos (Top Demanda)</option><option value="rating">Melhor Avaliados (4.8+ Estrelas)</option></select></div>
-          <button class="btn-action hot" id="btnMinerar">Buscar Produtos em Alta</button>
-          <div class="result-box" id="resultadoMinerar"></div>
+          <span class="tool-badge hot">Afiliados &bull; Copy de Oferta</span>
+          <h2>Gerador de Oferta Para Afiliados</h2>
+          <div class="form-group"><label>Nome do Produto</label><input type="text" id="ofProd" placeholder="Ex: Spray de &Oacute;leo Cozinha 500ml" /></div>
+          <div class="form-group"><label>Pre&ccedil;o Normal vs. Oferta (R$)</label><div style="display:flex;gap:0.5rem;"><input type="number" id="ofDe" placeholder="De: 39.90" step="0.01" /><input type="number" id="ofPor" placeholder="Por: 19.90" step="0.01" /></div></div>
+          <div class="form-group"><label>Seu Link de Afiliado</label><input type="text" id="ofLink" placeholder="Cole seu link da Shopee, ML, Magalu ou TikTok" /></div>
+          <button class="btn-action hot" id="btnGerarOferta">Gerar Copy de Venda Pronta</button>
+          <div class="result-box" id="resultadoOferta"></div>
         </section>
         <section class="tool-card">
           <span class="tool-badge">V&iacute;deos Curtos</span>
@@ -78,20 +79,27 @@ import Footer from '../../components/Footer.astro';
     </main>
     <Footer />
     <script>
-                              document.getElementById('btnMinerar')?.addEventListener('click', () => {
-        const termo = (document.getElementById('nichoBusca') as HTMLInputElement).value.trim() || 'utilidades cozinha';
-        const q = encodeURIComponent(termo);
-        const qTraco = encodeURIComponent(termo.replace(/\s+/g, '-'));
-        const box = document.getElementById('resultadoMinerar');
-        const estiloBtn = 'display:block;padding:0.65rem 0.85rem;margin-bottom:0.55rem;background:#ffffff;border:1px solid #cbd5e1;border-radius:8px;color:#0f172a;font-weight:700;text-decoration:none;font-size:0.88rem;';
+                              document.getElementById('btnGerarOferta')?.addEventListener('click', () => {
+        const prod = (document.getElementById('ofProd') as HTMLInputElement).value.trim() || 'Achado Imperd\u00edvel';
+        const de = parseFloat((document.getElementById('ofDe') as HTMLInputElement).value) || 0;
+        const por = parseFloat((document.getElementById('ofPor') as HTMLInputElement).value) || 0;
+        const link = (document.getElementById('ofLink') as HTMLInputElement).value.trim() || 'https://portaleradaia.com.br';
+        const desc = (de > por && de > 0) ? Math.round(((de - por) / de) * 100) : 0;
+        const linhaPreco = por > 0 ? (desc > 0 ? 'De R$ ' + de.toFixed(2) + ' por apenas R$ ' + por.toFixed(2) + ' (' + desc + '% OFF!)' : 'Por apenas R$ ' + por.toFixed(2)) : 'Oferta rel\u00e2mpago liberada hoje!';
+        const copyWpp = '\uD83D\uDD25 ACHADO COM DESCONTO!\n\n' + prod + '\n' + linhaPreco + '\n\n\uD83D\uDC49 Garanta o seu antes que acabe:\n' + link;
+        const box = document.getElementById('resultadoOferta');
         if (box) {
           box.innerHTML =
-            '<p style="margin:0 0 0.65rem;"><strong>Abrir vitrines filtradas para "' + termo + '":</strong></p>' +
-            '<a style="' + estiloBtn + '" href="https://shopee.com.br/search?keyword=' + q + '&sortBy=sales" target="_blank" rel="noopener">&#128722; Shopee &mdash; Mais Vendidos &rarr;</a>' +
-            '<a style="' + estiloBtn + '" href="https://lista.mercadolivre.com.br/' + qTraco + '_OrderId_SOLD*QUANTITY_NoIndex_True" target="_blank" rel="noopener">&#128230; Mercado Livre &mdash; Mais Vendidos &rarr;</a>' +
-            '<a style="' + estiloBtn + '" href="https://www.magazineluiza.com.br/busca/' + q + '/?sort=soldQuantity" target="_blank" rel="noopener">&#128153; Magalu &mdash; Mais Vendidos &rarr;</a>' +
-            '<a style="' + estiloBtn + '" href="https://pt.aliexpress.com/w/wholesale-' + qTraco + '.html?SortType=total_tranpro_desc" target="_blank" rel="noopener">&#127758; AliExpress &mdash; Mais Pedidos &rarr;</a>' +
-            '<a href="https://iscavideo.com.br" target="_blank" rel="noopener" style="display:block;margin-top:0.85rem;text-align:center;background:#0f172a;color:#fff;text-decoration:none;padding:0.7rem;border-radius:8px;font-size:0.88rem;font-weight:700;">Encontrou um produto? Criar v&iacute;deo no IscaVideo &rarr;</a>';
+            '<strong>Mensagem pronta para WhatsApp / Telegram:</strong>' +
+            '<div class="prompt-pre" id="txtOfertaWpp"></div>' +
+            '<button type="button" class="btn-copy" id="btnCopyOf">Copiar Mensagem de Oferta</button>' +
+            '<a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">Criar v&iacute;deo desse produto no IscaVideo &rarr;</a>';
+          const pre = document.getElementById('txtOfertaWpp');
+          if (pre) pre.textContent = copyWpp;
+          document.getElementById('btnCopyOf')?.addEventListener('click', (ev) => {
+            navigator.clipboard.writeText(copyWpp);
+            (ev.target as HTMLButtonElement).textContent = 'Copiado com sucesso!';
+          });
           box.style.display = 'block';
         }
       });
