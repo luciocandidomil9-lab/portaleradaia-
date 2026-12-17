@@ -78,7 +78,7 @@ import Footer from '../../components/Footer.astro';
     </main>
     <Footer />
     <script>
-                  document.getElementById('btnMinerar')?.addEventListener('click', () => {
+                        document.getElementById('btnMinerar')?.addEventListener('click', () => {
         const termo = (document.getElementById('nichoBusca') as HTMLInputElement).value.trim() || 'utilidades cozinha';
         const q = encodeURIComponent(termo);
         const qTraco = encodeURIComponent(termo.replace(/\s+/g, '-'));
