@@ -1,0 +1,98 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+import { ACHADOS_LISTA } from '../../data/achados';
+import { ISCAVIDEO_URL } from '../../consts';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <BaseHead title="Vitrine de Achados e Ofertas Virais | Portal Era da IA" description="Sele&ccedil;&atilde;o dos produtos mais virais do TikTok, Shopee, Mercado Livre, Magalu e AliExpress com links verificados." />
+    <style>
+      .ach-wrap { max-width: 1320px; margin: 2.5rem auto; padding: 0 1.25rem; font-family: system-ui, -apple-system, sans-serif; }
+      .ach-hero { text-align: center; max-width: 760px; margin: 0 auto 1.75rem; }
+      .ach-hero h1 { font-size: clamp(1.8rem, 3vw, 2.5rem); color: #0f172a; margin-bottom: 0.45rem; }
+      .ach-hero p { color: #475569; font-size: 1.02rem; }
+      .ach-aviso { text-align: center; font-size: 0.8rem; color: #64748b; margin-bottom: 1.5rem; }
+      .ach-filtros { display: flex; gap: 0.6rem; flex-wrap: wrap; justify-content: center; margin-bottom: 2rem; }
+      .ach-btn { padding: 0.5rem 1rem; border-radius: 999px; border: 1px solid #cbd5e1; background: #fff; color: #334155; font-weight: 700; font-size: 0.85rem; cursor: pointer; }
+      .ach-btn.active { background: #0f172a; color: #fff; border-color: #0f172a; }
+      .ach-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1.5rem; }
+      .ach-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.35rem; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 4px 18px rgba(15,23,42,0.04); }
+      .ach-top { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.85rem; }
+      .ach-badge { background: #fef3c7; color: #b45309; font-size: 0.74rem; font-weight: 800; padding: 0.25rem 0.65rem; border-radius: 999px; }
+      .ach-loja { font-size: 0.78rem; font-weight: 800; color: #0284c7; background: #e0f2fe; padding: 0.25rem 0.65rem; border-radius: 999px; }
+      .ach-card h2 { font-size: 1.15rem; margin: 0 0 0.5rem; color: #0f172a; line-height: 1.35; }
+      .ach-card p { font-size: 0.9rem; color: #475569; line-height: 1.5; margin: 0 0 1rem; }
+      .ach-preco { margin-bottom: 1rem; }
+      .ach-de { font-size: 0.82rem; color: #94a3b8; text-decoration: line-through; display: block; }
+      .ach-por { font-size: 1.35rem; font-weight: 900; color: #16a34a; }
+      .ach-cta { display: block; text-align: center; padding: 0.8rem; border-radius: 10px; background: #ea580c; color: #fff !important; font-weight: 800; text-decoration: none; font-size: 0.94rem; }
+      .ach-cta:hover { background: #c2410c; }
+      .ach-cta-video { display: block; text-align: center; margin-top: 0.55rem; font-size: 0.8rem; color: #475569 !important; text-decoration: none; font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <Header />
+    <main class="ach-wrap">
+      <div class="ach-hero">
+        <h1>Vitrine de Achados &amp; Ofertas Virais</h1>
+        <p>Produtos testados e selecionados das maiores lojas oficiais com cupons e entrega r&aacute;pida.</p>
+      </div>
+      <p class="ach-aviso">Transpar&ecirc;ncia: como parceiros oficiais, podemos receber uma pequena comiss&atilde;o por compras feitas pelos links abaixo, sem custo extra para voc&ecirc;.</p>
+
+      <div class="ach-filtros">
+        <button type="button" class="ach-btn active" data-loja="todas">Todas as Lojas</button>
+        <button type="button" class="ach-btn" data-loja="Shopee">Shopee</button>
+        <button type="button" class="ach-btn" data-loja="Mercado Livre">Mercado Livre</button>
+        <button type="button" class="ach-btn" data-loja="Magalu">Magalu</button>
+        <button type="button" class="ach-btn" data-loja="AliExpress">AliExpress</button>
+        <button type="button" class="ach-btn" data-loja="TikTok Shop">TikTok Shop</button>
+      </div>
+
+      <div class="ach-grid">
+        {ACHADOS_LISTA.map((item) => (
+          <article class="ach-card" data-loja={item.loja}>
+            <div>
+              <div class="ach-top">
+                <span class="ach-badge">{item.badge}</span>
+                <span class="ach-loja">{item.loja}</span>
+              </div>
+              <h2>{item.titulo}</h2>
+              <p>{item.descricao}</p>
+            </div>
+            <div>
+              <div class="ach-preco">
+                {item.precoDe && <span class="ach-de">De {item.precoDe}</span>}
+                <span class="ach-por">{item.precoPor}</span>
+              </div>
+              <a href={item.linkAfiliado} target="_blank" rel="nofollow sponsored noopener" class="ach-cta">
+                Ver Oferta na {item.loja} &rarr;
+              </a>
+              <a href={ISCAVIDEO_URL} target="_blank" rel="noopener" class="ach-cta-video">
+                &#127916; Afiliado: criar v&iacute;deo deste item no IscaVideo
+              </a>
+            </div>
+          </article>
+        ))}
+      </div>
+    </main>
+    <Footer />
+    <script>
+      const btns = document.querySelectorAll('.ach-btn');
+      const cards = document.querySelectorAll('.ach-card');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const loja = btn.getAttribute('data-loja');
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          cards.forEach(c => {
+            const el = c as HTMLElement;
+            el.style.display = (loja === 'todas' || el.getAttribute('data-loja') === loja) ? 'flex' : 'none';
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
