@@ -78,7 +78,7 @@ import Footer from '../../components/Footer.astro';
     </main>
     <Footer />
     <script>
-                        document.getElementById('btnMinerar')?.addEventListener('click', () => {
+                              document.getElementById('btnMinerar')?.addEventListener('click', () => {
         const termo = (document.getElementById('nichoBusca') as HTMLInputElement).value.trim() || 'utilidades cozinha';
         const q = encodeURIComponent(termo);
         const qTraco = encodeURIComponent(termo.replace(/\s+/g, '-'));
@@ -88,9 +88,9 @@ import Footer from '../../components/Footer.astro';
           box.innerHTML =
             '<p style="margin:0 0 0.65rem;"><strong>Abrir vitrines filtradas para "' + termo + '":</strong></p>' +
             '<a style="' + estiloBtn + '" href="https://shopee.com.br/search?keyword=' + q + '&sortBy=sales" target="_blank" rel="noopener">&#128722; Shopee &mdash; Mais Vendidos &rarr;</a>' +
-            '<a style="' + estiloBtn + '" href="https://https://mercadolivre.com.br/' + qTraco + '_OrderId_SOLD*QUANTITY_NoIndex_True" target="_blank" rel="noopener">&#128230; Mercado Livre &mdash; Mais Vendidos &rarr;</a>' +
-            '<a style="' + estiloBtn + '" href="https://https://magazineluiza.com.br/busca/' + q + '/?sort=soldQuantity" target="_blank" rel="noopener">&#128153; Magalu &mdash; Mais Vendidos &rarr;</a>' +
-            '<a style="' + estiloBtn + '" href="https://https://aliexpress.com/w/wholesale-' + qTraco + '.html?SortType=total_tranpro_desc" target="_blank" rel="noopener">&#127758; AliExpress &mdash; Mais Pedidos &rarr;</a>' +
+            '<a style="' + estiloBtn + '" href="https://lista.mercadolivre.com.br/' + qTraco + '_OrderId_SOLD*QUANTITY_NoIndex_True" target="_blank" rel="noopener">&#128230; Mercado Livre &mdash; Mais Vendidos &rarr;</a>' +
+            '<a style="' + estiloBtn + '" href="https://www.magazineluiza.com.br/busca/' + q + '/?sort=soldQuantity" target="_blank" rel="noopener">&#128153; Magalu &mdash; Mais Vendidos &rarr;</a>' +
+            '<a style="' + estiloBtn + '" href="https://pt.aliexpress.com/w/wholesale-' + qTraco + '.html?SortType=total_tranpro_desc" target="_blank" rel="noopener">&#127758; AliExpress &mdash; Mais Pedidos &rarr;</a>' +
             '<a href="https://iscavideo.com.br" target="_blank" rel="noopener" style="display:block;margin-top:0.85rem;text-align:center;background:#0f172a;color:#fff;text-decoration:none;padding:0.7rem;border-radius:8px;font-size:0.88rem;font-weight:700;">Encontrou um produto? Criar v&iacute;deo no IscaVideo &rarr;</a>';
           box.style.display = 'block';
         }
