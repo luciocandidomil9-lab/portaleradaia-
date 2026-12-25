@@ -5,132 +5,285 @@ import Footer from '../../components/Footer.astro';
 ---
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <BaseHead title="Ferramentas Gratuitas de IA | Portal Era da IA" description="Minerador de produtos em alta, gerador de ganchos, prompts WhatsApp e calculadora Shopee/ML." />
-    <style>
-      .tools-wrapper { max-width: 1320px; margin: 2.5rem auto; padding: 0 1.25rem; font-family: system-ui, -apple-system, sans-serif; }
-      .tools-hero { text-align: center; margin-bottom: 2.25rem; }
-      .tools-hero h1 { font-size: clamp(1.8rem, 3vw, 2.5rem); margin-bottom: 0.5rem; color: #0f172a; }
-      .tools-hero p { color: #475569; font-size: 1.05rem; }
-      .tools-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
-      .tool-card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 1.5rem; box-shadow: 0 4px 20px rgba(15,23,42,0.04); display: flex; flex-direction: column; }
-      .tool-card.destaque { border: 2px solid #0284c7; background: linear-gradient(180deg, #f0f9ff 0%, #ffffff 35%); }
-      .tool-badge { display: inline-block; align-self: flex-start; background: #eff6ff; color: #1d4ed8; font-size: 0.78rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; margin-bottom: 0.75rem; }
-      .tool-badge.wpp { background: #dcfce7; color: #15803d; }
-      .tool-badge.hot { background: #fef3c7; color: #b45309; }
-      .tool-card h2 { font-size: 1.25rem; margin: 0 0 0.4rem; color: #0f172a; }
-      .form-group { margin-top: 0.9rem; }
-      .form-group label { display: block; font-size: 0.88rem; font-weight: 600; color: #334155; margin-bottom: 0.3rem; }
-      .form-group input, .form-group select { width: 100%; padding: 0.65rem 0.85rem; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 0.95rem; box-sizing: border-box; }
-      .btn-action { margin-top: 1.25rem; width: 100%; background: #2563eb; color: #fff; border: none; padding: 0.8rem 1rem; border-radius: 10px; font-weight: 700; font-size: 0.95rem; cursor: pointer; }
-      .btn-action.wpp { background: #16a34a; }
-      .btn-action.hot { background: #d97706; }
-      .result-box { margin-top: 1.25rem; background: #f8fafc; border: 1px dashed #94a3b8; border-radius: 10px; padding: 1rem; font-size: 0.92rem; color: #1e293b; display: none; }
-      .mk-link { display: block; padding: 0.55rem 0.75rem; margin-bottom: 0.5rem; background: #fff; border: 1px solid #cbd5e1; border-radius: 8px; color: #0f172a !important; font-weight: 600; text-decoration: none; font-size: 0.86rem; }
-      .prompt-pre { white-space: pre-wrap; background: #fff; border: 1px solid #e2e8f0; border-radius: 8px; padding: 0.75rem; font-size: 0.86rem; color: #0f172a; margin: 0.5rem 0; }
-      .btn-copy { background: #e2e8f0; color: #0f172a; border: none; padding: 0.45rem 0.8rem; border-radius: 6px; font-size: 0.82rem; font-weight: 700; cursor: pointer; width: 100%; }
-      .cta-saas { display: block; margin-top: 0.85rem; text-align: center; background: #0f172a; color: #fff !important; text-decoration: none; padding: 0.65rem; border-radius: 8px; font-size: 0.88rem; font-weight: 600; }
-    </style>
-  </head>
-  <body>
-    <Header />
-    <main class="tools-wrapper">
-      <div class="tools-hero">
-        <h1>Ferramentas Gratuitas Para Vender Mais com IA</h1>
-        <p>Recursos pr&aacute;ticos para afiliados, lojistas e criadores acelerarem suas vendas.</p>
-      </div>
-      <div class="tools-grid">
-        <section class="tool-card destaque">
-          <span class="tool-badge hot">Afiliados &bull; Copy de Oferta</span>
-          <h2>Gerador de Oferta Para Afiliados</h2>
-          <div class="form-group"><label>Nome do Produto</label><input type="text" id="ofProd" placeholder="Ex: Spray de &Oacute;leo Cozinha 500ml" /></div>
-          <div class="form-group"><label>Pre&ccedil;o Normal vs. Oferta (R$)</label><div style="display:flex;gap:0.5rem;"><input type="number" id="ofDe" placeholder="De: 39.90" step="0.01" /><input type="number" id="ofPor" placeholder="Por: 19.90" step="0.01" /></div></div>
-          <div class="form-group"><label>Seu Link de Afiliado</label><input type="text" id="ofLink" placeholder="Cole seu link da Shopee, ML, Magalu ou TikTok" /></div>
-          <button class="btn-action hot" id="btnGerarOferta">Gerar Copy de Venda Pronta</button>
-          <div class="result-box" id="resultadoOferta"></div>
-        </section>
-        <section class="tool-card">
-          <span class="tool-badge">V&iacute;deos Curtos</span>
-          <h2>Gerador de Ganchos Virais</h2>
-          <div class="form-group"><label>Nome do Produto</label><input type="text" id="produtoNome" placeholder="Ex: Mini Processador" /></div>
-          <div class="form-group"><label>Problema que Resolve</label><input type="text" id="produtoDor" placeholder="Ex: demorar na cozinha" /></div>
-          <button class="btn-action" id="btnGerarGanchos">Gerar 4 Ganchos</button>
-          <div class="result-box" id="resultadoGanchos"><ul id="listaGanchos"></ul><a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">Criar v&iacute;deo pronto no IscaVideo &rarr;</a></div>
-        </section>
-        <section class="tool-card">
-          <span class="tool-badge wpp">Atendimento IA</span>
-          <h2>Gerador de Prompt Para WhatsApp</h2>
-          <div class="form-group"><label>Nome do Neg&oacute;cio</label><input type="text" id="negocioNome" placeholder="Ex: Studio Beleza" /></div>
-          <div class="form-group"><label>O que voc&ecirc; vende</label><input type="text" id="negocioOferta" placeholder="Ex: corte, escova e hidrata&ccedil;&atilde;o" /></div>
-          <div class="form-group"><label>Estilo</label><select id="negocioTom"><option value="acolhedor e direto">Acolhedor e Direto</option><option value="consultivo e profissional">Consultivo</option><option value="agil e focado em fechar">Focado em Fechamento</option></select></div>
-          <button class="btn-action wpp" id="btnGerarPromptWpp">Gerar Prompt WhatsApp</button>
-          <div class="result-box" id="resultadoPromptWpp"><div class="prompt-pre" id="textoPromptWpp"></div><button type="button" class="btn-copy" id="btnCopiarPrompt">Copiar Prompt</button><a href="https://seamavi.com.br" target="_blank" rel="noopener" class="cta-saas">Automatizar no Seamavi &rarr;</a></div>
-        </section>
-        <section class="tool-card">
-          <span class="tool-badge">E-commerce</span>
-          <h2>Calculadora de Lucro Shopee / ML</h2>
-          <div class="form-group"><label>Pre&ccedil;o de Venda (R$)</label><input type="number" id="precoVenda" placeholder="79.90" step="0.01" /></div>
-          <div class="form-group"><label>Custo do Produto (R$)</label><input type="number" id="custoProduto" placeholder="28.00" step="0.01" /></div>
-          <div class="form-group"><label>Taxa Marketplace (%)</label><select id="taxaMarketplace"><option value="20">Shopee Frete Gr&aacute;tis (20% + R$ 4)</option><option value="14">Shopee Padr&atilde;o (14% + R$ 4)</option><option value="16.5">Mercado Livre Cl&aacute;ssico (16.5%)</option><option value="19">Mercado Livre Premium (19%)</option></select></div>
-          <button class="btn-action" id="btnCalcularLucro">Calcular Lucro</button>
-          <div class="result-box" id="resultadoLucro"></div>
-        </section>
-      </div>
-    </main>
-    <Footer />
-    <script>
-                              document.getElementById('btnGerarOferta')?.addEventListener('click', () => {
-        const prod = (document.getElementById('ofProd') as HTMLInputElement).value.trim() || 'Achado Imperd\u00edvel';
-        const de = parseFloat((document.getElementById('ofDe') as HTMLInputElement).value) || 0;
-        const por = parseFloat((document.getElementById('ofPor') as HTMLInputElement).value) || 0;
-        const link = (document.getElementById('ofLink') as HTMLInputElement).value.trim() || 'https://portaleradaia.com.br';
-        const desc = (de > por && de > 0) ? Math.round(((de - por) / de) * 100) : 0;
-        const linhaPreco = por > 0 ? (desc > 0 ? 'De R$ ' + de.toFixed(2) + ' por apenas R$ ' + por.toFixed(2) + ' (' + desc + '% OFF!)' : 'Por apenas R$ ' + por.toFixed(2)) : 'Oferta rel\u00e2mpago liberada hoje!';
-        const copyWpp = '\uD83D\uDD25 ACHADO COM DESCONTO!\n\n' + prod + '\n' + linhaPreco + '\n\n\uD83D\uDC49 Garanta o seu antes que acabe:\n' + link;
-        const box = document.getElementById('resultadoOferta');
-        if (box) {
-          box.innerHTML =
-            '<strong>Mensagem pronta para WhatsApp / Telegram:</strong>' +
-            '<div class="prompt-pre" id="txtOfertaWpp"></div>' +
-            '<button type="button" class="btn-copy" id="btnCopyOf">Copiar Mensagem de Oferta</button>' +
-            '<a href="https://iscavideo.com.br" target="_blank" rel="noopener" class="cta-saas">Criar v&iacute;deo desse produto no IscaVideo &rarr;</a>';
-          const pre = document.getElementById('txtOfertaWpp');
-          if (pre) pre.textContent = copyWpp;
-          document.getElementById('btnCopyOf')?.addEventListener('click', (ev) => {
-            navigator.clipboard.writeText(copyWpp);
-            (ev.target as HTMLButtonElement).textContent = 'Copiado com sucesso!';
-          });
-          box.style.display = 'block';
-        }
-      });
-      document.getElementById('btnGerarGanchos')?.addEventListener('click', () => {
-        const p = (document.getElementById('produtoNome') as HTMLInputElement).value.trim() || 'esse produto';
-        const d = (document.getElementById('produtoDor') as HTMLInputElement).value.trim() || 'perder tempo';
-        const g = ['Pare de ' + d + '! Olha o que ' + p + ' faz.', 'Eu achava que ' + p + ' era exagero ate testar...', 'Achado da Shopee esgotando rapido: ' + p + '.', '3 motivos para ter ' + p + ' hoje.'];
-        const l = document.getElementById('listaGanchos'); const b = document.getElementById('resultadoGanchos');
-        if (l && b) { l.innerHTML = g.map(x => '<li>"' + x + '"</li>').join(''); b.style.display = 'block'; }
-      });
-      document.getElementById('btnGerarPromptWpp')?.addEventListener('click', () => {
-        const loja = (document.getElementById('negocioNome') as HTMLInputElement).value.trim() || 'Nossa Loja';
-        const of = (document.getElementById('negocioOferta') as HTMLInputElement).value.trim() || 'nossos servicos';
-        const tom = (document.getElementById('negocioTom') as HTMLSelectElement).value;
-        const txt = 'Voce e o assistente virtual de ' + loja + ' no WhatsApp. Tom de voz: ' + tom + '.\n1. Responda em mensagens curtas.\n2. Apresente ' + of + ' destacando beneficios.\n3. Termine com uma pergunta para fechar o pedido.';
-        const pre = document.getElementById('textoPromptWpp'); const b = document.getElementById('resultadoPromptWpp');
-        if (pre && b) { pre.textContent = txt; b.style.display = 'block'; }
-      });
-      document.getElementById('btnCopiarPrompt')?.addEventListener('click', (e) => {
-        navigator.clipboard.writeText(document.getElementById('textoPromptWpp')?.textContent || '');
-        (e.target as HTMLButtonElement).textContent = 'Copiado!';
-      });
-      document.getElementById('btnCalcularLucro')?.addEventListener('click', () => {
-        const v = parseFloat((document.getElementById('precoVenda') as HTMLInputElement).value) || 0;
-        const c = parseFloat((document.getElementById('custoProduto') as HTMLInputElement).value) || 0;
-        const t = parseFloat((document.getElementById('taxaMarketplace') as HTMLSelectElement).value) || 20;
-        const fix = (t === 20 || t === 14) ? 4 : 0;
-        const desc = (v * (t / 100)) + fix; const luc = v - c - desc;
-        const b = document.getElementById('resultadoLucro');
-        if (b) { b.innerHTML = '<p><strong>Taxas:</strong> R$ ' + desc.toFixed(2) + '</p><p><strong>Lucro L&iacute;quido:</strong> R$ ' + luc.toFixed(2) + '</p><a href="https://seamavi.com.br" target="_blank" rel="noopener" class="cta-saas">Automatizar vendas no Seamavi &rarr;</a>'; b.style.display = 'block'; }
-      });
-    </script>
-  </body>
+<head>
+<BaseHead title="Ferramentas Gratuitas de IA | Portal Era da IA" description="Gerador de oferta, ganchos virais, prompt de WhatsApp, calculadora universal de lucro e legenda com hashtags. Grátis e sem cadastro." />
+<style>
+body{background:#f8fafc}
+.wrap{max-width:1180px;margin:0 auto;padding:2.5rem 1.25rem 3rem;font-family:system-ui,-apple-system,sans-serif}
+.hero{text-align:center;margin-bottom:1.75rem}
+.hero h1{font-size:clamp(1.8rem,3.5vw,2.6rem);color:#0f172a;margin:0 0 .5rem}
+.hero p{color:#475569;font-size:1.05rem;margin:0}
+.mapa{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:.85rem;margin:1.75rem 0 2.25rem}
+.mapa a{background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:1rem;text-decoration:none;color:#0f172a;box-shadow:0 4px 18px rgba(15,23,42,.05);transition:transform .15s,border-color .15s}
+.mapa a:hover{transform:translateY(-3px);border-color:#2563eb}
+.mapa b{display:block;font-size:1rem;margin-bottom:.3rem}
+.mapa span{color:#64748b;font-size:.86rem;line-height:1.45}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:1.75rem;margin-bottom:1.75rem;box-shadow:0 6px 24px rgba(15,23,42,.05);scroll-margin-top:100px}
+.badge{display:inline-block;background:#eff6ff;color:#1d4ed8;font-size:.75rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:.3rem .7rem;border-radius:999px;margin-bottom:.7rem}
+.badge.wpp{background:#dcfce7;color:#15803d}.badge.hot{background:#fef3c7;color:#b45309}.badge.pink{background:#fce7f3;color:#be185d}
+.card h2{font-size:1.45rem;color:#0f172a;margin:0 0 .4rem}
+.card .sub{color:#64748b;margin:0 0 1.25rem;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem}
+label{display:block;font-size:.86rem;font-weight:700;color:#334155;margin-bottom:.35rem}
+input,select{width:100%;padding:.68rem .85rem;border:1px solid #cbd5e1;border-radius:10px;font-size:.96rem;box-sizing:border-box;background:#fff;color:#0f172a}
+input:focus,select:focus{outline:2px solid #93c5fd;border-color:#2563eb}
+.btn{margin-top:1.35rem;width:100%;background:#2563eb;color:#fff;border:none;padding:.9rem 1rem;border-radius:12px;font-weight:800;font-size:1rem;cursor:pointer}
+.btn:hover{filter:brightness(1.08)}.btn.wpp{background:#16a34a}.btn.hot{background:#d97706}.btn.pink{background:#db2777}
+.result{margin-top:1.35rem;display:none}
+.bloco{background:#f8fafc;border:1px dashed #94a3b8;border-radius:12px;padding:1rem;margin-bottom:1rem}
+.bloco h3{margin:0 0 .6rem;font-size:1rem;color:#0f172a}
+.pre{white-space:pre-wrap;background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:.85rem;font-size:.93rem;line-height:1.6;color:#1e293b;margin:0 0 .7rem}
+.copy{background:#0f172a;color:#fff;border:none;padding:.55rem 1rem;border-radius:8px;font-weight:700;font-size:.86rem;cursor:pointer}
+.aviso{background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:10px;padding:.8rem 1rem;font-size:.88rem;line-height:1.55;margin-top:1rem}
+.erro{background:#fef2f2;border:1px solid #fecaca;color:#b91c1c;border-radius:10px;padding:.8rem 1rem;font-size:.9rem;margin-top:1rem;display:none}
+table{width:100%;border-collapse:collapse;font-size:.95rem}
+td{padding:.5rem .25rem;border-bottom:1px solid #e2e8f0;color:#334155}
+td:last-child{text-align:right;font-weight:700;color:#0f172a}
+.total td{font-size:1.05rem;border-top:2px solid #0f172a}
+.cta{display:block;margin-top:.9rem;text-align:center;background:#0f172a;color:#fff!important;text-decoration:none;padding:.7rem;border-radius:10px;font-weight:700}
+</style>
+</head>
+<body>
+<Header />
+<main class="wrap">
+<div class="hero">
+<h1>Ferramentas gratuitas para vender mais com IA</h1>
+<p>Sem cadastro e sem custo: preencha, gere e copie. Tudo roda no seu navegador.</p>
+</div>
+
+<nav class="mapa" aria-label="Mapa das ferramentas">
+<a href="#oferta"><b>🔥 Gerador de Oferta</b><span>Copy de afiliado em 3 versões, com desconto calculado.</span></a>
+<a href="#ganchos"><b>🎬 Ganchos Virais</b><span>12 aberturas de vídeo por ângulo de venda.</span></a>
+<a href="#prompt"><b>💬 Prompt WhatsApp</b><span>Prompt especialista para atendimento com IA.</span></a>
+<a href="#calculadora"><b>🧮 Calculadora Universal</b><span>Lucro e margem em qualquer canal de venda.</span></a>
+<a href="#legenda"><b>#️⃣ Legenda + Hashtags</b><span>Legenda pronta e 15 hashtags sem spam.</span></a>
+</nav>
+
+<section class="card" id="oferta">
+<span class="badge hot">Afiliados • Copy de oferta</span>
+<h2>Gerador de Oferta para Afiliados</h2>
+<p class="sub">Três versões prontas para o canal que você usa, com o desconto calculado a partir dos preços reais que você informar.</p>
+<div class="grid">
+<div><label>Produto *</label><input id="ofProd" placeholder="Ex: Spray de óleo 500ml"></div>
+<div><label>Benefício principal *</label><input id="ofBen" placeholder="Ex: controla o óleo sem fazer sujeira"></div>
+<div><label>Público</label><input id="ofPub" placeholder="Ex: quem usa airfryer todo dia"></div>
+<div><label>Loja</label><select id="ofLoja"><option>Shopee</option><option>Mercado Livre</option><option>Magalu</option><option>TikTok Shop</option><option>Amazon</option><option>Outra loja</option></select></div>
+<div><label>Preço de (R$)</label><input id="ofDe" type="number" step="0.01" min="0" placeholder="39,90"></div>
+<div><label>Preço por (R$) *</label><input id="ofPor" type="number" step="0.01" min="0" placeholder="19,90"></div>
+<div><label>Cupom (opcional)</label><input id="ofCupom" placeholder="Ex: CASA10"></div>
+<div><label>Frete grátis?</label><select id="ofFrete"><option value="nao">Não / não sei</option><option value="sim">Sim</option></select></div>
+<div><label>Seu link de afiliado *</label><input id="ofLink" placeholder="Cole seu link"></div>
+<div><label>Canal</label><select id="ofCanal"><option>WhatsApp</option><option>Telegram</option><option>Instagram</option><option>TikTok</option></select></div>
+<div><label>Tom</label><select id="ofTom"><option value="urgente">Urgente</option><option value="amigavel">Amigável</option><option value="premium">Premium</option><option value="direto">Direto</option></select></div>
+</div>
+<button class="btn hot" id="btnOferta">Gerar 3 versões de copy</button>
+<div class="erro" id="erroOferta"></div>
+<div class="result" id="resOferta"></div>
+</section>
+
+<section class="card" id="ganchos">
+<span class="badge">Vídeos curtos</span>
+<h2>Gerador de Ganchos Virais</h2>
+<p class="sub">12 aberturas profissionais agrupadas por ângulo: dor, curiosidade, prova, economia e erro comum.</p>
+<div class="grid">
+<div><label>Produto *</label><input id="gaProd" placeholder="Ex: mini processador elétrico"></div>
+<div><label>Dor que resolve *</label><input id="gaDor" placeholder="Ex: perder tempo picando alho"></div>
+<div><label>Benefício *</label><input id="gaBen" placeholder="Ex: tritura em 5 segundos"></div>
+<div><label>Público</label><input id="gaPub" placeholder="Ex: quem cozinha todo dia"></div>
+<div><label>Formato do vídeo</label><select id="gaFormato"><option>Review</option><option>Unboxing</option><option>Comparativo</option><option>Problema e solução</option><option>Antes e depois</option></select></div>
+</div>
+<button class="btn" id="btnGanchos">Gerar 12 ganchos</button>
+<div class="erro" id="erroGanchos"></div>
+<div class="result" id="resGanchos"></div>
+<a class="cta" href="https://iscavideo.com.br" target="_blank" rel="noopener">Transformar o gancho em vídeo no IscaVideo →</a>
+</section>
+
+<section class="card" id="prompt">
+<span class="badge wpp">Atendimento com IA</span>
+<h2>Gerador de Prompt para WhatsApp</h2>
+<p class="sub">Prompt especialista completo: qualificação, objeções, fechamento, regras contra invenção e exemplos de conversa.</p>
+<div class="grid">
+<div><label>Nome do negócio *</label><input id="prNeg" placeholder="Ex: Studio Beleza da Ana"></div>
+<div><label>Segmento</label><input id="prSeg" placeholder="Ex: salão de beleza"></div>
+<div><label>O que você vende *</label><input id="prOferta" placeholder="Ex: corte, escova e hidratação"></div>
+<div><label>Objetivo principal</label><select id="prObj"><option value="vender">Vender</option><option value="agendar">Agendar horário</option><option value="qualificar">Qualificar leads</option><option value="suporte">Suporte ao cliente</option></select></div>
+<div><label>Tom de voz</label><select id="prTom"><option>acolhedor e direto</option><option>consultivo e profissional</option><option>ágil e focado em fechar</option><option>descontraído, como uma amiga</option><option>premium e elegante</option></select></div>
+<div><label>Horário de atendimento</label><input id="prHora" placeholder="Ex: seg a sex, 9h às 18h"></div>
+<div><label>Formas de pagamento</label><input id="prPag" placeholder="Ex: Pix, cartão em até 3x"></div>
+<div><label>Quando chamar um humano?</label><input id="prHumano" placeholder="Ex: reclamação, desconto ou pedido fora do padrão"></div>
+</div>
+<button class="btn wpp" id="btnPrompt">Gerar prompt especialista</button>
+<div class="erro" id="erroPrompt"></div>
+<div class="result" id="resPrompt"></div>
+<a class="cta" href="https://seamavi.com.br" target="_blank" rel="noopener">Automatizar no Seamavi Atende →</a>
+</section>
+
+<section class="card" id="calculadora">
+<span class="badge">E-commerce • Qualquer canal</span>
+<h2>Calculadora Universal de Lucro</h2>
+<p class="sub">Serve para Shopee, Mercado Livre, TikTok Shop, Amazon, Magalu, seu site próprio ou qualquer outro canal. As taxas abaixo são só um exemplo editável.</p>
+<div class="grid">
+<div><label>Canal de venda</label><select id="caCanal"><option>Shopee</option><option>Mercado Livre</option><option>TikTok Shop</option><option>Amazon</option><option>Magalu</option><option>Site próprio</option><option>Outro canal</option></select></div>
+<div><label>Preço de venda (R$) *</label><input id="caPreco" type="number" step="0.01" min="0" value="79.90"></div>
+<div><label>Custo do produto (R$) *</label><input id="caCusto" type="number" step="0.01" min="0" value="28"></div>
+<div><label>Taxa do canal (%)</label><input id="caTaxa" type="number" step="0.1" min="0" value="14"></div>
+<div><label>Taxa fixa por venda (R$)</label><input id="caFixa" type="number" step="0.01" min="0" value="4"></div>
+<div><label>Frete que você paga (R$)</label><input id="caFrete" type="number" step="0.01" min="0" value="0"></div>
+<div><label>Embalagem (R$)</label><input id="caEmb" type="number" step="0.01" min="0" value="1.50"></div>
+<div><label>Imposto (%)</label><input id="caImp" type="number" step="0.1" min="0" value="0"></div>
+<div><label>Anúncio por venda (R$)</label><input id="caAds" type="number" step="0.01" min="0" value="0"></div>
+<div><label>Quantidade vendida</label><input id="caQtd" type="number" step="1" min="1" value="100"></div>
+<div><label>Margem alvo (%)</label><input id="caAlvo" type="number" step="1" min="0" max="90" value="30"></div>
+</div>
+<button class="btn" id="btnCalc">Calcular lucro e margem</button>
+<div class="erro" id="erroCalc"></div>
+<div class="result" id="resCalc"></div>
+<div class="aviso">⚠️ As taxas das plataformas mudam com frequência e variam por categoria e plano. Confira sempre a taxa atual no painel do canal antes de precificar.</div>
+</section>
+
+<section class="card" id="legenda">
+<span class="badge pink">Redes sociais</span>
+<h2>Gerador de Legenda + Hashtags</h2>
+<p class="sub">Legenda pronta para postar e 15 hashtags relevantes, sem spam e sem repetir palavra.</p>
+<div class="grid">
+<div><label>Produto ou tema *</label><input id="leProd" placeholder="Ex: mini processador elétrico"></div>
+<div><label>Benefício *</label><input id="leBen" placeholder="Ex: tempero pronto em 5 segundos"></div>
+<div><label>Rede social</label><select id="leRede"><option>Instagram</option><option>TikTok</option><option>YouTube Shorts</option><option>Facebook</option></select></div>
+<div><label>Tom</label><select id="leTom"><option value="amigavel">Amigável</option><option value="urgente">Urgente</option><option value="premium">Premium</option><option value="direto">Direto</option></select></div>
+</div>
+<button class="btn pink" id="btnLegenda">Gerar legenda e hashtags</button>
+<div class="erro" id="erroLegenda"></div>
+<div class="result" id="resLegenda"></div>
+</section>
+</main>
+<Footer />
+
+<script>
+const $=id=>document.getElementById(id);
+const val=id=>$(id).value.trim();
+const num=id=>parseFloat(String($(id).value).replace(',','.'))||0;
+const brl=v=>v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+function erro(id,msg){const e=$(id);e.textContent=msg;e.style.display=msg?'block':'none';}
+function bloco(titulo,texto){return `<div class="bloco"><h3>${titulo}</h3><div class="pre">${texto}</div><button class="copy" data-copy>Copiar</button></div>`;}
+document.addEventListener('click',async e=>{
+  const b=e.target.closest('[data-copy]'); if(!b) return;
+  const texto=b.parentElement.querySelector('.pre').innerText;
+  try{await navigator.clipboard.writeText(texto);b.textContent='Copiado ✓';setTimeout(()=>b.textContent='Copiar',1800);}catch{ b.textContent='Selecione e copie'; }
+});
+
+/* 1) Oferta */
+$('btnOferta').onclick=()=>{
+  const prod=val('ofProd'),ben=val('ofBen'),pub=val('ofPub'),loja=val('ofLoja'),de=num('ofDe'),por=num('ofPor'),cupom=val('ofCupom'),frete=val('ofFrete')==='sim',link=val('ofLink'),canal=val('ofCanal'),tom=val('ofTom');
+  if(!prod||!ben||!por||!link) return erro('erroOferta','Preencha produto, benefício, preço por e seu link para gerar a copy.');
+  erro('erroOferta','');
+  const desc=de>por?Math.round((1-por/de)*100):0;
+  const preco=de>por?`De ${brl(de)} por ${brl(por)} (${desc}% OFF)`:`Por ${brl(por)}`;
+  const extras=[frete?'🚚 Frete grátis':null,cupom?`🎟️ Cupom: ${cupom}`:null].filter(Boolean).join('\n');
+  const abertura={urgente:'🔥 CORRE que o preço caiu!',amigavel:'Olha essa dica boa pra você 😍',premium:'✨ Seleção especial para quem valoriza qualidade',direto:'Oferta direta, sem enrolação:'}[tom];
+  const curta=`${abertura}\n${prod} — ${ben}.\n💰 ${preco} na ${loja}${extras?'\n'+extras:''}\n👉 ${link}`;
+  const completa=`${abertura}\n\n${pub?`Se você é de ${pub}, presta atenção: `:''}o ${prod} ${ben}, sem complicação e sem gastar muito.\n\n💰 ${preco} na ${loja}${extras?'\n'+extras:''}\n\n⚠️ Preço e estoque podem mudar a qualquer momento na loja. Confira as condições no link antes de finalizar.\n\n👉 Garanta o seu: ${link}`;
+  const story=`${prod} 😱\n${ben}\n💰 ${preco}${frete?'\n🚚 Frete grátis':''}${cupom?`\n🎟️ Cupom ${cupom}`:''}\n👆 Link na bio / arrasta pra cima\n${link}`;
+  const r=$('resOferta');r.style.display='block';
+  r.innerHTML=bloco(`Versão curta — ${canal}`,curta)+bloco('Versão completa',completa)+bloco('Versão story / status',story);
+};
+
+/* 2) Ganchos */
+$('btnGanchos').onclick=()=>{
+  const prod=val('gaProd'),dor=val('gaDor'),ben=val('gaBen'),pub=val('gaPub'),formato=val('gaFormato').toLowerCase();
+  if(!prod||!dor||!ben) return erro('erroGanchos','Preencha produto, dor e benefício para gerar os ganchos.');
+  erro('erroGanchos','');
+  const grupos={
+    '🎯 Dor':[`Você ainda sofre com ${dor}? Olha isso.`,`Se ${dor} te irrita todo dia, esse vídeo é pra você.`,`Chega de ${dor}. Testei o ${prod} e olha o resultado.`],
+    '🤔 Curiosidade':[`Ninguém te conta isso sobre o ${prod}...`,`O que acontece quando você usa o ${prod} pela primeira vez?`,`Eu não acreditava até testar: ${ben}.`],
+    '✅ Prova':[`Testei na prática: ${ben}. Sem edição, sem truque.`,`${formato==='antes e depois'?'Antes e depois':'Review honesto'} do ${prod}: vale a pena mesmo?`],
+    '💰 Economia':[`Quanto você já gastou tentando resolver ${dor}? Isso aqui custa menos.`,`${pub?`Pra ${pub}: `:''}${ben} gastando pouco.`],
+    '⚠️ Erro comum':[`O erro que todo mundo comete com ${dor} (e como evitar).`,`Para de fazer do jeito difícil: ${ben} assim, ó.`]
+  };
+  let todos=[];let html='';
+  for(const [g,lista] of Object.entries(grupos)){html+=bloco(g,lista.map((h,i)=>`${i+1}. ${h}`).join('\n'));todos.push(g+'\n'+lista.join('\n'));}
+  const r=$('resGanchos');r.style.display='block';
+  r.innerHTML=html+bloco('📋 Todos os 12 ganchos',todos.join('\n\n'));
+};
+
+/* 3) Prompt WhatsApp */
+$('btnPrompt').onclick=()=>{
+  const neg=val('prNeg'),seg=val('prSeg')||'negócio local',oferta=val('prOferta'),obj=val('prObj'),tom=val('prTom'),hora=val('prHora')||'horário comercial',pag=val('prPag')||'a combinar',humano=val('prHumano')||'reclamação, pedido de desconto ou qualquer situação fora do padrão';
+  if(!neg||!oferta) return erro('erroPrompt','Preencha o nome do negócio e o que você vende.');
+  erro('erroPrompt','');
+  const objetivo={vender:'conduzir o cliente até a compra, sem pressionar',agendar:'conduzir o cliente até o agendamento confirmado',qualificar:'entender a necessidade e separar quem está pronto para comprar',suporte:'resolver dúvidas e problemas com rapidez e empatia'}[obj];
+  const prompt=`Você é o atendente virtual do ${neg} (${seg}), no WhatsApp. Seu tom é ${tom}, com mensagens curtas, claras e naturais, como uma pessoa de verdade — nunca robótico.
+
+OBJETIVO: ${objetivo}.
+OFERTA: ${oferta}.
+HORÁRIO: ${hora}. Fora desse horário, avise com gentileza e registre o pedido.
+PAGAMENTO: ${pag}.
+
+FLUXO DE ATENDIMENTO
+1. Cumprimente pelo nome, se souber, e pergunte como pode ajudar.
+2. Qualifique com no máximo 3 perguntas, uma por vez: o que a pessoa procura, para quando precisa e qual a maior preocupação dela.
+3. Apresente a opção ideal para o caso dela, com benefício primeiro e preço depois, sempre com transparência.
+4. Trate objeções com empatia: reconheça, responda com fato e ofereça uma alternativa. Nunca discuta.
+5. Feche com uma pergunta simples de escolha: "Prefere que eu reserve agora ou te mando os detalhes primeiro?"
+6. Confirme o resumo do pedido/agendamento antes de encerrar.
+
+REGRAS OBRIGATÓRIAS
+- Nunca invente preço, prazo, estoque, endereço ou condição que não esteja nas informações acima. Se não souber, diga que vai confirmar com a equipe.
+- Nunca prometa desconto, brinde ou resultado garantido.
+- Não peça senha, código de verificação ou dados de cartão pelo WhatsApp.
+- Se o cliente pedir um humano, ou em caso de ${humano}, transfira para a equipe avisando o cliente.
+- Use no máximo 1 emoji por mensagem e evite textos longos.
+
+EXEMPLOS DE TOM
+Cliente: "Quanto custa?"
+Você: "Oi! Depende do que você precisa 😊 Me conta rapidinho o que você procura que eu te passo o valor certinho."
+Cliente: "Tá caro."
+Você: "Entendo! Posso te mostrar uma opção mais em conta ou parcelar pra facilitar. Qual fica melhor pra você?"`;
+  const r=$('resPrompt');r.style.display='block';
+  r.innerHTML=bloco('Prompt especialista pronto para colar',prompt);
+};
+
+/* 4) Calculadora */
+$('btnCalc').onclick=()=>{
+  const canal=val('caCanal'),preco=num('caPreco'),custo=num('caCusto'),taxa=num('caTaxa'),fixa=num('caFixa'),frete=num('caFrete'),emb=num('caEmb'),imp=num('caImp'),ads=num('caAds'),qtd=Math.max(1,num('caQtd')),alvo=num('caAlvo');
+  if(!preco||!custo) return erro('erroCalc','Informe o preço de venda e o custo do produto.');
+  erro('erroCalc','');
+  const vTaxa=preco*taxa/100, vImp=preco*imp/100;
+  const custos=custo+vTaxa+fixa+frete+emb+vImp+ads;
+  const lucro=preco-custos, margem=preco?lucro/preco*100:0, markup=custo?preco/custo:0;
+  const fixos=custo+fixa+frete+emb+ads, variavel=(taxa+imp)/100;
+  const precoAlvo=(1-variavel-alvo/100)>0?fixos/(1-variavel-alvo/100):0;
+  const equilibrio=lucro>0?Math.ceil(1000/lucro):0;
+  const linhas=[
+    ['Receita por unidade',brl(preco)],['Custo do produto','− '+brl(custo)],
+    [`Taxa do canal (${taxa}%)`,'− '+brl(vTaxa)],['Taxa fixa','− '+brl(fixa)],
+    ['Frete','− '+brl(frete)],['Embalagem','− '+brl(emb)],
+    [`Imposto (${imp}%)`,'− '+brl(vImp)],['Anúncio por venda','− '+brl(ads)],
+  ];
+  const r=$('resCalc');r.style.display='block';
+  r.innerHTML=`<div class="bloco"><h3>Resultado — ${canal}</h3><table>
+    ${linhas.map(l=>`<tr><td>${l[0]}</td><td>${l[1]}</td></tr>`).join('')}
+    <tr class="total"><td>Lucro por unidade</td><td style="color:${lucro>=0?'#15803d':'#b91c1c'}">${brl(lucro)}</td></tr>
+    <tr><td>Margem de lucro</td><td>${margem.toFixed(1).replace('.',',')}%</td></tr>
+    <tr><td>Markup sobre o custo</td><td>${markup.toFixed(2).replace('.',',')}x</td></tr>
+    <tr><td>Lucro em ${qtd} unidades</td><td>${brl(lucro*qtd)}</td></tr>
+    <tr><td>Unidades para lucrar R$ 1.000</td><td>${lucro>0?equilibrio+' un.':'— (sem lucro por unidade)'}</td></tr>
+    <tr><td>Preço mínimo p/ margem de ${alvo}%</td><td>${precoAlvo?brl(precoAlvo):'—'}</td></tr>
+  </table></div>`;
+};
+
+/* 5) Legenda + hashtags */
+$('btnLegenda').onclick=()=>{
+  const prod=val('leProd'),ben=val('leBen'),rede=val('leRede'),tom=val('leTom');
+  if(!prod||!ben) return erro('erroLegenda','Preencha o produto/tema e o benefício.');
+  erro('erroLegenda','');
+  const abertura={amigavel:`Gente, olha isso 😍`,urgente:`Corre que vale a pena 🔥`,premium:`Qualidade que se percebe nos detalhes ✨`,direto:`Direto ao ponto:`}[tom];
+  const legenda=`${abertura}\n${prod}: ${ben}.\nSalva esse post pra não perder e marca quem precisa ver isso 👇\nLink na bio para garantir o seu.`;
+  const base=prod.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9 ]/g,'').split(' ').filter(w=>w.length>2);
+  const tags=[...new Set([...base,'achadinhos','ofertas','promocao','comprasonline','dicasdecompra','utilidades','casaeorganizacao','vendasonline','afiliados','shopee','tiktokshop','mercadolivre','produtosvirais','valeapena'])].slice(0,15);
+  const hashtags=tags.map(t=>'#'+t).join(' ');
+  const r=$('resLegenda');r.style.display='block';
+  r.innerHTML=bloco(`Legenda — ${rede}`,legenda)+bloco('15 hashtags',hashtags)+bloco('Tudo junto',legenda+'\n\n'+hashtags);
+};
+</script>
+</body>
 </html>
