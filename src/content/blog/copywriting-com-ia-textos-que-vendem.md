@@ -3,7 +3,7 @@ title: 'Copywriting com Inteligência Artificial: Como Escrever Ofertas que Desp
 description: 'Aprenda as estruturas clássicas de persuasão aplicadas junto com IA para criar títulos, descrições e chamadas que aumentam os cliques nos seus produtos.'
 pubDate: '2026-12-06'
 category: 'Prompts'
-heroImage: '../../assets/capa-copywriting-ia.jpg'
+heroImage: 'https://images.pexels.com/photos/7120865/pexels-photo-7120865.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 O **copywriting** é a arte de escrever textos focados em levar o leitor a tomar uma decisão — seja clicar em um link, assistir a um vídeo até o final ou pedir um orçamento no WhatsApp. Quando você combina técnicas clássicas de persuasão com Inteligência Artificial, produz anúncios de alto impacto em poucos minutos.

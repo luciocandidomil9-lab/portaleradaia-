@@ -2,7 +2,7 @@
 title: "Como Encontrar Produtos Virais na Shopee e TikTok Shop Antes da Concorrência"
 description: "Aprenda métodos práticos para identificar produtos com alta demanda, boas comissões e forte potencial de viralização em vídeos curtos."
 pubDate: "2026-12-14"
-heroImage: "../../assets/capa-tiktok-shopee.jpg"
+heroImage: 'https://images.pexels.com/photos/4440846/pexels-photo-4440846.jpeg?auto=compress&cs=tinysrgb&w=1200'
 category: 'Vendas & Marketplaces'
 ---
 

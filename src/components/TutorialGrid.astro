@@ -5,7 +5,7 @@ const { posts, titulo='Trilhas e guias práticos', subtitulo='Conteúdo evergree
 <section class="sec"><div class="wrap">
 <header class="sec-head"><div><h2>{titulo}</h2><p>{subtitulo}</p></div><a href="/blog">Ver todos →</a></header>
 <div class="grid">{posts.map((post:any)=>(<article class="card">
-{post.data.heroImage && <a href={`/blog/${post.id}/`}><img src={post.data.heroImage.src} alt={post.data.title} loading="lazy"/></a>}
+{post.data.heroImage && <a href={`/blog/${post.id}/`}><img src={(typeof post.data.heroImage === 'string' ? post.data.heroImage : post.data.heroImage.src)} alt={post.data.title} loading="lazy"/></a>}
 <div class="card-body"><span class="tag">{post.data.category ?? 'Guia prático'}</span>
 <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
 <p>{post.data.description}</p>

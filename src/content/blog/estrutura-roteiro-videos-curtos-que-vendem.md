@@ -2,7 +2,7 @@
 title: "A Estrutura de 3 Passos Para Roteiros de Vídeos Curtos que Geram Cliques"
 description: "Veja como organizar os primeiros 3 segundos, a demonstração e a chamada para ação para aumentar a retenção no TikTok, Reels e Shorts."
 pubDate: "2026-12-18"
-heroImage: "../../assets/capa-videos-curtos.jpg"
+heroImage: 'https://images.pexels.com/photos/7514811/pexels-photo-7514811.jpeg?auto=compress&cs=tinysrgb&w=1200'
 category: 'Vídeos Curtos'
 ---
 

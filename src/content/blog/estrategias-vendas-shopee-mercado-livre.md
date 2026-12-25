@@ -3,7 +3,7 @@ title: '5 Estratégias Práticas Para Aumentar Suas Vendas na Shopee e no Mercad
 description: 'Aprenda como otimizar títulos, melhorar a taxa de conversão dos anúncios e usar canais externos para atrair compradores qualificados nos marketplaces.'
 pubDate: '2026-12-04'
 category: 'Vendas & Marketplaces'
-heroImage: '../../assets/capa-ia-negocios.jpg'
+heroImage: 'https://images.pexels.com/photos/7289727/pexels-photo-7289727.jpeg?auto=compress&cs=tinysrgb&w=1200'
 
 ---
 

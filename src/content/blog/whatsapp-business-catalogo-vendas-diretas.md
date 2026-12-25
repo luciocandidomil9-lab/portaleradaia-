@@ -3,7 +3,7 @@ title: 'WhatsApp Business Profissional: Como Configurar Catálogo e Respostas R�
 description: 'Transforme seu perfil comercial no WhatsApp em uma vitrine organizada que passa confiança imediata e agiliza o fechamento de vendas.'
 pubDate: '2026-12-06'
 category: 'Automação & WhatsApp'
-heroImage: '../../assets/capa-catalogo-whatsapp.jpg'
+heroImage: 'https://images.pexels.com/photos/6214479/pexels-photo-6214479.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Quando um cliente clica no seu link vindo de uma rede social ou artigo, o perfil do seu **WhatsApp Business** funciona como a fachada da sua loja. Um perfil bem configurado transmite credibilidade imediata e evita perguntas repetitivas sobre preços e fotos.

@@ -3,7 +3,7 @@ title: '7 Prompts Prontos Para Criar Textos de Vendas, Ganchos Virais e Resposta
 description: 'Copie e adapte estes comandos testados para gerar roteiros de vídeos curtos, descrições de produtos e mensagens de fechamento que aumentam sua conversão.'
 pubDate: '2026-12-05'
 category: 'Prompts'
-heroImage: '../../assets/capa-prompts-vendas.jpg'
+heroImage: 'https://images.pexels.com/photos/7674950/pexels-photo-7674950.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 A qualidade da resposta que você recebe de qualquer Inteligência Artificial depende diretamente da clareza do comando (**prompt**) que você entrega. Pedidos genéricos como *"crie um texto para vender meu produto"* geram frases clichês que não convencem ninguém.

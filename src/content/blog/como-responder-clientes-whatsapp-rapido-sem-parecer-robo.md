@@ -2,7 +2,7 @@
 title: "Como Responder Clientes no WhatsApp em Segundos Sem Parecer um Robô"
 description: "Descubra como unir velocidade no atendimento automático com linguagem natural para evitar que o cliente compre no concorrente."
 pubDate: "2026-12-16"
-heroImage: "../../assets/capa-automacao-geral.jpg"
+heroImage: 'https://images.pexels.com/photos/28841475/pexels-photo-28841475.jpeg?auto=compress&cs=tinysrgb&w=1200'
 category: 'Automação & WhatsApp'
 ---
 

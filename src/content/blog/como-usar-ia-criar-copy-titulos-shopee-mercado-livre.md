@@ -2,7 +2,7 @@
 title: "Como Usar IA Para Criar Títulos e Descrições que Vendem Mais na Shopee e Mercado Livre"
 description: "Aprenda a estruturar títulos com palavras-chave de busca e descrições persuasivas usando Inteligência Artificial para aumentar cliques e conversões em marketplaces."
 pubDate: "2026-12-21"
-heroImage: "../../assets/capa-copywriting-ia.jpg"
+heroImage: 'https://images.pexels.com/photos/7679662/pexels-photo-7679662.jpeg?auto=compress&cs=tinysrgb&w=1200'
 category: 'Vendas & Marketplaces'
 ---
 

@@ -3,7 +3,7 @@ title: 'Funil de Vendas Simples: Como Conduzir o Cliente do Primeiro Clique Até
 description: 'Veja como estruturar as três etapas essenciais de um funil digital enxuto para aumentar suas conversões sem precisar de ferramentas complexas.'
 pubDate: '2026-12-06'
 category: 'Vendas & Marketplaces'
-heroImage: '../../assets/capa-funil-vendas.jpg'
+heroImage: 'https://images.pexels.com/photos/4174746/pexels-photo-4174746.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Muitos empreendedores acreditam que um **funil de vendas** exige softwares caros e dezenas de páginas complicadas. Na prática, um funil nada mais é do que o caminho organizado que um desconhecido percorre desde o momento em que descobre o seu conteúdo até o instante em que realiza o pagamento.

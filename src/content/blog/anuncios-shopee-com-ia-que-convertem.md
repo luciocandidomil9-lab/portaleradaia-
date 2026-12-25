@@ -3,7 +3,7 @@ title: 'Como Usar Inteligência Artificial Para Criar Anúncios de Produtos na S
 description: 'Aprenda a estruturar títulos buscáveis, descrições persuasivas e vídeos curtos usando IA para destacar seus produtos e vender mais na Shopee.'
 pubDate: '2026-12-08'
 category: 'Vendas & Marketplaces'
-heroImage: '../../assets/capa-ia-negocios.jpg'
+heroImage: 'https://images.pexels.com/photos/6608880/pexels-photo-6608880.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Vender na **Shopee** exige muito mais do que apenas cadastrar um produto com preço competitivo. Com milhares de anúncios disputando a atenção do comprador na mesma página, vence quem consegue aparecer nas buscas internas e convencer o cliente em poucos segundos.

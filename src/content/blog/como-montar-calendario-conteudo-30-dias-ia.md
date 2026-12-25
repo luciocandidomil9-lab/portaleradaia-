@@ -3,7 +3,7 @@ title: 'Como Montar um Calendário de Conteúdo de 30 Dias em 20 Minutos Usando 
 description: 'Acabe com o bloqueio criativo organizando um mês inteiro de postagens estratégicas para atrair seguidores qualificados e gerar vendas recorrentes.'
 pubDate: '2026-12-06'
 category: 'Vídeos Curtos'
-heroImage: '../../assets/capa-calendario-conteudo.jpg'
+heroImage: 'https://images.pexels.com/photos/5124873/pexels-photo-5124873.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 A falta de constância é o principal motivo pelo qual perfis comerciais e canais de afiliados perdem alcance nas redes sociais. Quando você decide o que postar apenas na hora em que abre o aplicativo, acaba improvisando ou ficando dias sem publicar.

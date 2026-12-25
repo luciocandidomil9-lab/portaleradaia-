@@ -3,7 +3,7 @@ title: 'Como Transformar Links de Produtos em Vídeos Curtos Sem Saber Editar'
 description: 'Descubra como afiliados e lojistas convertem páginas de produtos da Shopee, Mercado Livre e TikTok Shop em vídeos verticais prontos para postar todos os dias.'
 pubDate: '2026-12-14'
 category: 'Vídeos Curtos'
-heroImage: '../../assets/capa-videos-curtos.jpg'
+heroImage: 'https://images.pexels.com/photos/11025649/pexels-photo-11025649.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Quem divulga produtos na internet sabe que o **vídeo curto** é o formato que gera mais alcance gratuito hoje. No entanto, o maior obstáculo para manter constância no TikTok, Instagram Reels e YouTube Shorts é o tempo gasto para gravar, cortar, legendar e narrar cada peça manualmente.

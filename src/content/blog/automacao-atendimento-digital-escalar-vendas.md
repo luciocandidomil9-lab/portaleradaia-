@@ -3,7 +3,7 @@ title: 'Automação no Atendimento Digital: Como Atender 10 Vezes Mais Clientes 
 description: 'Veja como equilibrar respostas automáticas inteligentes e atendimento personalizado para aumentar a satisfação do cliente e fechar mais vendas.'
 pubDate: '2026-12-05'
 category: 'Automação & WhatsApp'
-heroImage: '../../assets/capa-automacao-geral.jpg'
+heroImage: 'https://images.pexels.com/photos/7682341/pexels-photo-7682341.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Existe um mito comum entre pequenos empreendedores de que automatizar o atendimento torna a empresa fria ou robótica. Na realidade, o que mais frustra o consumidor moderno é **enviar uma mensagem e ficar horas sem resposta** enquanto decide onde comprar.

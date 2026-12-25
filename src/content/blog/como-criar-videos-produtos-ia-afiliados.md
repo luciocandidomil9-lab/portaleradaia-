@@ -3,7 +3,7 @@ title: 'Como Criar Vídeos de Produtos com IA que Realmente Vendem como Afiliado
 description: 'Descubra como estruturar vídeos verticais de alta conversão para TikTok Shop, Shopee e Reels combinando IA e mídias reais sem deformar os produtos.'
 pubDate: '2026-12-06'
 category: 'Vídeos Curtos'
-heroImage: '../../assets/capa-videos-curtos.jpg'
+heroImage: 'https://images.pexels.com/photos/13929769/pexels-photo-13929769.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 

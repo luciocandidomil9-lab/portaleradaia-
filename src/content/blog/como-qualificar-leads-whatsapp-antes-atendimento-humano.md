@@ -2,7 +2,7 @@
 title: "Como Qualificar Leads no WhatsApp Antes de Passar Para o Atendimento Humano"
 description: "Aprenda a estruturar uma triagem inteligente no WhatsApp para filtrar curiosos, identificar clientes prontos para comprar e acelerar o fechamento comercial."
 pubDate: "2026-12-23"
-heroImage: "../../assets/capa-catalogo-whatsapp.jpg"
+heroImage: 'https://images.pexels.com/photos/9898392/pexels-photo-9898392.jpeg?auto=compress&cs=tinysrgb&w=1200'
 category: 'Automação & WhatsApp'
 ---
 

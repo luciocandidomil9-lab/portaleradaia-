@@ -3,7 +3,7 @@ title: 'Tráfego Orgânico: 5 Formas Práticas de Atrair Clientes Todos os Dias 
 description: 'Aprenda como combinar vídeos curtos, artigos otimizados para o Google e atendimento ágil para construir um fluxo contínuo de visitantes qualificados.'
 pubDate: '2026-12-06'
 category: 'Vídeos Curtos'
-heroImage: '../../assets/capa-seo-google.jpg'
+heroImage: 'https://images.pexels.com/photos/5585795/pexels-photo-5585795.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Depender exclusivamente de anúncios pagos exige investimento diário constante: no momento em que você pausa a campanha, as visitas param. O **tráfego orgânico**, por outro lado, funciona como um ativo acumulativo que continua trazendo interessados meses depois de o conteúdo ser publicado.

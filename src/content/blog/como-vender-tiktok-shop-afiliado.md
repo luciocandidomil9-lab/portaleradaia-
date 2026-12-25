@@ -3,7 +3,7 @@ title: 'Como Vender no TikTok Shop Como Afiliado Sem Precisar Aparecer'
 description: 'Descubra estratégias práticas para criar vídeos de produtos que convertem no TikTok Shop, escolher itens com alta demanda e escalar suas comissões sem mostrar o rosto.'
 pubDate: '2026-12-04'
 category: 'Vendas & Marketplaces'
-heroImage: '../../assets/capa-videos-curtos.jpg'
+heroImage: 'https://images.pexels.com/photos/9413651/pexels-photo-9413651.jpeg?auto=compress&cs=tinysrgb&w=1200'
 
 ---
 

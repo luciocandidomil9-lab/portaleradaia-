@@ -3,7 +3,7 @@ title: 'Marketing de Afiliados Para Iniciantes: Como Começar do Zero e Gerar Su
 description: 'Entenda como funciona o mercado de afiliados no Brasil, como escolher bons produtos na Shopee, Amazon e TikTok Shop e evitar os erros que travam quem está começando.'
 pubDate: '2026-12-06'
 category: 'Vendas & Marketplaces'
-heroImage: '../../assets/capa-afiliado-iniciante.jpg'
+heroImage: 'https://images.pexels.com/photos/7034387/pexels-photo-7034387.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 O **marketing de afiliados** permite que qualquer pessoa divulgue produtos físicos ou digitais de grandes plataformas e receba uma comissão por cada venda realizada através do seu link exclusivo. Você não precisa fabricar produtos, gerenciar estoque nem cuidar da entrega.

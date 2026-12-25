@@ -2,7 +2,7 @@
 title: "Como Criar Vídeos de Review de Produtos Sem Aparecer Usando Inteligência Artificial"
 description: "Guia completo com roteiro, ferramentas de narração neural, edição dinâmica e métricas de retenção para criar reviews que convertem sem mostrar o rosto."
 pubDate: "2026-12-26"
-heroImage: "../../assets/capa-videos-curtos.jpg"
+heroImage: 'https://images.pexels.com/photos/13929364/pexels-photo-13929364.jpeg?auto=compress&cs=tinysrgb&w=1200'
 category: 'Vídeos Curtos'
 ---
 

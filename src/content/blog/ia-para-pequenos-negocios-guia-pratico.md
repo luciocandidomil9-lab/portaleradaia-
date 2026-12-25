@@ -3,7 +3,7 @@ title: 'Como Usar Inteligência Artificial em Pequenos Negócios Para Economizar
 description: 'Descubra aplicações práticas de Inteligência Artificial que pequenos empreendedores, prestadores de serviço e lojistas já usam para reduzir custos e acelerar vendas.'
 pubDate: '2026-12-05'
 category: 'Ferramentas'
-heroImage: '../../assets/capa-ia-negocios.jpg'
+heroImage: 'https://images.pexels.com/photos/12911749/pexels-photo-12911749.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Durante muito tempo, ferramentas avançadas de tecnologia pareciam exclusivas de grandes corporações com equipes inteiras de marketing e engenharia. Hoje, a **Inteligência Artificial generativa** nivelou esse jogo: um empreendedor individual consegue produzir campanhas, responder clientes e organizar processos no mesmo ritmo de uma empresa estruturada.

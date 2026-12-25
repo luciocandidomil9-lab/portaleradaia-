@@ -3,7 +3,7 @@ title: '5 Categorias de Ferramentas de Inteligência Artificial Que Aumentam a P
 description: 'Conheça os principais tipos de ferramentas de IA que ajudam empreendedores, criadores e equipes a produzir textos, vídeos, imagens e automações em menos tempo.'
 pubDate: '2026-12-06'
 category: 'Ferramentas'
-heroImage: '../../assets/capa-ferramentas-ia.jpg'
+heroImage: 'https://images.pexels.com/photos/4050464/pexels-photo-4050464.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 A Inteligência Artificial deixou de ser apenas uma curiosidade tecnológica para se tornar parte da caixa de ferramentas diária de quem trabalha na internet. Saber qual categoria de ferramenta usar em cada etapa do trabalho evita perda de tempo e multiplica sua capacidade de entrega.

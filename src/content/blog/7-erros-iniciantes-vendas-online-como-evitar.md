@@ -3,7 +3,7 @@ title: '7 Erros Comuns de Iniciantes nas Vendas Online e Como Corrigir Cada Um D
 description: 'Evite as armadilhas que fazem novos afiliados e lojistas perderem tempo e dinheiro na internet, ajustando sua estratégia para crescer com consistência.'
 pubDate: '2026-12-06'
 category: 'Vendas & Marketplaces'
-heroImage: '../../assets/capa-erros-ecommerce.jpg'
+heroImage: 'https://images.pexels.com/photos/5625071/pexels-photo-5625071.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Começar a vender na internet nunca foi tão acessível, mas muitos iniciantes desistem nos primeiros meses por cometerem falhas básicas de estratégia e execução. Identificar esses pontos cedo economiza meses de tentativa e erro.

@@ -3,7 +3,7 @@ title: 'Como Criar um Site Profissional ou Blog com Inteligência Artificial em 
 description: 'Veja o passo a passo completo para registrar seu domínio, escolher uma hospedagem rápida e colocar um site ou portal profissional no ar usando IA.'
 pubDate: '2026-12-08'
 category: 'Ferramentas'
-heroImage: '../../assets/capa-criar-site-ia.jpg'
+heroImage: 'https://images.pexels.com/photos/8532637/pexels-photo-8532637.jpeg?auto=compress&cs=tinysrgb&w=1200'
 
 ---
 

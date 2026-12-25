@@ -3,7 +3,7 @@ title: 'Como Criar Vídeos Curtos que Retêm Atenção no TikTok, Reels e Shorts
 description: 'Aprenda a estrutura visual e narrativa usada nos vídeos de produtos que mais geram cliques, alcance orgânico e vendas diárias nas redes sociais.'
 pubDate: '2026-12-05'
 category: 'Vídeos Curtos'
-heroImage: '../../assets/capa-videos-curtos.jpg'
+heroImage: 'https://images.pexels.com/photos/9413649/pexels-photo-9413649.jpeg?auto=compress&cs=tinysrgb&w=1200'
 ---
 
 Muitos afiliados e donos de e-commerce deixam de aproveitar o alcance orgânico do TikTok, Instagram Reels e YouTube Shorts por acreditarem que precisam gravar o próprio rosto ou investir em estúdio profissional. Na prática, vídeos focados inteiramente na **demonstração visual do produto** costumam ter taxas de clique ainda maiores.
