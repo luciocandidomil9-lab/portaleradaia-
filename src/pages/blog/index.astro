@@ -139,6 +139,8 @@ main.blog-container { width: 100% !important; max-width: 1320px !important; marg
       });
     }
 
+    const temaUrl=new URLSearchParams(location.search).get('tema');
+    if(temaUrl){document.querySelectorAll('[data-tema]').forEach(el=>{el.style.display=el.dataset.tema===temaUrl?'':'none'});}
     inputBusca?.addEventListener('input', (e) => {
       filtrarPosts(e.target.value);
     });
@@ -159,7 +161,7 @@ main.blog-container { width: 100% !important; max-width: 1320px !important; marg
 <div>
 <div class="section-label">Publicações Recentes</div>
 {feedPrincipal.map((post) => (
-<article class="stream-post">
+<article class="stream-post" data-tema={post.data.category}>
 <div class="stream-header">
 <h2><a href={`/blog/${post.id}/`}>{post.data.title}</a></h2>
 <div class="date-pill">
@@ -209,7 +211,7 @@ Guias práticos, análises e estratégias de Inteligência Artificial para ajuda
 <div class="section-label" style="text-align: center; border-bottom-color: #cbd5e1;">Mais Artigos no Portal</div>
 <div class="more-grid">
 {maisArtigos.map((post) => (
-<article class="more-card">
+<article class="more-card" data-tema={post.data.category}>
 <div>
 {post.data.heroImage && (
 <a href={`/blog/${post.id}/`}>

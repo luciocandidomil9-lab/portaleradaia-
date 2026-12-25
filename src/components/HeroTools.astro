@@ -1,0 +1,30 @@
+---
+import { ISCAVIDEO_URL, SEAMAVI_URL } from '../consts';
+const pilares=[
+ {tag:'Grátis',titulo:'Ferramentas gratuitas',texto:'Gerador de oferta, ganchos virais, prompt de WhatsApp e calculadora de lucro.',href:'/ferramentas',cta:'Usar agora'},
+ {tag:'Passo a passo',titulo:'Guias práticos',texto:'Tutoriais de IA, automação e vendas explicados sem enrolação.',href:'/blog',cta:'Ler guias'},
+ {tag:'Vídeo com IA',titulo:'IscaVideo',texto:'Transforme links de produtos em vídeos prontos para postar.',href:ISCAVIDEO_URL,cta:'Criar vídeo',ext:true},
+ {tag:'WhatsApp',titulo:'Seamavi Atende',texto:'Atendimento automático no WhatsApp que qualifica e vende.',href:SEAMAVI_URL,cta:'Conhecer',ext:true},
+];
+---
+<section class="hero"><div class="wrap">
+<p class="hero-kicker">IA prática para empreendedores</p>
+<h1>Guias, ferramentas e automação para vender mais com IA</h1>
+<p class="hero-sub">Nada de notícia fria: aqui você encontra o passo a passo para automatizar o WhatsApp, criar vídeos curtos e vender em marketplaces.</p>
+<div class="pilares">{pilares.map(p=>(<article class="pilar"><span class="tag">{p.tag}</span><h2>{p.titulo}</h2><p>{p.texto}</p><a href={p.href} {...(p.ext?{target:'_blank',rel:'noopener noreferrer'}:{})}>{p.cta} →</a></article>))}</div>
+</div></section>
+<style>
+.hero{background:radial-gradient(900px 420px at 85% -10%,rgba(56,189,248,.45),transparent 60%),radial-gradient(700px 380px at 0% 110%,rgba(124,58,237,.5),transparent 60%),linear-gradient(135deg,#0b1226,#1e1b4b 55%,#1d4ed8);color:#fff;padding:3rem 1.25rem 2.5rem}
+.wrap{max-width:1320px;margin:0 auto}
+.hero-kicker{text-transform:uppercase;letter-spacing:.14em;font-size:.75rem;font-weight:800;color:#7dd3fc;margin:0 0 .75rem}
+.hero h1{color:#fff;font-size:clamp(1.9rem,4.5vw,3rem);line-height:1.12;max-width:820px;margin:0 0 1rem}
+.hero-sub{color:#cbd5e1;font-size:1.05rem;max-width:680px;margin:0 0 2rem;line-height:1.6}
+.pilares{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+@media(max-width:1000px){.pilares{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.pilares{grid-template-columns:1fr}}
+.pilar{background:rgba(255,255,255,.97);box-shadow:0 18px 40px rgba(2,6,23,.35);color:#0f172a;border-radius:14px;padding:1.25rem;display:flex;flex-direction:column}
+.pilar h2{font-size:1.15rem;margin:.6rem 0 .5rem}
+.pilar p{color:#475569;font-size:.92rem;line-height:1.55;flex:1;margin:0 0 1rem}
+.pilar a{font-weight:800;color:#2563eb;text-decoration:none}
+.tag{align-self:flex-start;background:#e0e7ff;color:#3730a3;font-size:.68rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;padding:.25rem .6rem;border-radius:999px}
+</style>

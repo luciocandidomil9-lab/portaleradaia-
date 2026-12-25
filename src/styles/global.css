@@ -155,3 +155,9 @@ img {
 max-width: 100% !important;
 height: auto;
 }
+
+/* Tema Portal Brasil 2026 */
+:root{--brand:#2563eb;--brand2:#4f46e5;--ink:#0f172a}
+::selection{background:#2563eb;color:#fff}
+a{transition:color .15s}
+img{border-radius:12px}

@@ -2,6 +2,7 @@
 title: 'TikTok Shop vs Shopee: Onde Vale Mais a Pena Começar Como Afiliado Hoje'
 description: 'Compare comissões, formato de divulgação, facilidade de aprovação e potencial de alcance orgânico entre o TikTok Shop e o Programa de Afiliados da Shopee.'
 pubDate: '2026-12-12'
+category: 'Vendas & Marketplaces'
 heroImage: '../../assets/capa-tiktok-shopee.jpg'
 ---
 
@@ -26,3 +27,49 @@ Você não precisa escolher apenas uma para sempre. A estratégia mais inteligen
 
 Com o **[IscaVideo](https://iscavideo.com.br)**, você cria esses vídeos de produto em poucos segundos sem precisar aparecer, facilitando testar ofertas nas duas plataformas simultaneamente e descobrir quais produtos dão maior retorno financeiro.
 
+## Passo a passo para decidir onde começar
+
+1. **Olhe para o que você já tem.** Se você já posta vídeo curto e tem conta ativa no TikTok, o TikTok Shop aproveita esse caminho. Se seu forte é grupo de WhatsApp, Instagram ou blog, a Shopee se encaixa melhor no começo.
+2. **Confira os requisitos de cada programa.** Regras de entrada, número de seguidores e aprovação mudam com o tempo. Leia as condições atuais dentro das próprias plataformas antes de planejar, para não construir estratégia em cima de regra antiga.
+3. **Escolha uma categoria só.** Casa e cozinha, beleza, acessórios: quem tenta vender de tudo ao mesmo tempo não cria autoridade em nada e o algoritmo não entende para quem entregar seus vídeos.
+4. **Produza os primeiros vídeos pensando em demonstração.** Nas duas plataformas, o que vende é mostrar o produto resolvendo algo. Grave ou gere vídeos curtos, com gancho forte e benefício visível.
+5. **Meça clique, não só visualização.** Visualização alta sem clique indica entretenimento. Acompanhe quantas pessoas clicaram no produto e quantas compraram, é isso que paga comissão.
+6. **Depois de validar, expanda para a outra plataforma.** O mesmo vídeo pode ir para TikTok, Reels e Shorts, ajustando o link. Você descobre onde seu público compra melhor sem dobrar o trabalho de produção.
+
+## Comparação prática
+
+| Critério | TikTok Shop | Shopee Afiliados |
+|---|---|---|
+| Compra | Dentro do próprio aplicativo | Pelo link, no app da Shopee |
+| Tráfego | Algoritmo entrega o vídeo | Você leva o tráfego dos seus canais |
+| Liberdade de divulgação | Foco no TikTok | WhatsApp, Instagram, blog, Pinterest |
+| Confiança do público | Crescendo | Alta, plataforma conhecida |
+| Melhor para | Quem faz vídeo curto | Quem já tem audiência em vários canais |
+
+## Erros comuns
+
+- **Começar nas duas sem foco:** dividir energia antes de validar qualquer uma costuma gerar resultado fraco nas duas.
+- **Escolher produto só pela comissão:** sem demanda, comissão alta é só um número bonito na tela.
+- **Ignorar as regras de divulgação:** preço divergente, promessa exagerada e vídeo reaproveitado sem edição original geram punição e perda de comissão.
+- **Desistir na primeira semana:** afiliado é teste contínuo de produto e gancho. Poucos vídeos não dizem nada sobre o potencial da conta.
+- **Não acompanhar os números:** sem olhar clique e conversão, você repete o que não funciona achando que é falta de sorte.
+
+## Checklist de largada
+
+- [ ] Plataforma inicial escolhida pelo canal que você já usa
+- [ ] Requisitos do programa conferidos na fonte oficial
+- [ ] Uma categoria definida para os primeiros testes
+- [ ] Lista curta de produtos demonstráveis
+- [ ] Vídeos com gancho, demonstração e chamada clara
+- [ ] Planilha simples de cliques e vendas por vídeo
+
+## Perguntas frequentes
+
+### Dá para ser afiliado das duas ao mesmo tempo?
+Dá, e muita gente faz isso depois de validar uma delas. O cuidado é só não começar dividido: primeiro aprenda o que funciona num canal, depois replique.
+
+### Preciso de muitos seguidores para começar?
+Depende das regras atuais de cada programa, que mudam. Confira os requisitos dentro da plataforma. No TikTok, vídeos bons podem alcançar gente nova mesmo em conta pequena; na Shopee, você divulga onde já tem público.
+
+### Qual plataforma paga mais comissão?
+Varia por produto, categoria e campanha. Em vez de buscar um número fixo, compare a comissão do item específico que você quer divulgar nas duas plataformas antes de produzir o vídeo.

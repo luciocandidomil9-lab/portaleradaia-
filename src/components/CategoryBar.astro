@@ -1,0 +1,14 @@
+---
+const cats=['Automação & WhatsApp','Vídeos Curtos','Vendas & Marketplaces','Prompts','Ferramentas'];
+---
+<nav class="catbar" aria-label="Temas"><div class="wrap">
+<a class="chip chip-on" href="/blog">Todos os guias</a>
+{cats.map(c=>(<a class="chip" href={`/blog/?tema=${encodeURIComponent(c)}`}>{c}</a>))}
+</div></nav>
+<style>
+.catbar{background:#fff;border-bottom:1px solid #e2e8f0;padding:.8rem 1.25rem;position:sticky;top:0;z-index:20}
+.wrap{max-width:1320px;margin:0 auto;display:flex;gap:.6rem;overflow-x:auto;scrollbar-width:none}
+.chip{white-space:nowrap;text-decoration:none;color:#334155;border:1px solid #cbd5e1;border-radius:999px;padding:.45rem 1rem;font-size:.88rem;font-weight:700;background:#f8fafc}
+.chip:hover{border-color:#2563eb;color:#2563eb}
+.chip-on{background:#0f172a;color:#fff;border-color:#0f172a}
+</style>
