@@ -1,0 +1,131 @@
+---
+import { logo, retinolVitamina, retinolJbsara, salonLine, elseveKit, elseveOleo, cortina } from './imagens';
+
+const ofertas = [
+  {
+    nome: 'Sérum Facial Retinol Vitamina A 2,5% 30ml',
+    preco: 'R$ 28,99',
+    detalhe: 'Skincare para pele madura',
+    imagem: retinolVitamina,
+    link: 'https://s.shopee.com.br/7VJ6SXax0Y',
+  },
+  {
+    nome: 'JBSARA Retinol Renew Serum 30ml',
+    preco: 'R$ 69,98',
+    detalhe: 'Skincare coreano',
+    imagem: retinolJbsara,
+    link: 'https://s.shopee.com.br/6VQZGj0lS4',
+  },
+  {
+    nome: 'Kit de Máscaras SOS Salon Line',
+    preco: 'R$ 74,05',
+    detalhe: 'Loja oficial Salon Line',
+    imagem: salonLine,
+    link: 'https://s.shopee.com.br/2BHa6nPBV0',
+  },
+  {
+    nome: 'Kit 2 Óleos Elseve Óleo Extraordinário 100ml',
+    preco: 'R$ 69,90',
+    detalhe: 'Loja oficial L’Oréal Paris',
+    imagem: elseveKit,
+    link: 'https://s.shopee.com.br/6VQXkDE7Gm',
+  },
+  {
+    nome: 'Óleo Elseve Óleo Extraordinário 100ml',
+    preco: 'R$ 36,90',
+    detalhe: 'Loja oficial L’Oréal Paris',
+    imagem: elseveOleo,
+    link: 'https://s.shopee.com.br/AAJq6yPffF',
+  },
+  {
+    nome: 'Cortina Blackout PVC Corta Luz com Voil Xadrez',
+    preco: 'R$ 49,80',
+    detalhe: 'Vários tamanhos',
+    imagem: cortina,
+    link: 'https://s.shopee.com.br/2qXFNWDBOj',
+  },
+];
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Era de Ofertas — Achadinhos Shopee</title>
+    <meta name="description" content="Achadinhos, cupons e promoções selecionados do Era de Ofertas." />
+    <link rel="icon" href={logo} />
+    <style>
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; }
+      body {
+        min-height: 100vh;
+        background: radial-gradient(circle at top, #2e3626 0%, #171c13 58%, #0d100b 100%);
+        color: #f7f8f3;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      main { width: 100%; max-width: 480px; margin: 0 auto; padding: 2.2rem 1rem 2.6rem; }
+      .perfil { text-align: center; margin-bottom: 1.4rem; }
+      .perfil img {
+        width: 96px; height: 96px; border-radius: 50%; object-fit: cover;
+        border: 3px solid #c6e878; box-shadow: 0 10px 30px rgba(0,0,0,.45);
+      }
+      h1 { margin: .8rem 0 .25rem; font-size: 1.65rem; font-weight: 900; letter-spacing: -.02em; }
+      .sub { margin: 0; color: #d7dccb; font-size: .95rem; }
+      .redes { display: flex; justify-content: center; gap: .55rem; margin: 1.1rem 0 1.5rem; }
+      .redes a {
+        color: #f7f8f3; text-decoration: none; font-weight: 700; font-size: .85rem;
+        border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.06);
+        padding: .55rem .9rem; border-radius: 999px;
+      }
+      .titulo { font-size: .8rem; font-weight: 800; letter-spacing: .14em; color: #c6e878; margin: 0 0 .8rem; }
+      .oferta {
+        display: flex; gap: .9rem; align-items: center; text-decoration: none; color: inherit;
+        background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.12);
+        border-radius: 18px; padding: .8rem; margin-bottom: .8rem;
+      }
+      .oferta img { width: 84px; height: 84px; border-radius: 13px; object-fit: cover; flex: 0 0 auto; }
+      .oferta .nome { display: block; font-weight: 800; line-height: 1.25; font-size: .98rem; }
+      .oferta .detalhe { display: block; color: #c9cfbc; font-size: .83rem; margin-top: .2rem; }
+      .oferta .preco { display: block; color: #c6e878; font-weight: 900; font-size: 1.25rem; margin-top: .35rem; }
+      .oferta .seta {
+        margin-left: auto; flex: 0 0 auto; width: 34px; height: 34px; border-radius: 50%;
+        background: #7a8464; color: #fff; display: flex; align-items: center; justify-content: center;
+        font-weight: 900;
+      }
+      footer { text-align: center; color: #aab29c; font-size: .8rem; line-height: 1.5; margin-top: 1.6rem; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="perfil">
+        <img src={logo} alt="Era de Ofertas" />
+        <h1>Era de Ofertas</h1>
+        <p class="sub">Achadinhos Shopee • Cupons • Promoções</p>
+        <nav class="redes">
+          <a href="https://www.instagram.com/eradeofertas/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://www.facebook.com/eradeofertas" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.tiktok.com/@eradeofertas" target="_blank" rel="noopener">TikTok</a>
+        </nav>
+      </section>
+
+      <p class="titulo">OFERTAS DO DIA</p>
+      {ofertas.map((oferta) => (
+        <a class="oferta" href={oferta.link} target="_blank" rel="noopener sponsored">
+          <img src={oferta.imagem} alt={oferta.nome} loading="lazy" />
+          <span>
+            <span class="nome">{oferta.nome}</span>
+            <span class="detalhe">{oferta.detalhe}</span>
+            <span class="preco">{oferta.preco}</span>
+          </span>
+          <span class="seta">›</span>
+        </a>
+      ))}
+
+      <footer>
+        Preços conferidos em 28/12/2026 e podem mudar na loja.<br />
+        Links de afiliado: você não paga nada a mais por isso.
+      </footer>
+    </main>
+  </body>
+</html>
