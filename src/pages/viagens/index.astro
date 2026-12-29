@@ -78,6 +78,18 @@ const destinos = [
   },
 ];
 
+
+const opcoes = [
+  { nome:'Brisa da Serra Hotel Pousada', cidade:'Pirenópolis (GO)', dist:'≈ 120 km de Brasília · 700 m do centro histórico', selo:'✅ 5 noites comendo barato', foto:destinos[0].foto, piscina:'Piscina climatizada ✅', refeicoes:'Só café da manhã incluso (muito elogiado); almoço e jantar fora', preco:'Diária casal R$ 170–252 em janeiro; 5 noites (5–10 jan) ≈ R$ 1.012; 11–16 jan ≈ R$ 936', onibus:'Viação Goianésia, ~3h, R$ 79–85/pessoa/trecho; casal ida+volta R$ 316–340', conta:'Hospedagem + ônibus ≈ R$ 1.330; sobram ~R$ 370 para comer 5 dias a dois', atencao:'Confirmar forma de pagamento na reserva. Avaliações 8,8–8,9.', rota:'Brisa da Serra Hotel Pousada, Pirenópolis, GO', busca:'brasilia entorno pirenopolis brisa serra piscina climatizada pousada' },
+  { nome:'Estância Park Hotel', cidade:'Anápolis (GO)', dist:'≈ 115–140 km de Brasília', selo:'✅ 3 noites pensão completa · ⚠️ 4 estoura pouco', foto:destinos[2].foto, piscina:'Piscina adulto com toboágua + infantil aquecida ✅', refeicoes:'Pensão completa: café da manhã + almoço + jantar; café da tarde à parte', preco:'Diária casal com pensão completa a partir de ~R$ 385 (anunciada; janeiro a confirmar)', onibus:'2h05–2h50, R$ 50–90/pessoa/trecho; da rodoviária de Anápolis ao hotel, táxi/app', conta:'3 noites: R$ 1.155 + ônibus R$ 200–360 = R$ 1.355–1.515 ✅', atencao:'Hotel antigo, manutenção irregular; confirmar diária de janeiro, bebidas e eventos na data.', rota:'Estância Park Hotel, Anápolis, GO', busca:'brasilia entorno anapolis estancia park pensao completa hotel fazenda' },
+  { nome:'Villa das Pedras', cidade:'Pirenópolis (GO)', dist:'3,6 km do centro de Pirenópolis', selo:'✅ 3 noites · ❌ 5 noites', foto:'https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=900', piscina:'7 piscinas externas + 3 internas ✅✅', refeicoes:'Só café da manhã; restaurante e bar pagos à parte', preco:'Diária casal R$ 258 (4–5 jan), outras datas R$ 275–296, preço muito variável', onibus:'Ônibus até Pirenópolis + táxi/app de 3,6 km', conta:'3 noites ≈ R$ 774 + ônibus ~R$ 330 + comida ~R$ 300 ≈ R$ 1.450 ✅', atencao:'Clima mais de hotel, 101 acomodações. Avaliações 8,0–8,4.', rota:'Pousada Villa das Pedras, Pirenópolis, GO', busca:'brasilia entorno pirenopolis villa pedras piscinas' },
+  { nome:'Pousada Paraíso', cidade:'Alto Paraíso de Goiás (GO)', dist:'Chapada dos Veadeiros · ≈ 190–230 km de Brasília', selo:'✅ 3 noites · ❌ 5 noites', foto:destinos[3].foto, piscina:'Piscina externa aquecida ✅', refeicoes:'Só café da manhã reforçado; demais refeições fora', preco:'Diária casal ~R$ 251 (4 jan, sem impostos); outras datas R$ 209–393', onibus:'2h55–4h35, R$ 105–140/pessoa/trecho; horários predominantemente noturnos', conta:'3 noites R$ 753 + ônibus R$ 420–560 + comida ~R$ 300 ≈ R$ 1.470–1.610 ✅', atencao:'Sem carro, cachoeiras dependem de passeio pago. Avaliações 9,2/10.', rota:'Pousada Paraíso, Alto Paraíso de Goiás, GO', busca:'brasilia entorno chapada veadeiros alto paraiso pousada paraiso cachoeira' },
+  { nome:'Águas Vivas Hotel Fazenda', cidade:'Pirenópolis rural (GO)', dist:'11,7 km do centro de Pirenópolis', selo:'⚠️ 2 noites; 3 provavelmente estoura', foto:'https://images.pexels.com/photos/1642125/pexels-photo-1642125.jpeg?auto=compress&cs=tinysrgb&w=900', piscina:'Piscina externa aquecida/termal ✅ + sauna', refeicoes:'Só café da manhã; demais refeições no restaurante do hotel, à parte', preco:'Diária casal R$ 350–467 (promo: 2 noites a partir de R$ 700)', onibus:'Ônibus até Pirenópolis + táxi de ~12 km (não cotado)', conta:'2 noites ~R$ 700 + ônibus ~R$ 330 + táxi e comida: cabe no limite ⚠️', atencao:'Isolamento é virtude e problema sem carro. Avaliações 8,1–8,5.', rota:'Águas Vivas Hotel Fazenda, Pirenópolis, GO', busca:'brasilia entorno pirenopolis aguas vivas hotel fazenda' },
+  { nome:'Salto Corumbá — Hotel Refúgio / Camping', cidade:'Corumbá de Goiás (GO)', dist:'≈ 115–120 km de Brasília', selo:'❌ Hotel não cabe · camping cabe', foto:'https://images.pexels.com/photos/358457/pexels-photo-358457.jpeg?auto=compress&cs=tinysrgb&w=900', piscina:'Piscinas + toboáguas + 7 cachoeiras inclusas ✅', refeicoes:'Só café da manhã; restaurantes do parque à parte', preco:'Hotel: 2 diárias de semana R$ 1.465 (casal); camping 5 noites R$ 474/pessoa', onibus:'~2h30, R$ 60–85/pessoa/trecho + táxi de ~10 km ao parque', conta:'Hotel 2 noites + ônibus = R$ 1.705–1.805 antes de comida ❌; camping cabe ✅', atencao:'Aventuras à parte (rapel, tirolesa). Avaliações 8,8–8,9.', rota:'Salto Corumbá, Corumbá de Goiás, GO', busca:'brasilia entorno corumba salto cachoeira camping' },
+  { nome:'Piazza diRoma (flat)', cidade:'Caldas Novas (GO)', dist:'≈ 230–255 km de Brasília', selo:'⚠️ Só flat barato + cozinhar', foto:destinos[1].foto, piscina:'Piscinas termais adulto e infantil ✅✅', refeicoes:'Flat sem refeições (cozinha própria em alguns)', preco:'Flat a partir de R$ 171–217/noite', onibus:'4h40–5h20, de R$ 111 (antecipado) a R$ 270/pessoa/trecho — compre cedo', conta:'5 noites ~R$ 1.000 + ônibus R$ 444–760 + mercado: só cabe com ônibus em promoção ⚠️', atencao:'Taxa de uso comum e acesso ao parque podem ser à parte.', rota:'Piazza diRoma, Caldas Novas, GO', busca:'brasilia entorno caldas novas piazza diroma termais flat' },
+  { nome:'Hotel Fazenda Araras', cidade:'Formosa (GO)', dist:'≈ 110–120 km de Brasília', selo:'❓ Preço atual a cotar', foto:'https://images.pexels.com/photos/1287460/pexels-photo-1287460.jpeg?auto=compress&cs=tinysrgb&w=900', piscina:'Parque aquático com toboágua ✅ (confirmar funcionamento)', refeicoes:'Pensão completa: café + almoço + jantar', preco:'Preço atual não encontrado na pesquisa; só entra se a cotação vier até ~R$ 400/diária', onibus:'Brasília→Formosa 1h15–1h45, R$ 25–68/pessoa/trecho; hotel a 39 km de Formosa, exige transfer', conta:'Não fecha sem cotação direta da diária + transfer', atencao:'Mais pontos em aberto da lista; confirmar tudo antes.', rota:'Hotel Fazenda Araras, Formosa, GO', busca:'brasilia entorno formosa hotel fazenda araras pensao completa' },
+];
+
 const waze = (destino: string) =>
   `https://waze.com/ul?q=${encodeURIComponent(destino)}&navigate=yes`;
 const maps = (destino: string) =>
@@ -116,6 +128,28 @@ body{background:#f8fafc}
 .maps{background:#e0f2fe;color:#075985!important}
 .aviso{background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:12px;padding:1rem 1.15rem;font-size:.92rem;line-height:1.6;margin-top:1.75rem}
 .vazio{display:none;text-align:center;color:#64748b;padding:2.5rem 1rem;font-size:1.02rem}
+
+.honesta{background:#0f172a;color:#e2e8f0;border-radius:18px;padding:1.5rem 1.5rem 1.25rem;margin:2.25rem 0 0;line-height:1.65}
+.honesta h2{color:#fff;margin:0 0 .6rem}
+.honesta strong{color:#7dd3fc}
+.caminhos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.25rem;margin-top:1.25rem}
+.caminho{background:#fff;border:1px solid #e2e8f0;border-top:5px solid #2563eb;border-radius:16px;padding:1.25rem;line-height:1.6;color:#334155}
+.caminho h3{color:#0f172a;margin:.2rem 0 .5rem}
+.caminho .valor{font-size:1.25rem;font-weight:800;color:#14532d}
+.calc{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:1.5rem;margin-top:1.25rem;box-shadow:0 6px 24px rgba(15,23,42,.06)}
+.calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1rem}
+.calc label{font-weight:700;color:#0f172a;font-size:.92rem;display:block;margin-bottom:.35rem}
+.calc select,.calc input[type=number]{width:100%;padding:.7rem;border:1px solid #cbd5e1;border-radius:10px;font-size:1rem;box-sizing:border-box}
+.calc input[type=range]{width:100%}
+.calc-result{margin-top:1.25rem;background:#f8fafc;border:1px solid #e2e8f0;border-radius:14px;padding:1.1rem 1.25rem;line-height:1.7;color:#1e293b}
+.calc-result .total{font-size:1.3rem;font-weight:800;color:#0f172a}
+.barra{height:14px;background:#e2e8f0;border-radius:999px;overflow:hidden;margin:.7rem 0}
+.barra div{height:100%;background:#22c55e;border-radius:999px;transition:width .3s}
+.barra div.estoura{background:#ef4444}
+.opcao{background:#fff;border:1px solid #e2e8f0;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(15,23,42,.06);display:flex;flex-direction:column}
+.opcao img{width:100%;height:180px;object-fit:cover;display:block}
+.opcao .corpo{gap:.5rem}
+.opcao p{margin:0;color:#334155;line-height:1.55;font-size:.95rem}
 @media(max-width:560px){.busca{flex-direction:column}.busca button{width:100%}}
 </style>
 </head>
@@ -156,6 +190,89 @@ body{background:#f8fafc}
       ))}
     </div>
     <p class="vazio" id="vazio">Nenhum destino encontrado para essa busca. Tente “Pirenópolis”, “termal” ou “cachoeira”.</p>
+
+  <section class="honesta">
+    <h2>A resposta honesta, sem maquiagem</h2>
+    <p>Exemplo real da nossa pesquisa de <strong>29/12/2026</strong>: um casal com orçamento de <strong>R$ 1.700</strong> (hospedagem + ônibus) querendo 5–6 dias com <strong>pensão completa</strong> perto de Brasília, no início de janeiro. A verdade: <strong>não fecha em nenhuma opção encontrada</strong>. A pensão completa mais barata e crível é o Estância Park, a partir de ~R$ 385/diária para o casal — 5 noites já são R$ 1.925 só de hospedagem, antes do ônibus. E nenhum lugar confirmou café da tarde incluso: pensão completa aqui é café da manhã + almoço + jantar.</p>
+    <p>Mas há caminhos que cabem — veja abaixo e faça a conta na calculadora.</p>
+  </section>
+
+  <section class="secao" style="margin-top:2.25rem">
+    <h2>Caminhos que cabem no orçamento de exemplo (R$ 1.700)</h2>
+    <div class="caminhos">
+      <article class="caminho">
+        <span class="badge">5 noites dentro do orçamento</span>
+        <h3>Brisa da Serra — Pirenópolis</h3>
+        <p>Só café da manhã, piscina climatizada, a 700 m do centro histórico. Hospedagem + ônibus ≈ R$ 1.330, sobrando ~R$ 370 para comer 5 dias a dois (almoço barato + jantar leve). Preferencialmente de 11 a 16 de janeiro, quando a hospedagem cai para ~R$ 936.</p>
+        <p class="valor">≈ R$ 1.330 + comida</p>
+      </article>
+      <article class="caminho">
+        <span class="badge">Pensão completa de verdade</span>
+        <h3>Estância Park — Anápolis</h3>
+        <p>Café, almoço e jantar inclusos, piscinas e muito verde. <strong>3 noites cabe com sobra</strong>, 4 estoura um pouco e 5 não cabe nos R$ 1.700.</p>
+        <p class="valor">3 noites ≈ R$ 1.355–1.515</p>
+      </article>
+      <article class="caminho">
+        <span class="badge">Se puder subir um pouco</span>
+        <h3>Estância Park — 5 noites</h3>
+        <p>Para 5 noites “tudo incluso” sem pensar em comida, o orçamento realista sobe para a faixa de R$ 2.200–2.400, se a diária de janeiro confirmar até ~R$ 450.</p>
+        <p class="valor">≈ R$ 2.200–2.400</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="secao" style="margin-top:2.25rem">
+    <h2>Calculadora: faça a conta você mesmo</h2>
+    <p class="sub">Escolha a opção, as noites e as pessoas. Mostramos hospedagem + ônibus e quanto sobra do seu orçamento. Preços de referência de 29/12/2026 — confirme na cotação.</p>
+    <div class="calc">
+      <div class="calc-grid">
+        <div>
+          <label for="calcOpcao">Destino / opção</label>
+          <select id="calcOpcao"></select>
+        </div>
+        <div>
+          <label for="calcNoites">Noites: <span id="calcNoitesVal">5</span></label>
+          <input id="calcNoites" type="range" min="2" max="6" step="1" value="5" />
+        </div>
+        <div>
+          <label for="calcPessoas">Pessoas</label>
+          <select id="calcPessoas"><option>1</option><option selected>2</option><option>3</option><option>4</option></select>
+        </div>
+        <div>
+          <label for="calcOrcamento">Seu orçamento (R$)</label>
+          <input id="calcOrcamento" type="number" value="1700" min="100" step="50" />
+        </div>
+      </div>
+      <div class="calc-result" id="calcResult" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="secao" style="margin-top:2.25rem">
+    <h2>As 8 opções detalhadas da pesquisa</h2>
+    <p class="sub">Pousadas e hotéis-fazenda familiares perto de Brasília, com piscina, pesquisados em <strong>29/12/2026</strong>. Preços anunciados/tendência, a confirmar — não é preço em tempo real.</p>
+    <div class="grid" id="gradeOpcoes">
+      {opcoes.map((o) => (
+        <article class="opcao" data-busca={o.busca}>
+          <img src={o.foto} alt={`Foto ilustrativa de viagem — ${o.nome}`} loading="lazy" />
+          <div class="corpo">
+            <span class="badge">{o.selo}</span>
+            <h3>{o.nome}</h3>
+            <p class="dist">📍 {o.cidade} · {o.dist}</p>
+            <p><strong>Piscina:</strong> {o.piscina}</p>
+            <p><strong>Refeições:</strong> {o.refeicoes}</p>
+            <p><strong>Preço (29/12/2026):</strong> {o.preco}</p>
+            <p><strong>Ônibus:</strong> {o.onibus}</p>
+            <p><strong>A conta:</strong> {o.conta}</p>
+            <p><strong>Atenção:</strong> {o.atencao}</p>
+            <div class="acoes">
+              <a class="waze" href={waze(o.rota)} target="_blank" rel="noopener">Rota no Waze</a>
+              <a class="maps" href={maps(o.rota)} target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
     <div class="aviso">
       <strong>Transparência:</strong> esta seção está começando. Os preços exibidos são referências de consulta feita em 29/12/2026, não são preço em tempo real nem garantia de disponibilidade. Em breve, as ofertas terão link direto de reserva com parceiros oficiais — e, quando houver link de afiliado, ele será identificado aqui.
     </div>
@@ -165,7 +282,7 @@ body{background:#f8fafc}
 <script>
   const form = document.getElementById('formBusca');
   const campo = document.getElementById('campoBusca');
-  const cards = Array.from(document.querySelectorAll('.card'));
+  const cards = Array.from(document.querySelectorAll('.card, .opcao'));
   const vazio = document.getElementById('vazio');
   const normalizar = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   function filtrar() {
@@ -179,6 +296,51 @@ body{background:#f8fafc}
     });
     vazio.style.display = visiveis ? 'none' : 'block';
   }
+
+  const PLACES = [
+    { nome:'Brisa da Serra — Pirenópolis', diaria:202, just:'média de 5–10 jan (R$ 1.012 ÷ 5 noites)', onibus:[316,340], nota:'Só café da manhã incluso: a sobra precisa cobrir almoço e jantar.' },
+    { nome:'Estância Park — Anápolis (pensão completa)', diaria:385, just:'diária anunciada a partir de R$ 385, janeiro a confirmar', onibus:[200,360], nota:'Café, almoço e jantar inclusos: a sobra é para táxi, bebidas e lanche da tarde.' },
+    { nome:'Villa das Pedras — Pirenópolis', diaria:258, just:'diária de 4–5 jan, preço muito variável', onibus:[316,340], nota:'Só café da manhã incluso, e ainda tem táxi de 3,6 km do centro.' },
+    { nome:'Pousada Paraíso — Chapada dos Veadeiros', diaria:251, just:'diária de 4 jan, sem impostos', onibus:[420,560], nota:'Só café da manhã incluso; cachoeiras dependem de passeio pago à parte.' },
+    { nome:'Águas Vivas — Pirenópolis rural', diaria:350, just:'diária a partir de R$ 350 (promo: 2 noites por R$ 700)', onibus:[316,340], nota:'Só café da manhã incluso, mais táxi longo de ~12 km e refeições no hotel.' },
+    { nome:'Salto Corumbá — Hotel', diaria:733, just:'média oficial: 2 diárias de semana por R$ 1.465', onibus:[240,340], nota:'Só café da manhã incluso; restaurantes do parque à parte, mais táxi de ~10 km.' },
+    { nome:'Salto Corumbá — Camping', diaria:190, just:'R$ 474/pessoa por 5 noites de semana ≈ R$ 190/noite o casal', onibus:[240,340], nota:'Confirmar o que o camping inclui (barraca própria ou alugada) e a alimentação.' },
+    { nome:'Piazza diRoma (flat) — Caldas Novas', diaria:200, just:'flat perto do piso de preço (a partir de R$ 171–217)', onibus:[444,760], nota:'Flat sem refeições: a sobra cobre mercado/cozinha e a taxa de uso comum.' },
+  ];
+  const fmt = (v) => v.toLocaleString('pt-BR', { style:'currency', currency:'BRL', maximumFractionDigits:0 });
+  const selOpcao = document.getElementById('calcOpcao');
+  PLACES.forEach((pl, i) => { const op = document.createElement('option'); op.value = i; op.textContent = pl.nome; selOpcao.appendChild(op); });
+  function calcular() {
+    const pl = PLACES[Number(selOpcao.value)];
+    const noites = Number(document.getElementById('calcNoites').value);
+    const pessoas = Number(document.getElementById('calcPessoas').value);
+    const orcamento = Number(document.getElementById('calcOrcamento').value) || 1700;
+    document.getElementById('calcNoitesVal').textContent = noites;
+    const quartos = Math.ceil(pessoas / 2);
+    const hospedagem = pl.diaria * noites * quartos;
+    const onibusMin = Math.round(pl.onibus[0] / 2 * pessoas);
+    const onibusMax = Math.round(pl.onibus[1] / 2 * pessoas);
+    const totalMin = hospedagem + onibusMin;
+    const totalMax = hospedagem + onibusMax;
+    const sobraMin = orcamento - totalMax;
+    const sobraMax = orcamento - totalMin;
+    const pct = Math.min(100, ((totalMin + totalMax) / 2) / orcamento * 100);
+    let veredito;
+    if (totalMin > orcamento) veredito = `❌ Estoura os ${fmt(orcamento)} só com hospedagem + ônibus (faltam ${fmt(totalMin - orcamento)}–${fmt(totalMax - orcamento)}), antes de comida e táxi.`;
+    else if (totalMax > orcamento) veredito = `⚠️ Fica no limite: sobram até ${fmt(sobraMax)} ou faltam até ${fmt(-sobraMin)}, conforme o preço do ônibus.`;
+    else veredito = `✅ Cabe: sobram ${fmt(sobraMin)}–${fmt(sobraMax)} dos ${fmt(orcamento)} para comida, táxi e passeios.`;
+    document.getElementById('calcResult').innerHTML =
+      `<div>Hospedagem: ${noites} noites × ${fmt(pl.diaria)}${quartos > 1 ? ' × ' + quartos + ' quartos' : ''} = <strong>${fmt(hospedagem)}</strong> <small>(${pl.just})</small></div>` +
+      `<div>Ônibus (${pessoas} pessoa${pessoas > 1 ? 's' : ''}, ida + volta): <strong>${fmt(onibusMin)}–${fmt(onibusMax)}</strong></div>` +
+      `<div class="total">Total hospedagem + ônibus: ${fmt(totalMin)}–${fmt(totalMax)}</div>` +
+      `<div class="barra"><div class="${totalMin > orcamento ? 'estoura' : ''}" style="width:${pct}%"></div></div>` +
+      `<div>${veredito}</div><div><small>${pl.nota} Estimativa com preços de referência de 29/12/2026; confirme preço e disponibilidade na cotação.</small></div>`;
+  }
+  ['calcOpcao','calcNoites','calcPessoas','calcOrcamento'].forEach((id) => {
+    document.getElementById(id).addEventListener('input', calcular);
+    document.getElementById(id).addEventListener('change', calcular);
+  });
+  calcular();
   campo.addEventListener('input', filtrar);
   form.addEventListener('submit', (e) => {
     e.preventDefault();
