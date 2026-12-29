@@ -13,7 +13,7 @@ const destinos = [
     oferta: 'Brisa da Serra: ~R$ 1.012 por 5 noites (após 11/01, ~R$ 936)',
     extra: 'Ônibus Brasília → Pirenópolis, ida e volta para o casal: R$ 316–340',
     preco: true,
-    busca: 'pirenopolis piri cachoeira historica pousada',
+    busca: 'brasilia entorno pirenopolis piri cachoeira historica pousada',
     rota: 'Pirenópolis, GO',
   },
   {
@@ -25,7 +25,7 @@ const destinos = [
     oferta: 'Flat no Piazza diRoma: a partir de R$ 171–217/noite',
     extra: 'Sem refeições · referência de 29/12/2026',
     preco: true,
-    busca: 'caldas novas termais parque aquatico hotel',
+    busca: 'brasilia entorno caldas novas termais parque aquatico hotel',
     rota: 'Caldas Novas, GO',
   },
   {
@@ -37,7 +37,7 @@ const destinos = [
     oferta: 'Estância Park, pensão completa: a partir de ~R$ 385/diária para o casal',
     extra: 'Valor anunciado, referência de 29/12/2026 — confirmar para a data',
     preco: true,
-    busca: 'anapolis pensao completa estancia park hotel fazenda',
+    busca: 'brasilia entorno anapolis pensao completa estancia park hotel fazenda',
     rota: 'Estância Park Hotel, Anápolis, GO',
   },
   {
@@ -49,7 +49,7 @@ const destinos = [
     oferta: 'Pousada Paraíso: ~R$ 251/diária casal (só café)',
     extra: 'Referência de 29/12/2026, sem impostos',
     preco: true,
-    busca: 'chapada veadeiros alto paraiso cachoeira trilha',
+    busca: 'brasilia entorno chapada veadeiros alto paraiso cachoeira trilha',
     rota: 'Alto Paraíso de Goiás, GO',
   },
   {
@@ -61,7 +61,7 @@ const destinos = [
     oferta: 'Consultar ofertas',
     extra: 'Preços em breve, com consulta datada',
     preco: false,
-    busca: 'brasilia lago paranoa capital fim de semana',
+    busca: 'brasilia entorno brasilia lago paranoa capital fim de semana',
     rota: 'Lago Paranoá, Brasília, DF',
   },
   {
@@ -73,7 +73,7 @@ const destinos = [
     oferta: 'Consultar ofertas',
     extra: 'Preços em breve, com consulta datada',
     preco: false,
-    busca: 'goiania feira parque cidade',
+    busca: 'brasilia entorno goiania feira parque cidade',
     rota: 'Goiânia, GO',
   },
 ];
@@ -173,7 +173,7 @@ body{background:#f8fafc}
     let visiveis = 0;
     cards.forEach((card) => {
       const texto = normalizar(card.dataset.busca + ' ' + card.textContent);
-      const mostrar = !termo || termo.split(/\s+/).every((p) => texto.includes(p));
+      const mostrar = !termo || termo.split(/\s+/).filter((p) => !['e','de','do','da','perto'].includes(p)).every((p) => texto.includes(p));
       card.style.display = mostrar ? '' : 'none';
       if (mostrar) visiveis++;
     });
