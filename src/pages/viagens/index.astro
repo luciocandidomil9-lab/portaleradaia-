@@ -1,0 +1,190 @@
+---
+import BaseHead from '../../components/BaseHead.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
+
+const destinos = [
+  {
+    nome: 'Pirenópolis',
+    uf: 'GO',
+    foto: 'https://images.pexels.com/photos/1642125/pexels-photo-1642125.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    resumo: 'Cidade histórica, cachoeiras e pousadas charmosas. Nossa escolha para 5 noites a dois.',
+    distancia: '≈ 120 km de Brasília · ~3h de ônibus',
+    oferta: 'Brisa da Serra: ~R$ 1.012 por 5 noites (após 11/01, ~R$ 936)',
+    extra: 'Ônibus Brasília → Pirenópolis, ida e volta para o casal: R$ 316–340',
+    preco: true,
+    busca: 'pirenopolis piri cachoeira historica pousada',
+    rota: 'Pirenópolis, GO',
+  },
+  {
+    nome: 'Caldas Novas',
+    uf: 'GO',
+    foto: 'https://images.pexels.com/photos/258154/pexels-photo-258154.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    resumo: 'Águas termais e parques aquáticos para relaxar sem ir longe.',
+    distancia: '≈ 230–255 km de Brasília',
+    oferta: 'Flat no Piazza diRoma: a partir de R$ 171–217/noite',
+    extra: 'Sem refeições · referência de 29/12/2026',
+    preco: true,
+    busca: 'caldas novas termais parque aquatico hotel',
+    rota: 'Caldas Novas, GO',
+  },
+  {
+    nome: 'Anápolis',
+    uf: 'GO',
+    foto: 'https://images.pexels.com/photos/1287460/pexels-photo-1287460.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    resumo: 'Pensão completa de verdade, perto de Brasília: café, almoço e jantar inclusos.',
+    distancia: '≈ 115–140 km de Brasília',
+    oferta: 'Estância Park, pensão completa: a partir de ~R$ 385/diária para o casal',
+    extra: 'Valor anunciado, referência de 29/12/2026 — confirmar para a data',
+    preco: true,
+    busca: 'anapolis pensao completa estancia park hotel fazenda',
+    rota: 'Estância Park Hotel, Anápolis, GO',
+  },
+  {
+    nome: 'Chapada dos Veadeiros',
+    uf: 'GO',
+    foto: 'https://images.pexels.com/photos/358457/pexels-photo-358457.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    resumo: 'Cachoeiras, trilhas e céu estrelado em Alto Paraíso e São Jorge.',
+    distancia: '≈ 190–230 km de Brasília',
+    oferta: 'Pousada Paraíso: ~R$ 251/diária casal (só café)',
+    extra: 'Referência de 29/12/2026, sem impostos',
+    preco: true,
+    busca: 'chapada veadeiros alto paraiso cachoeira trilha',
+    rota: 'Alto Paraíso de Goiás, GO',
+  },
+  {
+    nome: 'Brasília e o Lago',
+    uf: 'DF',
+    foto: 'https://images.pexels.com/photos/1054289/pexels-photo-1054289.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    resumo: 'Fim de semana sem sair da capital: Lago Paranoá, parques e gastronomia.',
+    distancia: 'Na capital',
+    oferta: 'Consultar ofertas',
+    extra: 'Preços em breve, com consulta datada',
+    preco: false,
+    busca: 'brasilia lago paranoa capital fim de semana',
+    rota: 'Lago Paranoá, Brasília, DF',
+  },
+  {
+    nome: 'Goiânia',
+    uf: 'GO',
+    foto: 'https://images.pexels.com/photos/2103864/pexels-photo-2103864.jpeg?auto=compress&cs=tinysrgb&w=1200',
+    resumo: 'Feiras, parques e boa comida a um pulo de Brasília.',
+    distancia: '≈ 210 km de Brasília',
+    oferta: 'Consultar ofertas',
+    extra: 'Preços em breve, com consulta datada',
+    preco: false,
+    busca: 'goiania feira parque cidade',
+    rota: 'Goiânia, GO',
+  },
+];
+
+const waze = (destino: string) =>
+  `https://waze.com/ul?q=${encodeURIComponent(destino)}&navigate=yes`;
+const maps = (destino: string) =>
+  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(destino)}&travelmode=driving`;
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<BaseHead title="Viagens perto de Brasília: ofertas e destinos | Portal Era da IA Brasil" description="Destinos perto de Brasília com preços de referência datados, distância e rota no Waze e Google Maps: Pirenópolis, Caldas Novas, Chapada dos Veadeiros e mais." />
+<style>
+body{background:#f8fafc}
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.25rem 3rem;font-family:system-ui,-apple-system,sans-serif}
+.hero{margin:2rem 0 1.75rem;border-radius:22px;padding:2.5rem 1.5rem;text-align:center;color:#fff;background:linear-gradient(135deg,#0f172a 0%,#1d4ed8 60%,#7c3aed 100%);box-shadow:0 18px 40px rgba(15,23,42,.22)}
+.hero h1{font-size:clamp(1.9rem,4vw,2.9rem);margin:0 0 .6rem;color:#fff}
+.hero p{color:#dbeafe;font-size:1.05rem;margin:0 auto 1.5rem;max-width:640px;line-height:1.55}
+.busca{display:flex;gap:.6rem;max-width:620px;margin:0 auto;background:#fff;padding:.45rem;border-radius:14px;box-shadow:0 10px 30px rgba(2,6,23,.25)}
+.busca input{flex:1;border:none;outline:none;font-size:1rem;padding:.65rem .8rem;color:#0f172a;min-width:0}
+.busca button{background:#2563eb;color:#fff;border:none;padding:.75rem 1.4rem;border-radius:10px;font-weight:800;font-size:1rem;cursor:pointer}
+.busca button:hover{filter:brightness(1.1)}
+.secao h2{font-size:1.6rem;color:#0f172a;margin:0 0 .35rem}
+.secao .sub{color:#64748b;margin:0 0 1.25rem;line-height:1.55}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:1.25rem}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;overflow:hidden;box-shadow:0 6px 24px rgba(15,23,42,.06);display:flex;flex-direction:column}
+.card img{width:100%;height:190px;object-fit:cover;display:block}
+.corpo{padding:1.15rem 1.25rem 1.25rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.badge{align-self:flex-start;background:#eff6ff;color:#1d4ed8;font-size:.72rem;font-weight:800;text-transform:uppercase;letter-spacing:.05em;padding:.28rem .65rem;border-radius:999px}
+.card h3{font-size:1.3rem;color:#0f172a;margin:0}
+.resumo{color:#475569;line-height:1.55;margin:0;font-size:.97rem}
+.dist{color:#64748b;font-size:.9rem;margin:0}
+.oferta{margin-top:.35rem;background:#f0fdf4;border:1px solid #bbf7d0;color:#14532d;border-radius:12px;padding:.75rem .9rem;font-size:.95rem;line-height:1.5}
+.oferta.consultar{background:#f8fafc;border-color:#e2e8f0;color:#334155}
+.oferta small{display:block;color:#64748b;margin-top:.25rem}
+.acoes{display:flex;gap:.6rem;margin-top:auto;padding-top:.9rem}
+.acoes a{flex:1;text-align:center;text-decoration:none;font-weight:800;padding:.7rem .5rem;border-radius:10px;font-size:.92rem}
+.waze{background:#0f172a;color:#fff!important}
+.maps{background:#e0f2fe;color:#075985!important}
+.aviso{background:#fffbeb;border:1px solid #fde68a;color:#92400e;border-radius:12px;padding:1rem 1.15rem;font-size:.92rem;line-height:1.6;margin-top:1.75rem}
+.vazio{display:none;text-align:center;color:#64748b;padding:2.5rem 1rem;font-size:1.02rem}
+@media(max-width:560px){.busca{flex-direction:column}.busca button{width:100%}}
+</style>
+</head>
+<body>
+<Header />
+<main class="wrap">
+  <section class="hero">
+    <h1>Viagens perto de Brasília</h1>
+    <p>Destinos para escapar no fim de semana ou nas férias, com preço de referência, distância e rota pronta no seu GPS.</p>
+    <form class="busca" id="formBusca">
+      <input id="campoBusca" type="search" placeholder="Para onde você quer ir? Ex: Pirenópolis" aria-label="Buscar destino" />
+      <button type="submit">Buscar ofertas</button>
+    </form>
+  </section>
+
+  <section class="secao">
+    <h2>Ofertas e destinos</h2>
+    <p class="sub">Preços de referência consultados em <strong>29/12/2026</strong>. Podem mudar conforme data, disponibilidade e forma de pagamento — confira sempre antes de fechar.</p>
+    <div class="grid" id="grade">
+      {destinos.map((d) => (
+        <article class="card" data-busca={d.busca}>
+          <img src={d.foto} alt={`Foto ilustrativa de viagem — ${d.nome}`} loading="lazy" />
+          <div class="corpo">
+            <span class="badge">{d.uf} · perto de Brasília</span>
+            <h3>{d.nome}</h3>
+            <p class="resumo">{d.resumo}</p>
+            <p class="dist">📍 {d.distancia}</p>
+            <div class={`oferta${d.preco ? '' : ' consultar'}`}>
+              <strong>{d.oferta}</strong>
+              <small>{d.extra}</small>
+            </div>
+            <div class="acoes">
+              <a class="waze" href={waze(d.rota)} target="_blank" rel="noopener">Rota no Waze</a>
+              <a class="maps" href={maps(d.rota)} target="_blank" rel="noopener">Google Maps</a>
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <p class="vazio" id="vazio">Nenhum destino encontrado para essa busca. Tente “Pirenópolis”, “termal” ou “cachoeira”.</p>
+    <div class="aviso">
+      <strong>Transparência:</strong> esta seção está começando. Os preços exibidos são referências de consulta feita em 29/12/2026, não são preço em tempo real nem garantia de disponibilidade. Em breve, as ofertas terão link direto de reserva com parceiros oficiais — e, quando houver link de afiliado, ele será identificado aqui.
+    </div>
+  </section>
+</main>
+<Footer />
+<script>
+  const form = document.getElementById('formBusca');
+  const campo = document.getElementById('campoBusca');
+  const cards = Array.from(document.querySelectorAll('.card'));
+  const vazio = document.getElementById('vazio');
+  const normalizar = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  function filtrar() {
+    const termo = normalizar(campo.value.trim());
+    let visiveis = 0;
+    cards.forEach((card) => {
+      const texto = normalizar(card.dataset.busca + ' ' + card.textContent);
+      const mostrar = !termo || termo.split(/\s+/).every((p) => texto.includes(p));
+      card.style.display = mostrar ? '' : 'none';
+      if (mostrar) visiveis++;
+    });
+    vazio.style.display = visiveis ? 'none' : 'block';
+  }
+  campo.addEventListener('input', filtrar);
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    filtrar();
+    document.getElementById('grade').scrollIntoView({ behavior: 'smooth' });
+  });
+</script>
+</body>
+</html>
